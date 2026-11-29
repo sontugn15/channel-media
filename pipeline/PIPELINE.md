@@ -51,7 +51,15 @@ analysis video of a public-domain classic, published on YouTube via Metricool.
    (until then YouTube rejects custom thumbnails; check whether the last post's status warned about it). Time: next day 21:00 Asia/Saigon.
    Description: 2-sentence hook, chapter timestamps computed from the real scene
    durations, source line, AI-voice disclosure, 3 hashtags.
-8. After Metricool confirms (it copies the media), delete the root `<slug>.mp4`
+7b. TikTok (account @designzeos, connected in the same Metricool brand): cut 1-2 vertical clips
+   of 60-90 s from the strongest scenes with
+   `python3 pipeline/make_vertical.py videos/<slug>/final.mp4 <start_s> <end_s> "<hook line>" <slug>-clipN.mp4`
+   (start/end on scene boundaries from the chapter times). Push to repo root, then createScheduledPost with
+   providers [tiktok], tiktokData {privacyOption PUBLIC_TO_EVERYONE, title = hook, isAigc true},
+   short caption + 4-5 hashtags incl. #booktok, pointing to the YouTube video. Post clip 1 the same
+   evening as the YouTube video, clip 2 two days later. TikTok is a funnel to YouTube (Creator Rewards
+   does not pay in Vietnam).
+8. After Metricool confirms (it copies the media), delete the root `<slug>.mp4` and clip mp4s
    from the repo to keep it small (keep the jpg). Commit + push.
 9. Append one line to `log.md`: date | slug | title | thesis.
 10. Every 4th run: check channel stats via Metricool analytics and add a short
