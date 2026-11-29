@@ -31,9 +31,15 @@ analysis video of a public-domain classic, published on YouTube via Metricool.
    curl -sSL -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
    pip install -q kokoro-onnx soundfile --break-system-packages
    ```
-4. `python3 pipeline/build.py videos/<slug> preview` → look at out/prev*.jpg; fix layout.
-   Then `python3 pipeline/build.py videos/<slug>` → videos/<slug>/final.mp4 (~5 min render).
-   Check a couple of frames and the duration with ffprobe.
+4. Use the ANIMATED renderer `pipeline/build2.py` (Tung found the static build.py visuals boring;
+   build.py is legacy). Art kinds in build2: storm (rain + lightning, gothic tower), ice (aurora,
+   snow, floes), water (moonlit lake, dust). Add a new kind per book where it helps (parallax layers:
+   sky / far / near RGBA arrays W+PAD wide) so videos don't all look alike.
+   `python3 pipeline/build2.py videos/<slug> preview` → look at out/prev*.jpg; fix layout.
+   Then `python3 pipeline/build2.py videos/<slug>` (~10 min; run in background and poll).
+   Then compress (must be < 95 MB for GitHub):
+   `ffmpeg -i final.mp4 -c:v libx264 -crf 26 -preset veryfast -maxrate 2500k -bufsize 5000k -pix_fmt yuv420p -c:a copy final_small.mp4`
+   Check a couple of frames and the duration with ffprobe. Chapter times = cumulative durations of out/aNN.wav.
 5. Thumbnail 1280x720 jpg (big 2-line title, one accent colour), see how the
    Gatsby one was made. Save as `<slug>.jpg` at repo root; copy video to `<slug>.mp4` at repo root.
    Do not commit `videos/<slug>/out/` or `final.mp4` (only script.json).
@@ -41,7 +47,8 @@ analysis video of a public-domain classic, published on YouTube via Metricool.
    `https://raw.githubusercontent.com/sontugn15/channel-media/main/<slug>.mp4`
 7. Metricool (blogId 8436277): createScheduledPost, YouTube only, type video,
    public, category EDUCATION, madeForKids false, isAiGeneratedContent true,
-   media = raw URL, videoThumbnailUrl = raw jpg URL. Time: next day 21:00 Asia/Saigon.
+   media = raw URL. Add videoThumbnailUrl = raw jpg URL only once the channel is phone-verified
+   (until then YouTube rejects custom thumbnails; check whether the last post's status warned about it). Time: next day 21:00 Asia/Saigon.
    Description: 2-sentence hook, chapter timestamps computed from the real scene
    durations, source line, AI-voice disclosure, 3 hashtags.
 8. After Metricool confirms (it copies the media), delete the root `<slug>.mp4`
