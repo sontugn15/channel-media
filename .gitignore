@@ -1,0 +1,3 @@
+videos/*/out/
+videos/*/final.mp4
+__pycache__/
