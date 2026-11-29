@@ -56,7 +56,7 @@ analysis video of a public-domain classic, published on YouTube via Metricool.
    `python3 pipeline/make_vertical.py videos/<slug>/final.mp4 <start_s> <end_s> "<hook line>" <slug>-clipN.mp4`
    (start/end on scene boundaries from the chapter times). Push to repo root, then createScheduledPost with
    providers [tiktok], tiktokData {privacyOption PUBLIC_TO_EVERYONE, title = hook, isAigc true},
-   short caption + 4-5 hashtags incl. #booktok, pointing to the YouTube video. Post clip 1 the same
+   short caption + 4-5 hashtags incl. #booktok, pointing to the YouTube channel @wowfactory-l3v (https://youtube.com/@wowfactory-l3v). Post clip 1 the same
    evening as the YouTube video, clip 2 two days later. TikTok is a funnel to YouTube (Creator Rewards
    does not pay in Vietnam).
 8. After Metricool confirms (it copies the media), delete the root `<slug>.mp4` and clip mp4s

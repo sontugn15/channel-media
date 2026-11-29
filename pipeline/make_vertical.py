@@ -15,7 +15,7 @@ lines.append(cur); y = 260
 for ln in lines:
     d.text(((W - d.textlength(ln, font=f)) / 2, y), ln, font=f, fill=(240, 232, 214)); y += 92
 fs = ImageFont.truetype(f"{FD}/opensans/OpenSans[wdth,wght].ttf", 40); fs.set_variation_by_axes([100, 600])
-cta = "Full analysis on YouTube"
+cta = "Full video on YouTube: @wowfactory-l3v"
 d.text(((W - d.textlength(cta, font=fs)) / 2, 1560), cta, font=fs, fill=(214, 182, 120))
 im.save("/tmp/vert_overlay.png")
 fc = ("[0:v]crop=1080:1080:100:0,split[a][b];"
