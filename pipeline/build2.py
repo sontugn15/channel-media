@@ -76,6 +76,41 @@ def build_scene_art(kind, seed):
             pts = [(cx + r * np.cos(t) * rnd.uniform(.7, 1.1), cy + r * .18 * np.sin(t)) for t in np.linspace(0, 6.28, 9)]
             d.polygon(pts, fill=(200, 222, 240, 255)); d.line(pts[:5], fill=(240, 250, 255, 255), width=2)
         L.append(np.asarray(im)); fx = ("snow", False)
+    elif kind in ("meadow", "dusk"):  # Regency countryside: rolling hills, hedgerows, a Georgian manor
+        dusk = kind == "dusk"
+        top, bot = ((34, 30, 62), (226, 140, 96)) if dusk else ((118, 160, 206), (246, 226, 190))
+        base = sky(w, top, bot, rnd, 0.35, (250, 200, 170) if dusk else (252, 248, 240))
+        im = Image.fromarray(base).convert("RGBA"); sx, sy = int(w * .3), int(H * (.5 if dusk else .22))
+        for r, a in ((200, 30), (110, 60), (55, 255)):
+            sc_ = (255, 190, 120) if dusk else (255, 246, 214); ov = Image.new("RGBA", im.size, sc_ + (0,)); ImageDraw.Draw(ov).ellipse([sx - r, sy - r, sx + r, sy + r], fill=sc_ + (a,))
+            im = Image.alpha_composite(im, ov.filter(ImageFilter.GaussianBlur(r / 5)))
+        L.append(np.asarray(im.convert("RGB")))
+        far_c = (72, 58, 86) if dusk else (128, 150, 140)
+        fy = ridge(w, H * .56, 70, rnd); far = layer_from_ridge(w, fy, far_c, texture=noise(H, w, 50, rnd))
+        im = Image.new("RGBA", (w, H)); d = ImageDraw.Draw(im)
+        hx = int(w * .58); hb = int(fy[hx - 240:hx + 240].max()) + 60; hy = min(hb - 40, int(H * .5))  # manor: main block, wings, pediment, chimneys, windows
+        body = tuple(max(0, c - 8) for c in far_c) + (255,)
+        d.rectangle([hx - 150, hy - 70, hx + 150, hb], fill=body)
+        d.rectangle([hx - 240, hy - 30, hx - 150, hb], fill=body); d.rectangle([hx + 150, hy - 30, hx + 240, hb], fill=body)
+        d.polygon([(hx - 60, hy - 70), (hx, hy - 105), (hx + 60, hy - 70)], fill=body)
+        for cx in (hx - 120, hx + 110): d.rectangle([cx, hy - 100, cx + 16, hy - 70], fill=body)
+        win = (255, 214, 140, 235) if dusk else (220, 226, 230, 140)
+        for row in range(2):
+            for col in range(-4, 5):
+                if col == 0 and row == 1: d.rectangle([hx - 12, hy + 4, hx + 12, hy + 40], fill=win); continue
+                d.rectangle([hx + col * 30 - 7, hy - 58 + row * 48, hx + col * 30 + 7, hy - 34 + row * 48], fill=win)
+        L.append(np.asarray(Image.alpha_composite(im, Image.fromarray(far))))
+        near_c = (24, 20, 30) if dusk else (64, 98, 62)
+        near = layer_from_ridge(w, ridge(w, H * .8, 45, rnd), near_c, texture=noise(H, w, 30, rnd))
+        im = Image.fromarray(near); d = ImageDraw.Draw(im)
+        tree_c = tuple(max(0, c - 18) for c in near_c) + (255,)
+        for _ in range(7):  # round-crowned oaks and hedgerow clumps
+            x = int(rnd.uniform(0, w)); yb = int(H * .84); r = int(rnd.uniform(50, 120))
+            d.rectangle([x - 6, yb - r, x + 6, yb], fill=tree_c)
+            for _ in range(6):
+                ox, oy = rnd.normal(0, r * .45), rnd.normal(0, r * .3); rr = r * rnd.uniform(.45, .7)
+                d.ellipse([x + ox - rr, yb - r * 1.4 + oy - rr, x + ox + rr, yb - r * 1.4 + oy + rr], fill=tree_c)
+        L.append(np.asarray(im)); fx = ("firefly" if dusk else "petal", False)
     else:  # water / default: moonlit lake
         base = sky(w, (6, 10, 26), (26, 30, 54), rnd, 0.5, (40, 44, 70))
         im = Image.fromarray(base).convert("RGBA"); d = ImageDraw.Draw(im, "RGBA")
@@ -135,7 +170,7 @@ def over(dst, src, alpha_mul=1.0):
 
 class Particles:
     def __init__(self, kind, rnd):
-        self.kind = kind; n = {"rain": 650, "snow": 380, "dust": 90}[kind]
+        self.kind = kind; n = {"rain": 650, "snow": 380, "dust": 90, "petal": 140, "firefly": 70}[kind]
         self.x = rnd.uniform(0, W, n); self.y = rnd.uniform(0, H, n); self.s = rnd.uniform(.5, 1.5, n)
     def draw_alpha(self, fr, al, t, loop):
         k = self.kind; ph = t / loop
@@ -145,13 +180,15 @@ class Particles:
                 yy = np.clip(ys - dy, 0, H - 1).astype(int); xx = np.clip(xs - dy * .18, 0, W - 1).astype(int)
                 fr[yy, xx] = (175, 180, 200); al[yy, xx] = 110
         else:
-            ys = (self.y + ph * H * (1 if k == "snow" else .25) * np.ceil(self.s)) % H
-            xs = (self.x + 25 * np.sin(2 * np.pi * ph + self.y)) % W
-            col = (235, 240, 250) if k == "snow" else (255, 225, 160); r = 2 if k == "snow" else 1
+            vy = {"snow": 1, "dust": .25, "petal": 1, "firefly": 0}[k]
+            ys = (self.y + ph * H * vy * np.ceil(self.s) + (12 * np.sin(2 * np.pi * ph + self.x) if k == "firefly" else 0)) % H
+            xs = (self.x + (60 * np.sin(2 * np.pi * ph * 2 + self.x) if k == "petal" else 0) + 25 * np.sin(2 * np.pi * ph + self.y)) % W
+            col = {"snow": (235, 240, 250), "dust": (255, 225, 160), "petal": (250, 214, 224), "firefly": (255, 236, 150)}[k]
+            r = 2 if k in ("snow", "petal") else 1
             for dx in range(-r, r + 1):
                 for dy in range(-r, r + 1):
                     yy = np.clip(ys + dy, 0, H - 1).astype(int); xx = np.clip(xs + dx, 0, W - 1).astype(int)
-                    fr[yy, xx] = col; al[yy, xx] = 150 if k == "snow" else 200
+                    fr[yy, xx] = col; al[yy, xx] = 150 if k == "snow" else (int(140 + 110 * np.sin(2 * np.pi * ph * 2)) if k == "firefly" else 200)
     def draw(self, frame, t):
         k = self.kind
         if k == "rain":
@@ -232,7 +269,7 @@ def tts(scenes):
         p = f"{OUT}/a{i:02d}.wav"
         if not os.path.exists(p):
             k = k or Kokoro(f"{TTS}/kokoro-v1.0.onnx", f"{TTS}/voices-v1.0.bin")
-            s, sr = k.create(sc["text"], voice=S.get("voice", "bm_george"), speed=0.93, lang="en-gb")
+            s, sr = k.create(sc["text"], voice=S.get("voice", "bm_george"), speed=S.get("speed", 0.93), lang="en-gb")
             sf.write(p, np.concatenate([np.zeros(int(sr * .5), s.dtype), s, np.zeros(int(sr * .8), s.dtype)]), sr)
         durs.append(sf.info(p).duration)
     return durs
