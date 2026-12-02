@@ -2,3 +2,6 @@ videos/*/out/
 videos/*/final.mp4
 __pycache__/
 videos/*/final_small.mp4
+pipeline/ink/node_modules/
+pipeline/ink/out/
+videos/*/out/

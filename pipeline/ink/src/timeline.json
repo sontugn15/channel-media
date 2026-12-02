@@ -1,0 +1,656 @@
+{
+ "fps": 30,
+ "total": 10229,
+ "scenes": [
+  {
+   "id": "open",
+   "chapter": "The cut",
+   "from": 0,
+   "dur": 550,
+   "start_s": 0.0,
+   "caps": [
+    {
+     "text": "February, 1959.",
+     "from": 14,
+     "to": 47
+    },
+    {
+     "text": "On a bare mountainside in the northern Urals,",
+     "from": 47,
+     "to": 147
+    },
+    {
+     "text": "nine young hikers did something experienced hikers never do.",
+     "from": 147,
+     "to": 280
+    },
+    {
+     "text": "At night, in a storm, they cut open their own tent from the inside,",
+     "from": 280,
+     "to": 430
+    },
+    {
+     "text": "and walked out into the snow in their socks.",
+     "from": 430,
+     "to": 527
+    }
+   ],
+   "comp": "Open"
+  },
+  {
+   "id": "thesis",
+   "chapter": null,
+   "from": 550,
+   "dur": 466,
+   "start_s": 18.33,
+   "caps": [
+    {
+     "text": "Most stories about Dyatlov Pass treat that slash in the canvas as proof of something monstrous.",
+     "from": 563,
+     "to": 755
+    },
+    {
+     "text": "I think it's the opposite.",
+     "from": 755,
+     "to": 808
+    },
+    {
+     "text": "That cut is the best clue we have.",
+     "from": 808,
+     "to": 876
+    },
+    {
+     "text": "And it points somewhere far more ordinary, and far sadder.",
+     "from": 876,
+     "to": 994
+    }
+   ],
+   "comp": "Thesis"
+  },
+  {
+   "id": "group",
+   "chapter": "The expedition",
+   "from": 1016,
+   "dur": 691,
+   "start_s": 33.87,
+   "caps": [
+    {
+     "text": "The group set out on January twenty-third, from Sverdlovsk, today's Yekaterinburg.",
+     "from": 1030,
+     "to": 1199
+    },
+    {
+     "text": "Ten people, mostly students and graduates of the Ural Polytechnic Institute,",
+     "from": 1199,
+     "to": 1356
+    },
+    {
+     "text": "led by a twenty-three-year-old radio engineering student named Igor Dyatlov.",
+     "from": 1356,
+     "to": 1513
+    },
+    {
+     "text": "Their goal was Mount Otorten, on a route graded in the highest difficulty category.",
+     "from": 1513,
+     "to": 1685
+    }
+   ],
+   "comp": "Group"
+  },
+  {
+   "id": "yudin",
+   "chapter": null,
+   "from": 1707,
+   "dur": 310,
+   "start_s": 56.91,
+   "caps": [
+    {
+     "text": "On January twenty-eighth, one of them, Yuri Yudin, turned back with joint pain.",
+     "from": 1721,
+     "to": 1875
+    },
+    {
+     "text": "He was the only member of the group who would ever come home.",
+     "from": 1875,
+     "to": 1995
+    }
+   ],
+   "comp": "Yudin"
+  },
+  {
+   "id": "camp",
+   "chapter": null,
+   "from": 2017,
+   "dur": 618,
+   "start_s": 67.24,
+   "caps": [
+    {
+     "text": "On February first, bad weather pushed the nine off course,",
+     "from": 2031,
+     "to": 2141
+    },
+    {
+     "text": "onto the open slope of a mountain called Kholat Syakhl.",
+     "from": 2141,
+     "to": 2245
+    },
+    {
+     "text": "Instead of dropping down to the shelter of the forest,",
+     "from": 2245,
+     "to": 2348
+    },
+    {
+     "text": "they dug a flat platform into the snowy slope, pitched their tent,",
+     "from": 2348,
+     "to": 2473
+    },
+    {
+     "text": "and settled in for the night.",
+     "from": 2473,
+     "to": 2528
+    },
+    {
+     "text": "Remember that detail.",
+     "from": 2528,
+     "to": 2568
+    },
+    {
+     "text": "They cut into the slope.",
+     "from": 2568,
+     "to": 2613
+    }
+   ],
+   "comp": "Camp"
+  },
+  {
+   "id": "silence",
+   "chapter": "The search",
+   "from": 2636,
+   "dur": 378,
+   "start_s": 87.86,
+   "caps": [
+    {
+     "text": "Dyatlov was due to send a telegram by February twelfth.",
+     "from": 2649,
+     "to": 2765
+    },
+    {
+     "text": "Nothing came.",
+     "from": 2765,
+     "to": 2793
+    },
+    {
+     "text": "Delays were common, so it took until February twentieth for the first search teams to set out.",
+     "from": 2793,
+     "to": 2992
+    }
+   ],
+   "comp": "Silence"
+  },
+  {
+   "id": "tent",
+   "chapter": null,
+   "from": 3014,
+   "dur": 459,
+   "start_s": 100.47,
+   "caps": [
+    {
+     "text": "On February twenty-sixth, searchers found the tent.",
+     "from": 3028,
+     "to": 3131
+    },
+    {
+     "text": "It was half collapsed and buried in snow.",
+     "from": 3131,
+     "to": 3215
+    },
+    {
+     "text": "Inside were boots, coats and food.",
+     "from": 3215,
+     "to": 3284
+    },
+    {
+     "text": "Everything you would need to survive.",
+     "from": 3284,
+     "to": 3359
+    },
+    {
+     "text": "And the canvas had been cut open from within.",
+     "from": 3359,
+     "to": 3451
+    }
+   ],
+   "comp": "TentFound"
+  },
+  {
+   "id": "tracks",
+   "chapter": null,
+   "from": 3473,
+   "dur": 384,
+   "start_s": 115.77,
+   "caps": [
+    {
+     "text": "Nine sets of footprints led down the slope.",
+     "from": 3487,
+     "to": 3574
+    },
+    {
+     "text": "Some in socks, one in a single shoe, some barefoot.",
+     "from": 3574,
+     "to": 3678
+    },
+    {
+     "text": "They headed toward the edge of the forest, about a kilometre and a half away.",
+     "from": 3678,
+     "to": 3834
+    }
+   ],
+   "comp": "Tracks"
+  },
+  {
+   "id": "pine",
+   "chapter": null,
+   "from": 3857,
+   "dur": 436,
+   "start_s": 128.55,
+   "caps": [
+    {
+     "text": "Under a large pine at the forest edge, searchers found the remains of a small fire,",
+     "from": 3870,
+     "to": 4027
+    },
+    {
+     "text": "and the first two of the hikers.",
+     "from": 4027,
+     "to": 4087
+    },
+    {
+     "text": "Three more lay on the slope between the pine and the tent,",
+     "from": 4087,
+     "to": 4197
+    },
+    {
+     "text": "as if they had been trying to get back.",
+     "from": 4197,
+     "to": 4270
+    }
+   ],
+   "comp": "PineScene"
+  },
+  {
+   "id": "ravine",
+   "chapter": null,
+   "from": 4293,
+   "dur": 647,
+   "start_s": 143.09,
+   "caps": [
+    {
+     "text": "The last four were not found until May, under four metres of snow in a ravine nearby.",
+     "from": 4306,
+     "to": 4496
+    },
+    {
+     "text": "Three of them had severe injuries: a fractured skull, and badly broken ribs.",
+     "from": 4496,
+     "to": 4667
+    },
+    {
+     "text": "In 1959, investigators closed the case, blaming a compelling natural force.",
+     "from": 4667,
+     "to": 4835
+    },
+    {
+     "text": "The files went into a secret archive.",
+     "from": 4835,
+     "to": 4917
+    }
+   ],
+   "comp": "Ravine"
+  },
+  {
+   "id": "theories",
+   "chapter": "The theories",
+   "from": 4940,
+   "dur": 610,
+   "start_s": 164.66,
+   "caps": [
+    {
+     "text": "That vague phrase, those sealed files and those injuries created a vacuum,",
+     "from": 4953,
+     "to": 5110
+    },
+    {
+     "text": "and the theories rushed in.",
+     "from": 5110,
+     "to": 5167
+    },
+    {
+     "text": "Secret weapons tests.",
+     "from": 5167,
+     "to": 5212
+    },
+    {
+     "text": "Strange lights in the sky.",
+     "from": 5212,
+     "to": 5267
+    },
+    {
+     "text": "Even a yeti.",
+     "from": 5267,
+     "to": 5292
+    },
+    {
+     "text": "But every theory has to answer one question first.",
+     "from": 5292,
+     "to": 5398
+    },
+    {
+     "text": "Why would nine experienced hikers abandon their only shelter?",
+     "from": 5398,
+     "to": 5527
+    }
+   ],
+   "comp": "Theories"
+  },
+  {
+   "id": "logic",
+   "chapter": null,
+   "from": 5550,
+   "dur": 510,
+   "start_s": 185.0,
+   "caps": [
+    {
+     "text": "Here is the thing.",
+     "from": 5563,
+     "to": 5598
+    },
+    {
+     "text": "You don't cut your way out of a tent because of something outside it.",
+     "from": 5598,
+     "to": 5729
+    },
+    {
+     "text": "If the danger is outside, you stay in.",
+     "from": 5729,
+     "to": 5801
+    },
+    {
+     "text": "You cut your way out when the danger is the tent itself.",
+     "from": 5801,
+     "to": 5908
+    },
+    {
+     "text": "When the entrance is blocked, and something is pressing down on you.",
+     "from": 5908,
+     "to": 6038
+    }
+   ],
+   "comp": "Logic"
+  },
+  {
+   "id": "science",
+   "chapter": "The science",
+   "from": 6060,
+   "dur": 791,
+   "start_s": 202.01,
+   "caps": [
+    {
+     "text": "In 2019, Russian prosecutors reopened the case,",
+     "from": 6074,
+     "to": 6181
+    },
+    {
+     "text": "and in 2020 they named an avalanche as the cause.",
+     "from": 6181,
+     "to": 6293
+    },
+    {
+     "text": "Many people scoffed.",
+     "from": 6293,
+     "to": 6338
+    },
+    {
+     "text": "The slope was gentle, and searchers had seen no obvious avalanche debris.",
+     "from": 6338,
+     "to": 6505
+    },
+    {
+     "text": "Then, in January 2021, two scientists in Switzerland, Johan Gaume and Alexander Puzrin,",
+     "from": 6505,
+     "to": 6703
+    },
+    {
+     "text": "published a model that took those objections seriously.",
+     "from": 6703,
+     "to": 6828
+    }
+   ],
+   "comp": "Science"
+  },
+  {
+   "id": "slab",
+   "chapter": null,
+   "from": 6851,
+   "dur": 708,
+   "start_s": 228.36,
+   "caps": [
+    {
+     "text": "Their idea is simple.",
+     "from": 6864,
+     "to": 6905
+    },
+    {
+     "text": "The cut the hikers made for their tent weakened the snow above them.",
+     "from": 6905,
+     "to": 7036
+    },
+    {
+     "text": "Through the night, wind carried more snow onto the slope, adding weight little by little.",
+     "from": 7036,
+     "to": 7208
+    },
+    {
+     "text": "At least nine hours later, a slab of hard snow, roughly the size of a large car,",
+     "from": 7208,
+     "to": 7362
+    },
+    {
+     "text": "broke loose and slid onto the tent.",
+     "from": 7362,
+     "to": 7430
+    },
+    {
+     "text": "Small enough to leave few traces.",
+     "from": 7430,
+     "to": 7494
+    },
+    {
+     "text": "Heavy enough to crush.",
+     "from": 7494,
+     "to": 7536
+    }
+   ],
+   "comp": "Slab"
+  },
+  {
+   "id": "frozen",
+   "chapter": null,
+   "from": 7559,
+   "dur": 608,
+   "start_s": 251.96,
+   "caps": [
+    {
+     "text": "To test whether a slab like that could cause those injuries,",
+     "from": 7572,
+     "to": 7694
+    },
+    {
+     "text": "Gaume borrowed the snow simulation code Disney built for the film Frozen,",
+     "from": 7694,
+     "to": 7841
+    },
+    {
+     "text": "and combined it with decades-old crash test data.",
+     "from": 7841,
+     "to": 7940
+    },
+    {
+     "text": "The result matched.",
+     "from": 7940,
+     "to": 7979
+    },
+    {
+     "text": "Severe chest and skull injuries, for people lying on hard ground under the weight.",
+     "from": 7979,
+     "to": 8144
+    }
+   ],
+   "comp": "Frozen"
+  },
+  {
+   "id": "replay",
+   "chapter": "The night, replayed",
+   "from": 8167,
+   "dur": 572,
+   "start_s": 272.23,
+   "caps": [
+    {
+     "text": "Now replay the night.",
+     "from": 8180,
+     "to": 8221
+    },
+    {
+     "text": "Weight slams onto one end of the tent.",
+     "from": 8221,
+     "to": 8295
+    },
+    {
+     "text": "Some of them are hurt.",
+     "from": 8295,
+     "to": 8338
+    },
+    {
+     "text": "The entrance is buried.",
+     "from": 8338,
+     "to": 8382
+    },
+    {
+     "text": "Someone cuts through the canvas.",
+     "from": 8382,
+     "to": 8444
+    },
+    {
+     "text": "In the dark and the wind, afraid of another slide, they head for the trees,",
+     "from": 8444,
+     "to": 8590
+    },
+    {
+     "text": "probably planning to come back.",
+     "from": 8590,
+     "to": 8650
+    },
+    {
+     "text": "The ones on the slope died trying.",
+     "from": 8650,
+     "to": 8716
+    }
+   ],
+   "comp": "Replay"
+  },
+  {
+   "id": "doubt",
+   "chapter": null,
+   "from": 8739,
+   "dur": 631,
+   "start_s": 291.29,
+   "caps": [
+    {
+     "text": "It isn't airtight.",
+     "from": 8752,
+     "to": 8786
+    },
+    {
+     "text": "Critics point out that slab avalanches usually need steeper slopes,",
+     "from": 8786,
+     "to": 8914
+    },
+    {
+     "text": "and some of the original searchers insist there simply wasn't enough snow.",
+     "from": 8914,
+     "to": 9055
+    },
+    {
+     "text": "Gaume himself says no one really knows what happened that night.",
+     "from": 9055,
+     "to": 9177
+    },
+    {
+     "text": "But it is the one explanation that starts from the evidence, instead of from the mystery.",
+     "from": 9177,
+     "to": 9347
+    }
+   ],
+   "comp": "Doubt"
+  },
+  {
+   "id": "end",
+   "chapter": "What the cut tells us",
+   "from": 9369,
+   "dur": 536,
+   "start_s": 312.3,
+   "caps": [
+    {
+     "text": "So that is what the cut tent tells us.",
+     "from": 9383,
+     "to": 9461
+    },
+    {
+     "text": "Not panic.",
+     "from": 9461,
+     "to": 9482
+    },
+    {
+     "text": "Not monsters.",
+     "from": 9482,
+     "to": 9509
+    },
+    {
+     "text": "Nine young people making a fast, rational decision in impossible conditions, and paying for it.",
+     "from": 9509,
+     "to": 9705
+    },
+    {
+     "text": "The real mystery was never what they ran from.",
+     "from": 9705,
+     "to": 9800
+    },
+    {
+     "text": "It was how close they came to surviving.",
+     "from": 9800,
+     "to": 9883
+    }
+   ],
+   "comp": "End"
+  },
+  {
+   "id": "outro",
+   "chapter": null,
+   "from": 9906,
+   "dur": 293,
+   "start_s": 330.19,
+   "caps": [
+    {
+     "text": "If you want more cold cases explained without the myths, subscribe.",
+     "from": 9919,
+     "to": 10053
+    },
+    {
+     "text": "And tell me in the comments which mystery we should open next.",
+     "from": 10053,
+     "to": 10176
+    }
+   ],
+   "comp": "Outro"
+  }
+ ]
+}
