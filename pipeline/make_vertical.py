@@ -1,7 +1,9 @@
-"""Cut a 9:16 clip from a finished 16:9 video. Usage: make_vertical.py in.mp4 start end hook out.mp4"""
+"""Cut a 9:16 clip from a finished 16:9 video. Usage: make_vertical.py in.mp4 start end hook out.mp4 [crop_w]
+crop_w (default 1080) = width of the 16:9 frame kept; use ~1600 for videos with burned-in subtitles (ink/Remotion style)."""
 import sys, subprocess
 from PIL import Image, ImageDraw, ImageFont
-src, ss, to, hook, out = sys.argv[1:6]
+src, ss, to, hook, out = sys.argv[1:6]; CW = int(sys.argv[6]) if len(sys.argv) > 6 else 1080
+CH = round(1080 * 1080 / CW); TOP = 420 + (1080 - CH) // 2
 FD = "/usr/share/fonts/truetype/google-fonts/ofl"
 W, H = 1080, 1920
 im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
@@ -18,9 +20,9 @@ fs = ImageFont.truetype(f"{FD}/opensans/OpenSans[wdth,wght].ttf", 40); fs.set_va
 cta = "Full video on YouTube: @wowfactory-l3v"
 d.text(((W - d.textlength(cta, font=fs)) / 2, 1560), cta, font=fs, fill=(214, 182, 120))
 im.save("/tmp/vert_overlay.png")
-fc = ("[0:v]crop=1080:1080:100:0,split[a][b];"
+fc = (f"[0:v]crop={CW}:1080:{(1920 - CW) // 2 if CW > 1080 else 100}:0,scale=1080:{CH},split[a][b];"
       "[b]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:2,eq=brightness=-0.25[bg];"
-      "[bg][a]overlay=0:420[m];[m][1:v]overlay=0:0,format=yuv420p[v]")
+      f"[bg][a]overlay=0:{TOP}[m];[m][1:v]overlay=0:0,format=yuv420p[v]")
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", ss, "-to", to, "-i", src, "-loop", "1", "-i", "/tmp/vert_overlay.png",
                 "-filter_complex", fc, "-map", "[v]", "-map", "0:a", "-shortest", "-c:v", "libx264", "-crf", "24", "-preset", "veryfast",
                 "-maxrate", "4000k", "-bufsize", "8000k", "-c:a", "aac", "-b:a", "128k", "-af", "afade=t=out:st=0:d=0", out], check=True)
