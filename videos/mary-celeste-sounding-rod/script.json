@@ -1,0 +1,96 @@
+{
+ "slug": "mary-celeste-sounding-rod",
+ "title": "Why Did 10 People Abandon a Ship That Wasn't Sinking? | The Mary Celeste",
+ "voice": "bm_lewis",
+ "speed": 0.93,
+ "lang": "en-gb",
+ "scenes": [
+  {
+   "id": "rod",
+   "chapter": "The rod",
+   "comp": "Rod",
+   "text": "On the deck of an empty ship, in the middle of the Atlantic, lay a thin iron rod on a long line. Sailors used it to measure exactly one thing: how much water was inside the hull. Someone had been using it. And then every person on board climbed into one small boat, and rowed away from a ship that was not sinking."
+  },
+  {
+   "id": "thesis",
+   "comp": "Thesis",
+   "text": "This is the Mary Celeste, the most famous ghost ship in history. For a hundred and fifty years, people have asked what attacked her crew. Pirates. Mutineers. A sea monster. My claim is simpler. Nothing attacked them. They ran from a danger that never came. And the story still feels unsolvable because its most famous version was written by a young doctor who quietly deleted the clues that explain it."
+  },
+  {
+   "id": "voyage",
+   "chapter": "The voyage",
+   "comp": "Voyage",
+   "text": "New York, November the seventh, 1872. The Mary Celeste, a two-masted brigantine, sets out for Genoa with one thousand seven hundred and one barrels of alcohol in her hold. Her captain, Benjamin Briggs, is an experienced seaman. He has brought his wife, Sarah, and their two-year-old daughter, Sophia. With a crew of seven, there are ten people on board."
+  },
+  {
+   "id": "found",
+   "chapter": "The derelict",
+   "comp": "Found",
+   "text": "Early in December, the crew of a British ship, the Dei Gratia, sight a vessel far east of the Azores, wandering, her sails half set and torn. Her mate, Oliver Deveau, rows across and climbs aboard. There is no one. Not a person, and not a body."
+  },
+  {
+   "id": "inventory",
+   "comp": "Inventory",
+   "text": "What Deveau found was later described to a court in Gibraltar. The cargo was there. There was food and water for six months. The crew's clothes and belongings were still in their chests. But some things were gone. The ship's papers. The captain's navigation instruments. And the small boat that normally sat over the main hatch."
+  },
+  {
+   "id": "water",
+   "comp": "Water",
+   "text": "And the ship was wet. The hatches were open. About three and a half feet of water was sloshing in the bottom of the hold. One of the two pumps had been taken apart, and nearby lay the sounding rod. It sounds alarming, but for a wooden ship of her size, it was not. Deveau and two men pumped her out and sailed her some eight hundred miles to Gibraltar. The Mary Celeste was seaworthy."
+  },
+  {
+   "id": "suspicion",
+   "chapter": "The suspicion",
+   "comp": "Suspicion",
+   "text": "The court did not like any of this. Gibraltar's Attorney General, Frederick Solly-Flood, suspected murder. Perhaps the crew had killed the captain and his family, then escaped in the boat. A sword from the captain's cabin was examined for blood. Later tests found none. There was no sign of a struggle anywhere on the ship."
+  },
+  {
+   "id": "doyle",
+   "chapter": "The story",
+   "comp": "Doyle",
+   "text": "Then, in 1884, the Cornhill Magazine published an unsigned story called J. Habakuk Jephson's Statement. Its author was a young doctor named Arthur Conan Doyle, three years before he created Sherlock Holmes. He renamed the ship the Marie Celeste. And he changed the evidence."
+  },
+  {
+   "id": "quote",
+   "comp": "Quote",
+   "text": "Here is how his fictional report describes the derelict. The boats were intact, and slung upon the davits, and the cargo, consisting of tallow and American clocks, was untouched. And a few lines later: She is perfectly water-tight."
+  },
+  {
+   "id": "deleted",
+   "comp": "Deleted",
+   "text": "Look at what that does. On the real ship, the boat is missing and the hold is wet. In Doyle's version, the boats are still there and the ship is dry. If the boats are still on board, nobody left by choice. They simply vanished. Doyle removed the two clues that point to an ordinary decision, and what was left was a ghost story. Later retellings added the rest: the warm tea, the half-eaten breakfast. None of that was in the evidence."
+  },
+  {
+   "id": "measure",
+   "chapter": "The measurement",
+   "comp": "Measure",
+   "text": "So put the real clues back. A missing boat. Missing papers and instruments, exactly what a captain takes when he abandons ship on purpose. A pump in pieces. And a sounding rod on deck. Before modern gauges, the way to know whether your ship was filling was to drop that rod down a pipe into the bottom of the hull, and see how wet it came up. Now imagine your pump has failed. You cannot clear the water, and you cannot tell how fast it is rising."
+  },
+  {
+   "id": "chrono",
+   "comp": "Chrono",
+   "text": "Two modern investigations suggest why Briggs might have been afraid. In 2007, the researcher Anne MacGregor retraced the voyage for a documentary. She argued that Briggs's chronometer was off, placing him about a hundred and twenty miles west of where he thought he was. And his pumps may have been fouled by coal dust and debris: the ship had carried coal on her previous voyage, and had just been refitted. A captain who cannot pump, and does not trust his position, wants land."
+  },
+  {
+   "id": "barrels",
+   "comp": "Barrels",
+   "text": "The other clue appeared when the cargo was unloaded. Nine of the barrels were empty. They were made of red oak, a more porous wood than the white oak of the rest. In 2006, the chemist Andrea Sella, at University College London, built a replica of the hold and ignited vapour inside it. The result was a pressure wave: a frightening blast that left paper models of the barrels unburned. Fumes, a bang, no scorch marks. That fits too."
+  },
+  {
+   "id": "island",
+   "chapter": "The island",
+   "comp": "Island",
+   "text": "Both explanations lead to the same place. The last entry on the ship's log slate puts her at eight in the morning on November the twenty-fifth, about six miles from Santa Maria, in the Azores. Land was in sight. If Briggs believed his ship was filling, or about to explode, the sensible thing was to put everyone in the boat, take the papers and instruments, and stand off until the danger passed."
+  },
+  {
+   "id": "sailed",
+   "comp": "Sailed",
+   "text": "The danger never came. The Mary Celeste did not sink, and she did not explode. With nobody at the wheel, she sailed on alone for nine days, and hundreds of miles, until the Dei Gratia found her. No trace of the ten people in the small boat was ever found. On the winter Atlantic, in an open boat, they did not need a monster."
+  },
+  {
+   "id": "close",
+   "comp": "Close",
+   "text": "That is the real mystery of the Mary Celeste. Not what came out of the sea, but what a careful captain believed, in one frightening hour, with that wet iron rod in his hand. The ship was trying to tell him she was fine. A story told the rest of us she was haunted. And for more than a century, we believed the story. For another mystery that ends in evidence, watch the Dyatlov Pass video next."
+  }
+ ]
+}

@@ -1,0 +1,721 @@
+{
+ "fps": 30,
+ "total": 11838,
+ "scenes": [
+  {
+   "id": "rod",
+   "comp": "Rod",
+   "chapter": "The rod",
+   "from": 0,
+   "dur": 642,
+   "start_s": 0.0,
+   "caps": [
+    {
+     "text": "On the deck of an empty ship, in the middle of the Atlantic,",
+     "from": 14,
+     "to": 131
+    },
+    {
+     "text": "lay a thin iron rod on a long line.",
+     "from": 131,
+     "to": 200
+    },
+    {
+     "text": "Sailors used it to measure exactly one thing: how much water was inside the hull.",
+     "from": 200,
+     "to": 359
+    },
+    {
+     "text": "Someone had been using it.",
+     "from": 359,
+     "to": 410
+    },
+    {
+     "text": "And then every person on board climbed into one small boat,",
+     "from": 410,
+     "to": 525
+    },
+    {
+     "text": "and rowed away from a ship that was not sinking.",
+     "from": 525,
+     "to": 620
+    }
+   ]
+  },
+  {
+   "id": "thesis",
+   "comp": "Thesis",
+   "chapter": null,
+   "from": 642,
+   "dur": 805,
+   "start_s": 21.4,
+   "caps": [
+    {
+     "text": "This is the Mary Celeste, the most famous ghost ship in history.",
+     "from": 656,
+     "to": 781
+    },
+    {
+     "text": "For a hundred and fifty years, people have asked what attacked her crew.",
+     "from": 781,
+     "to": 921
+    },
+    {
+     "text": "Pirates.",
+     "from": 921,
+     "to": 937
+    },
+    {
+     "text": "Mutineers.",
+     "from": 937,
+     "to": 956
+    },
+    {
+     "text": "A sea monster.",
+     "from": 956,
+     "to": 984
+    },
+    {
+     "text": "My claim is simpler.",
+     "from": 984,
+     "to": 1023
+    },
+    {
+     "text": "Nothing attacked them.",
+     "from": 1023,
+     "to": 1066
+    },
+    {
+     "text": "They ran from a danger that never came.",
+     "from": 1066,
+     "to": 1142
+    },
+    {
+     "text": "And the story still feels unsolvable because its most famous version was written by a young doctor who quietly deleted the clues that explain it.",
+     "from": 1142,
+     "to": 1425
+    }
+   ]
+  },
+  {
+   "id": "voyage",
+   "comp": "Voyage",
+   "chapter": "The voyage",
+   "from": 1447,
+   "dur": 782,
+   "start_s": 48.25,
+   "caps": [
+    {
+     "text": "New York, November the seventh, 1872.",
+     "from": 1461,
+     "to": 1540
+    },
+    {
+     "text": "The Mary Celeste, a two-masted brigantine,",
+     "from": 1540,
+     "to": 1630
+    },
+    {
+     "text": "sets out for Genoa with one thousand seven hundred and one barrels of alcohol in her hold.",
+     "from": 1630,
+     "to": 1823
+    },
+    {
+     "text": "Her captain, Benjamin Briggs, is an experienced seaman.",
+     "from": 1823,
+     "to": 1941
+    },
+    {
+     "text": "He has brought his wife, Sarah, and their two-year-old daughter, Sophia.",
+     "from": 1941,
+     "to": 2095
+    },
+    {
+     "text": "With a crew of seven, there are ten people on board.",
+     "from": 2095,
+     "to": 2206
+    }
+   ]
+  },
+  {
+   "id": "found",
+   "comp": "Found",
+   "chapter": "The derelict",
+   "from": 2229,
+   "dur": 533,
+   "start_s": 74.3,
+   "caps": [
+    {
+     "text": "Early in December, the crew of a British ship, the Dei Gratia,",
+     "from": 2242,
+     "to": 2371
+    },
+    {
+     "text": "sight a vessel far east of the Azores, wandering, her sails half set and torn.",
+     "from": 2371,
+     "to": 2532
+    },
+    {
+     "text": "Her mate, Oliver Deveau, rows across and climbs aboard.",
+     "from": 2532,
+     "to": 2646
+    },
+    {
+     "text": "There is no one.",
+     "from": 2646,
+     "to": 2679
+    },
+    {
+     "text": "Not a person, and not a body.",
+     "from": 2679,
+     "to": 2739
+    }
+   ]
+  },
+  {
+   "id": "inventory",
+   "comp": "Inventory",
+   "chapter": null,
+   "from": 2762,
+   "dur": 661,
+   "start_s": 92.05,
+   "caps": [
+    {
+     "text": "What Deveau found was later described to a court in Gibraltar.",
+     "from": 2775,
+     "to": 2896
+    },
+    {
+     "text": "The cargo was there.",
+     "from": 2896,
+     "to": 2935
+    },
+    {
+     "text": "There was food and water for six months.",
+     "from": 2935,
+     "to": 3013
+    },
+    {
+     "text": "The crew's clothes and belongings were still in their chests.",
+     "from": 3013,
+     "to": 3131
+    },
+    {
+     "text": "But some things were gone.",
+     "from": 3131,
+     "to": 3182
+    },
+    {
+     "text": "The ship's papers.",
+     "from": 3182,
+     "to": 3217
+    },
+    {
+     "text": "The captain's navigation instruments.",
+     "from": 3217,
+     "to": 3289
+    },
+    {
+     "text": "And the small boat that normally sat over the main hatch.",
+     "from": 3289,
+     "to": 3400
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "comp": "Water",
+   "chapter": null,
+   "from": 3422,
+   "dur": 744,
+   "start_s": 114.07,
+   "caps": [
+    {
+     "text": "And the ship was wet.",
+     "from": 3436,
+     "to": 3475
+    },
+    {
+     "text": "The hatches were open.",
+     "from": 3475,
+     "to": 3516
+    },
+    {
+     "text": "About three and a half feet of water was sloshing in the bottom of the hold.",
+     "from": 3516,
+     "to": 3659
+    },
+    {
+     "text": "One of the two pumps had been taken apart, and nearby lay the sounding rod.",
+     "from": 3659,
+     "to": 3799
+    },
+    {
+     "text": "It sounds alarming, but for a wooden ship of her size, it was not.",
+     "from": 3799,
+     "to": 3923
+    },
+    {
+     "text": "Deveau and two men pumped her out and sailed her some eight hundred miles to Gibraltar.",
+     "from": 3923,
+     "to": 4086
+    },
+    {
+     "text": "The Mary Celeste was seaworthy.",
+     "from": 4086,
+     "to": 4144
+    }
+   ]
+  },
+  {
+   "id": "suspicion",
+   "comp": "Suspicion",
+   "chapter": "The suspicion",
+   "from": 4167,
+   "dur": 664,
+   "start_s": 138.89,
+   "caps": [
+    {
+     "text": "The court did not like any of this.",
+     "from": 4180,
+     "to": 4249
+    },
+    {
+     "text": "Gibraltar's Attorney General, Frederick Solly-Flood, suspected murder.",
+     "from": 4249,
+     "to": 4388
+    },
+    {
+     "text": "Perhaps the crew had killed the captain and his family, then escaped in the boat.",
+     "from": 4388,
+     "to": 4548
+    },
+    {
+     "text": "A sword from the captain's cabin was examined for blood.",
+     "from": 4548,
+     "to": 4658
+    },
+    {
+     "text": "Later tests found none.",
+     "from": 4658,
+     "to": 4704
+    },
+    {
+     "text": "There was no sign of a struggle anywhere on the ship.",
+     "from": 4704,
+     "to": 4809
+    }
+   ]
+  },
+  {
+   "id": "doyle",
+   "comp": "Doyle",
+   "chapter": "The story",
+   "from": 4831,
+   "dur": 641,
+   "start_s": 161.04,
+   "caps": [
+    {
+     "text": "Then, in 1884, the Cornhill Magazine published an unsigned story called J.",
+     "from": 4845,
+     "to": 5011
+    },
+    {
+     "text": "Habakuk Jephson's Statement.",
+     "from": 5011,
+     "to": 5074
+    },
+    {
+     "text": "Its author was a young doctor named Arthur Conan Doyle,",
+     "from": 5074,
+     "to": 5198
+    },
+    {
+     "text": "three years before he created Sherlock Holmes.",
+     "from": 5198,
+     "to": 5301
+    },
+    {
+     "text": "He renamed the ship the Marie Celeste.",
+     "from": 5301,
+     "to": 5387
+    },
+    {
+     "text": "And he changed the evidence.",
+     "from": 5387,
+     "to": 5449
+    }
+   ]
+  },
+  {
+   "id": "quote",
+   "comp": "Quote",
+   "chapter": null,
+   "from": 5472,
+   "dur": 503,
+   "start_s": 182.4,
+   "caps": [
+    {
+     "text": "Here is how his fictional report describes the derelict.",
+     "from": 5485,
+     "to": 5600
+    },
+    {
+     "text": "The boats were intact, and slung upon the davits, and the cargo,",
+     "from": 5600,
+     "to": 5731
+    },
+    {
+     "text": "consisting of tallow and American clocks, was untouched.",
+     "from": 5731,
+     "to": 5846
+    },
+    {
+     "text": "And a few lines later: She is perfectly water-tight.",
+     "from": 5846,
+     "to": 5953
+    }
+   ]
+  },
+  {
+   "id": "deleted",
+   "comp": "Deleted",
+   "chapter": null,
+   "from": 5975,
+   "dur": 824,
+   "start_s": 199.17,
+   "caps": [
+    {
+     "text": "Look at what that does.",
+     "from": 5989,
+     "to": 6031
+    },
+    {
+     "text": "On the real ship, the boat is missing and the hold is wet.",
+     "from": 6031,
+     "to": 6138
+    },
+    {
+     "text": "In Doyle's version, the boats are still there and the ship is dry.",
+     "from": 6138,
+     "to": 6260
+    },
+    {
+     "text": "If the boats are still on board, nobody left by choice.",
+     "from": 6260,
+     "to": 6362
+    },
+    {
+     "text": "They simply vanished.",
+     "from": 6362,
+     "to": 6400
+    },
+    {
+     "text": "Doyle removed the two clues that point to an ordinary decision,",
+     "from": 6400,
+     "to": 6517
+    },
+    {
+     "text": "and what was left was a ghost story.",
+     "from": 6517,
+     "to": 6583
+    },
+    {
+     "text": "Later retellings added the rest: the warm tea, the half-eaten breakfast.",
+     "from": 6583,
+     "to": 6716
+    },
+    {
+     "text": "None of that was in the evidence.",
+     "from": 6716,
+     "to": 6777
+    }
+   ]
+  },
+  {
+   "id": "measure",
+   "comp": "Measure",
+   "chapter": "The measurement",
+   "from": 6800,
+   "dur": 872,
+   "start_s": 226.66,
+   "caps": [
+    {
+     "text": "So put the real clues back.",
+     "from": 6813,
+     "to": 6865
+    },
+    {
+     "text": "A missing boat.",
+     "from": 6865,
+     "to": 6893
+    },
+    {
+     "text": "Missing papers and instruments, exactly what a captain takes when he abandons ship on purpose.",
+     "from": 6893,
+     "to": 7073
+    },
+    {
+     "text": "A pump in pieces.",
+     "from": 7073,
+     "to": 7105
+    },
+    {
+     "text": "And a sounding rod on deck.",
+     "from": 7105,
+     "to": 7157
+    },
+    {
+     "text": "Before modern gauges,",
+     "from": 7157,
+     "to": 7197
+    },
+    {
+     "text": "the way to know whether your ship was filling was to drop that rod down a pipe into the bottom of the hull,",
+     "from": 7197,
+     "to": 7401
+    },
+    {
+     "text": "and see how wet it came up.",
+     "from": 7401,
+     "to": 7452
+    },
+    {
+     "text": "Now imagine your pump has failed.",
+     "from": 7452,
+     "to": 7515
+    },
+    {
+     "text": "You cannot clear the water, and you cannot tell how fast it is rising.",
+     "from": 7515,
+     "to": 7649
+    }
+   ]
+  },
+  {
+   "id": "chrono",
+   "comp": "Chrono",
+   "chapter": null,
+   "from": 7672,
+   "dur": 987,
+   "start_s": 255.72,
+   "caps": [
+    {
+     "text": "Two modern investigations suggest why Briggs might have been afraid.",
+     "from": 7685,
+     "to": 7821
+    },
+    {
+     "text": "In 2007, the researcher Anne MacGregor retraced the voyage for a documentary.",
+     "from": 7821,
+     "to": 7976
+    },
+    {
+     "text": "She argued that Briggs's chronometer was off,",
+     "from": 7976,
+     "to": 8066
+    },
+    {
+     "text": "placing him about a hundred and twenty miles west of where he thought he was.",
+     "from": 8066,
+     "to": 8221
+    },
+    {
+     "text": "And his pumps may have been fouled by coal dust and debris: the ship had carried coal on her previous voyage,",
+     "from": 8221,
+     "to": 8439
+    },
+    {
+     "text": "and had just been refitted.",
+     "from": 8439,
+     "to": 8493
+    },
+    {
+     "text": "A captain who cannot pump, and does not trust his position, wants land.",
+     "from": 8493,
+     "to": 8636
+    }
+   ]
+  },
+  {
+   "id": "barrels",
+   "comp": "Barrels",
+   "chapter": null,
+   "from": 8658,
+   "dur": 899,
+   "start_s": 288.61,
+   "caps": [
+    {
+     "text": "The other clue appeared when the cargo was unloaded.",
+     "from": 8672,
+     "to": 8778
+    },
+    {
+     "text": "Nine of the barrels were empty.",
+     "from": 8778,
+     "to": 8840
+    },
+    {
+     "text": "They were made of red oak, a more porous wood than the white oak of the rest.",
+     "from": 8840,
+     "to": 8997
+    },
+    {
+     "text": "In 2006, the chemist Andrea Sella, at University College London,",
+     "from": 8997,
+     "to": 9127
+    },
+    {
+     "text": "built a replica of the hold and ignited vapour inside it.",
+     "from": 9127,
+     "to": 9243
+    },
+    {
+     "text": "The result was a pressure wave: a frightening blast that left paper models of the barrels unburned.",
+     "from": 9243,
+     "to": 9444
+    },
+    {
+     "text": "Fumes, a bang, no scorch marks.",
+     "from": 9444,
+     "to": 9507
+    },
+    {
+     "text": "That fits too.",
+     "from": 9507,
+     "to": 9535
+    }
+   ]
+  },
+  {
+   "id": "island",
+   "comp": "Island",
+   "chapter": "The island",
+   "from": 9558,
+   "dur": 797,
+   "start_s": 318.59,
+   "caps": [
+    {
+     "text": "Both explanations lead to the same place.",
+     "from": 9571,
+     "to": 9651
+    },
+    {
+     "text": "The last entry on the ship's log slate puts her at eight in the morning on November the twenty-fifth,",
+     "from": 9651,
+     "to": 9848
+    },
+    {
+     "text": "about six miles from Santa Maria, in the Azores.",
+     "from": 9848,
+     "to": 9941
+    },
+    {
+     "text": "Land was in sight.",
+     "from": 9941,
+     "to": 9976
+    },
+    {
+     "text": "If Briggs believed his ship was filling, or about to explode,",
+     "from": 9976,
+     "to": 10095
+    },
+    {
+     "text": "the sensible thing was to put everyone in the boat, take the papers and instruments,",
+     "from": 10095,
+     "to": 10258
+    },
+    {
+     "text": "and stand off until the danger passed.",
+     "from": 10258,
+     "to": 10332
+    }
+   ]
+  },
+  {
+   "id": "sailed",
+   "comp": "Sailed",
+   "chapter": null,
+   "from": 10355,
+   "dur": 670,
+   "start_s": 345.16,
+   "caps": [
+    {
+     "text": "The danger never came.",
+     "from": 10368,
+     "to": 10412
+    },
+    {
+     "text": "The Mary Celeste did not sink, and she did not explode.",
+     "from": 10412,
+     "to": 10521
+    },
+    {
+     "text": "With nobody at the wheel, she sailed on alone for nine days, and hundreds of miles,",
+     "from": 10521,
+     "to": 10685
+    },
+    {
+     "text": "until the Dei Gratia found her.",
+     "from": 10685,
+     "to": 10746
+    },
+    {
+     "text": "No trace of the ten people in the small boat was ever found.",
+     "from": 10746,
+     "to": 10865
+    },
+    {
+     "text": "On the winter Atlantic, in an open boat, they did not need a monster.",
+     "from": 10865,
+     "to": 11002
+    }
+   ]
+  },
+  {
+   "id": "close",
+   "comp": "Close",
+   "chapter": null,
+   "from": 11024,
+   "dur": 784,
+   "start_s": 367.48,
+   "caps": [
+    {
+     "text": "That is the real mystery of the Mary Celeste.",
+     "from": 11038,
+     "to": 11124
+    },
+    {
+     "text": "Not what came out of the sea, but what a careful captain believed, in one frightening hour,",
+     "from": 11124,
+     "to": 11300
+    },
+    {
+     "text": "with that wet iron rod in his hand.",
+     "from": 11300,
+     "to": 11367
+    },
+    {
+     "text": "The ship was trying to tell him she was fine.",
+     "from": 11367,
+     "to": 11454
+    },
+    {
+     "text": "A story told the rest of us she was haunted.",
+     "from": 11454,
+     "to": 11539
+    },
+    {
+     "text": "And for more than a century, we believed the story.",
+     "from": 11539,
+     "to": 11637
+    },
+    {
+     "text": "For another mystery that ends in evidence, watch the Dyatlov Pass video next.",
+     "from": 11637,
+     "to": 11785
+    }
+   ]
+  }
+ ]
+}

@@ -1,39 +1,44 @@
 {
  "fps": 30,
- "total": 11765,
+ "total": 11838,
  "scenes": [
   {
-   "id": "nose",
-   "comp": "Nose",
-   "chapter": "The nose",
+   "id": "rod",
+   "comp": "Rod",
+   "chapter": "The rod",
    "from": 0,
-   "dur": 677,
+   "dur": 642,
    "start_s": 0.0,
    "caps": [
     {
-     "text": "London, the autumn of 1831.",
+     "text": "On the deck of an empty ship, in the middle of the Atlantic,",
      "from": 14,
-     "to": 74
+     "to": 131
     },
     {
-     "text": "A young naval captain is interviewing a twenty-two-year-old who wants to sail around the world as his companion.",
-     "from": 74,
-     "to": 326
+     "text": "lay a thin iron rod on a long line.",
+     "from": 131,
+     "to": 200
     },
     {
-     "text": "The young man has no degree in science and no experience at sea.",
-     "from": 326,
-     "to": 470
+     "text": "Sailors used it to measure exactly one thing: how much water was inside the hull.",
+     "from": 200,
+     "to": 359
     },
     {
-     "text": "But that is not what worries the captain.",
-     "from": 470,
-     "to": 562
+     "text": "Someone had been using it.",
+     "from": 359,
+     "to": 410
     },
     {
-     "text": "What worries him is the young man's nose.",
-     "from": 562,
-     "to": 654
+     "text": "And then every person on board climbed into one small boat,",
+     "from": 410,
+     "to": 525
+    },
+    {
+     "text": "and rowed away from a ship that was not sinking.",
+     "from": 525,
+     "to": 620
     }
    ]
   },
@@ -41,589 +46,674 @@
    "id": "thesis",
    "comp": "Thesis",
    "chapter": null,
-   "from": 677,
-   "dur": 769,
-   "start_s": 22.55,
+   "from": 642,
+   "dur": 805,
+   "start_s": 21.4,
    "caps": [
     {
-     "text": "The captain was Robert FitzRoy.",
-     "from": 690,
-     "to": 753
+     "text": "This is the Mary Celeste, the most famous ghost ship in history.",
+     "from": 656,
+     "to": 781
     },
     {
-     "text": "The young man was Charles Darwin.",
-     "from": 753,
-     "to": 820
+     "text": "For a hundred and fifty years, people have asked what attacked her crew.",
+     "from": 781,
+     "to": 921
     },
     {
-     "text": "And the idea that nearly kept Darwin off the Beagle is one of the oldest ideas we have: that you can read a person's character in their face.",
-     "from": 820,
-     "to": 1106
+     "text": "Pirates.",
+     "from": 921,
+     "to": 937
     },
     {
-     "text": "This video makes a claim that sounds like a contradiction.",
-     "from": 1106,
-     "to": 1224
+     "text": "Mutineers.",
+     "from": 937,
+     "to": 956
     },
     {
-     "text": "Face reading is almost completely wrong about other people.",
-     "from": 1224,
-     "to": 1344
+     "text": "A sea monster.",
+     "from": 956,
+     "to": 984
     },
     {
-     "text": "But it is remarkably accurate about us.",
-     "from": 1344,
-     "to": 1423
+     "text": "My claim is simpler.",
+     "from": 984,
+     "to": 1023
+    },
+    {
+     "text": "Nothing attacked them.",
+     "from": 1023,
+     "to": 1066
+    },
+    {
+     "text": "They ran from a danger that never came.",
+     "from": 1066,
+     "to": 1142
+    },
+    {
+     "text": "And the story still feels unsolvable because its most famous version was written by a young doctor who quietly deleted the clues that explain it.",
+     "from": 1142,
+     "to": 1425
     }
    ]
   },
   {
-   "id": "old",
-   "comp": "Old",
-   "chapter": "An ancient art",
-   "from": 1445,
-   "dur": 849,
-   "start_s": 48.18,
+   "id": "voyage",
+   "comp": "Voyage",
+   "chapter": "The voyage",
+   "from": 1447,
+   "dur": 782,
+   "start_s": 48.25,
    "caps": [
     {
-     "text": "Face reading is everywhere in history.",
-     "from": 1459,
-     "to": 1533
+     "text": "New York, November the seventh, 1872.",
+     "from": 1461,
+     "to": 1540
     },
     {
-     "text": "The ancient Greeks wrote treatises on it.",
-     "from": 1533,
-     "to": 1612
-    },
-    {
-     "text": "In China,",
-     "from": 1612,
+     "text": "The Mary Celeste, a two-masted brigantine,",
+     "from": 1540,
      "to": 1630
     },
     {
-     "text": "a whole tradition of face reading grew up around a manual attributed to a Taoist sage known as the Hemp-Robed Master,",
+     "text": "sets out for Genoa with one thousand seven hundred and one barrels of alcohol in her hold.",
      "from": 1630,
-     "to": 1857
+     "to": 1823
     },
     {
-     "text": "mapping the forehead, the eyes and the nose like mountains and rivers on a landscape.",
-     "from": 1857,
-     "to": 2021
+     "text": "Her captain, Benjamin Briggs, is an experienced seaman.",
+     "from": 1823,
+     "to": 1941
     },
     {
-     "text": "Different cultures, different charts, but the same promise.",
-     "from": 2021,
-     "to": 2136
+     "text": "He has brought his wife, Sarah, and their two-year-old daughter, Sophia.",
+     "from": 1941,
+     "to": 2095
     },
     {
-     "text": "Look closely enough, and the face will tell you who someone really is.",
-     "from": 2136,
-     "to": 2272
+     "text": "With a crew of seven, there are ten people on board.",
+     "from": 2095,
+     "to": 2206
     }
    ]
   },
   {
-   "id": "macbeth",
-   "comp": "Macbeth",
+   "id": "found",
+   "comp": "Found",
+   "chapter": "The derelict",
+   "from": 2229,
+   "dur": 533,
+   "start_s": 74.3,
+   "caps": [
+    {
+     "text": "Early in December, the crew of a British ship, the Dei Gratia,",
+     "from": 2242,
+     "to": 2371
+    },
+    {
+     "text": "sight a vessel far east of the Azores, wandering, her sails half set and torn.",
+     "from": 2371,
+     "to": 2532
+    },
+    {
+     "text": "Her mate, Oliver Deveau, rows across and climbs aboard.",
+     "from": 2532,
+     "to": 2646
+    },
+    {
+     "text": "There is no one.",
+     "from": 2646,
+     "to": 2679
+    },
+    {
+     "text": "Not a person, and not a body.",
+     "from": 2679,
+     "to": 2739
+    }
+   ]
+  },
+  {
+   "id": "inventory",
+   "comp": "Inventory",
    "chapter": null,
-   "from": 2294,
-   "dur": 776,
-   "start_s": 76.47,
+   "from": 2762,
+   "dur": 661,
+   "start_s": 92.05,
    "caps": [
     {
-     "text": "Not everyone believed it.",
-     "from": 2308,
-     "to": 2362
+     "text": "What Deveau found was later described to a court in Gibraltar.",
+     "from": 2775,
+     "to": 2896
     },
     {
-     "text": "In Macbeth, written around 1606,",
-     "from": 2362,
-     "to": 2431
+     "text": "The cargo was there.",
+     "from": 2896,
+     "to": 2935
     },
     {
-     "text": "King Duncan has just been betrayed by a nobleman he trusted completely.",
-     "from": 2431,
-     "to": 2584
+     "text": "There was food and water for six months.",
+     "from": 2935,
+     "to": 3013
     },
     {
-     "text": "His verdict is short.",
-     "from": 2584,
-     "to": 2629
+     "text": "The crew's clothes and belongings were still in their chests.",
+     "from": 3013,
+     "to": 3131
     },
     {
-     "text": "There's no art to find the mind's construction in the face.",
-     "from": 2629,
-     "to": 2756
+     "text": "But some things were gone.",
+     "from": 3131,
+     "to": 3182
     },
     {
-     "text": "He was a gentleman on whom I built an absolute trust.",
-     "from": 2756,
-     "to": 2871
+     "text": "The ship's papers.",
+     "from": 3182,
+     "to": 3217
     },
     {
-     "text": "A few scenes later, Duncan trusts the wrong face again, and it costs him his life.",
-     "from": 2871,
-     "to": 3048
+     "text": "The captain's navigation instruments.",
+     "from": 3217,
+     "to": 3289
+    },
+    {
+     "text": "And the small boat that normally sat over the main hatch.",
+     "from": 3289,
+     "to": 3400
     }
    ]
   },
   {
-   "id": "lavater",
-   "comp": "Lavater",
-   "chapter": "The bestseller",
-   "from": 3070,
-   "dur": 955,
-   "start_s": 102.34,
-   "caps": [
-    {
-     "text": "But in the 1770s, a Swiss pastor named Johann Kaspar Lavater turned face reading into a craze.",
-     "from": 3084,
-     "to": 3276
-    },
-    {
-     "text": "His Essays on Physiognomy were lavishly illustrated with profiles and silhouettes,",
-     "from": 3276,
-     "to": 3443
-    },
-    {
-     "text": "and they were translated across Europe.",
-     "from": 3443,
-     "to": 3523
-    },
-    {
-     "text": "Lavater did not offer it as magic.",
-     "from": 3523,
-     "to": 3592
-    },
-    {
-     "text": "He offered it as a science, with rules.",
-     "from": 3592,
-     "to": 3672
-    },
-    {
-     "text": "A certain forehead meant intelligence.",
-     "from": 3672,
-     "to": 3749
-    },
-    {
-     "text": "A certain chin meant firmness of will.",
-     "from": 3749,
-     "to": 3827
-    },
-    {
-     "text": "Educated people studied the faces of their servants, their suitors, and their friends.",
-     "from": 3827,
-     "to": 4003
-    }
-   ]
-  },
-  {
-   "id": "darwinquote",
-   "comp": "DarwinQuote",
+   "id": "water",
+   "comp": "Water",
    "chapter": null,
-   "from": 4025,
-   "dur": 572,
-   "start_s": 134.17,
+   "from": 3422,
+   "dur": 744,
+   "start_s": 114.07,
    "caps": [
     {
-     "text": "Captain FitzRoy was one of them.",
-     "from": 4039,
-     "to": 4107
+     "text": "And the ship was wet.",
+     "from": 3436,
+     "to": 3475
     },
     {
-     "text": "Years later, Darwin wrote about it in his autobiography.",
-     "from": 4107,
-     "to": 4226
+     "text": "The hatches were open.",
+     "from": 3475,
+     "to": 3516
     },
     {
-     "text": "He was an ardent disciple of Lavater, Darwin explains,",
-     "from": 4226,
-     "to": 4342
+     "text": "About three and a half feet of water was sloshing in the bottom of the hold.",
+     "from": 3516,
+     "to": 3659
     },
     {
-     "text": "and he doubted whether any one with my nose could possess sufficient energy and determination for the voyage.",
-     "from": 4342,
-     "to": 4574
+     "text": "One of the two pumps had been taken apart, and nearby lay the sounding rod.",
+     "from": 3659,
+     "to": 3799
+    },
+    {
+     "text": "It sounds alarming, but for a wooden ship of her size, it was not.",
+     "from": 3799,
+     "to": 3923
+    },
+    {
+     "text": "Deveau and two men pumped her out and sailed her some eight hundred miles to Gibraltar.",
+     "from": 3923,
+     "to": 4086
+    },
+    {
+     "text": "The Mary Celeste was seaworthy.",
+     "from": 4086,
+     "to": 4144
     }
    ]
   },
   {
-   "id": "falsely",
-   "comp": "Falsely",
+   "id": "suspicion",
+   "comp": "Suspicion",
+   "chapter": "The suspicion",
+   "from": 4167,
+   "dur": 664,
+   "start_s": 138.89,
+   "caps": [
+    {
+     "text": "The court did not like any of this.",
+     "from": 4180,
+     "to": 4249
+    },
+    {
+     "text": "Gibraltar's Attorney General, Frederick Solly-Flood, suspected murder.",
+     "from": 4249,
+     "to": 4388
+    },
+    {
+     "text": "Perhaps the crew had killed the captain and his family, then escaped in the boat.",
+     "from": 4388,
+     "to": 4548
+    },
+    {
+     "text": "A sword from the captain's cabin was examined for blood.",
+     "from": 4548,
+     "to": 4658
+    },
+    {
+     "text": "Later tests found none.",
+     "from": 4658,
+     "to": 4704
+    },
+    {
+     "text": "There was no sign of a struggle anywhere on the ship.",
+     "from": 4704,
+     "to": 4809
+    }
+   ]
+  },
+  {
+   "id": "doyle",
+   "comp": "Doyle",
+   "chapter": "The story",
+   "from": 4831,
+   "dur": 641,
+   "start_s": 161.04,
+   "caps": [
+    {
+     "text": "Then, in 1884, the Cornhill Magazine published an unsigned story called J.",
+     "from": 4845,
+     "to": 5011
+    },
+    {
+     "text": "Habakuk Jephson's Statement.",
+     "from": 5011,
+     "to": 5074
+    },
+    {
+     "text": "Its author was a young doctor named Arthur Conan Doyle,",
+     "from": 5074,
+     "to": 5198
+    },
+    {
+     "text": "three years before he created Sherlock Holmes.",
+     "from": 5198,
+     "to": 5301
+    },
+    {
+     "text": "He renamed the ship the Marie Celeste.",
+     "from": 5301,
+     "to": 5387
+    },
+    {
+     "text": "And he changed the evidence.",
+     "from": 5387,
+     "to": 5449
+    }
+   ]
+  },
+  {
+   "id": "quote",
+   "comp": "Quote",
    "chapter": null,
-   "from": 4597,
-   "dur": 762,
-   "start_s": 153.23,
+   "from": 5472,
+   "dur": 503,
+   "start_s": 182.4,
    "caps": [
     {
-     "text": "FitzRoy took him anyway.",
-     "from": 4610,
-     "to": 4661
+     "text": "Here is how his fictional report describes the derelict.",
+     "from": 5485,
+     "to": 5600
     },
     {
-     "text": "The voyage lasted almost five years.",
-     "from": 4661,
-     "to": 4737
+     "text": "The boats were intact, and slung upon the davits, and the cargo,",
+     "from": 5600,
+     "to": 5731
     },
     {
-     "text": "Darwin rode across the pampas, climbed the Andes,",
-     "from": 4737,
-     "to": 4840
+     "text": "consisting of tallow and American clocks, was untouched.",
+     "from": 5731,
+     "to": 5846
     },
     {
-     "text": "and filled notebook after notebook in the Galapagos.",
-     "from": 4840,
-     "to": 4950
-    },
-    {
-     "text": "And the book that came out of that journey changed biology forever.",
-     "from": 4950,
-     "to": 5091
-    },
-    {
-     "text": "Darwin's dry conclusion about the captain: I think he was afterwards well satisfied that my nose had spoken falsely.",
-     "from": 5091,
-     "to": 5336
+     "text": "And a few lines later: She is perfectly water-tight.",
+     "from": 5846,
+     "to": 5953
     }
    ]
   },
   {
-   "id": "lombroso",
-   "comp": "Lombroso",
-   "chapter": "The criminal face",
-   "from": 5359,
-   "dur": 885,
-   "start_s": 178.62,
-   "caps": [
-    {
-     "text": "That should have been the end of it.",
-     "from": 5372,
-     "to": 5448
-    },
-    {
-     "text": "Instead, face reading put on a lab coat.",
-     "from": 5448,
-     "to": 5533
-    },
-    {
-     "text": "In 1876, an Italian doctor named Cesare Lombroso claimed that criminals were born,",
-     "from": 5533,
-     "to": 5707
-    },
-    {
-     "text": "not made, and that you could recognise them by their bodies: heavy jaws, sloping foreheads,",
-     "from": 5707,
-     "to": 5900
-    },
-    {
-     "text": "unusual ears.",
-     "from": 5900,
-     "to": 5928
-    },
-    {
-     "text": "He measured prisoners' skulls and filled books with their portraits.",
-     "from": 5928,
-     "to": 6072
-    },
-    {
-     "text": "For decades, his ideas were taken seriously in courtrooms and prisons.",
-     "from": 6072,
-     "to": 6221
-    }
-   ]
-  },
-  {
-   "id": "galton",
-   "comp": "Galton",
+   "id": "deleted",
+   "comp": "Deleted",
    "chapter": null,
-   "from": 6243,
-   "dur": 893,
-   "start_s": 208.11,
+   "from": 5975,
+   "dur": 824,
+   "start_s": 199.17,
    "caps": [
     {
-     "text": "In England, Francis Galton went looking for the criminal face with a camera.",
-     "from": 6257,
-     "to": 6397
+     "text": "Look at what that does.",
+     "from": 5989,
+     "to": 6031
     },
     {
-     "text": "He layered the portraits of many convicts onto a single photographic plate,",
-     "from": 6397,
-     "to": 6536
+     "text": "On the real ship, the boat is missing and the hold is wet.",
+     "from": 6031,
+     "to": 6138
     },
     {
-     "text": "hoping the shared features would emerge.",
-     "from": 6536,
-     "to": 6609
+     "text": "In Doyle's version, the boats are still there and the ship is dry.",
+     "from": 6138,
+     "to": 6260
     },
     {
-     "text": "What emerged surprised him.",
-     "from": 6609,
-     "to": 6659
+     "text": "If the boats are still on board, nobody left by choice.",
+     "from": 6260,
+     "to": 6362
     },
     {
-     "text": "It will be observed, he wrote,",
-     "from": 6659,
-     "to": 6715
+     "text": "They simply vanished.",
+     "from": 6362,
+     "to": 6400
     },
     {
-     "text": "that the features of the composites are much better looking than those of the components.",
-     "from": 6715,
-     "to": 6879
+     "text": "Doyle removed the two clues that point to an ordinary decision,",
+     "from": 6400,
+     "to": 6517
     },
     {
-     "text": "The special villainous irregularities in the latter have disappeared,",
-     "from": 6879,
-     "to": 7007
+     "text": "and what was left was a ghost story.",
+     "from": 6517,
+     "to": 6583
     },
     {
-     "text": "and the common humanity that underlies them has prevailed.",
-     "from": 7007,
-     "to": 7114
+     "text": "Later retellings added the rest: the warm tea, the half-eaten breakfast.",
+     "from": 6583,
+     "to": 6716
+    },
+    {
+     "text": "None of that was in the evidence.",
+     "from": 6716,
+     "to": 6777
     }
    ]
   },
   {
-   "id": "goring",
-   "comp": "Goring",
+   "id": "measure",
+   "comp": "Measure",
+   "chapter": "The measurement",
+   "from": 6800,
+   "dur": 872,
+   "start_s": 226.66,
+   "caps": [
+    {
+     "text": "So put the real clues back.",
+     "from": 6813,
+     "to": 6865
+    },
+    {
+     "text": "A missing boat.",
+     "from": 6865,
+     "to": 6893
+    },
+    {
+     "text": "Missing papers and instruments, exactly what a captain takes when he abandons ship on purpose.",
+     "from": 6893,
+     "to": 7073
+    },
+    {
+     "text": "A pump in pieces.",
+     "from": 7073,
+     "to": 7105
+    },
+    {
+     "text": "And a sounding rod on deck.",
+     "from": 7105,
+     "to": 7157
+    },
+    {
+     "text": "Before modern gauges,",
+     "from": 7157,
+     "to": 7197
+    },
+    {
+     "text": "the way to know whether your ship was filling was to drop that rod down a pipe into the bottom of the hull,",
+     "from": 7197,
+     "to": 7401
+    },
+    {
+     "text": "and see how wet it came up.",
+     "from": 7401,
+     "to": 7452
+    },
+    {
+     "text": "Now imagine your pump has failed.",
+     "from": 7452,
+     "to": 7515
+    },
+    {
+     "text": "You cannot clear the water, and you cannot tell how fast it is rising.",
+     "from": 7515,
+     "to": 7649
+    }
+   ]
+  },
+  {
+   "id": "chrono",
+   "comp": "Chrono",
    "chapter": null,
-   "from": 7136,
-   "dur": 659,
-   "start_s": 237.87,
+   "from": 7672,
+   "dur": 987,
+   "start_s": 255.72,
    "caps": [
     {
-     "text": "Then, in 1913, a prison doctor named Charles Goring did what Lombroso never had.",
-     "from": 7150,
-     "to": 7328
+     "text": "Two modern investigations suggest why Briggs might have been afraid.",
+     "from": 7685,
+     "to": 7821
     },
     {
-     "text": "He compared more than three thousand English convicts with ordinary men of the same age and background,",
-     "from": 7328,
-     "to": 7559
+     "text": "In 2007, the researcher Anne MacGregor retraced the voyage for a documentary.",
+     "from": 7821,
+     "to": 7976
     },
     {
-     "text": "measuring ninety-six traits.",
-     "from": 7559,
-     "to": 7621
+     "text": "She argued that Briggs's chronometer was off,",
+     "from": 7976,
+     "to": 8066
     },
     {
-     "text": "His conclusion was blunt.",
-     "from": 7621,
-     "to": 7677
+     "text": "placing him about a hundred and twenty miles west of where he thought he was.",
+     "from": 8066,
+     "to": 8221
     },
     {
-     "text": "There was no such thing as a criminal type.",
-     "from": 7677,
-     "to": 7773
+     "text": "And his pumps may have been fouled by coal dust and debris: the ship had carried coal on her previous voyage,",
+     "from": 8221,
+     "to": 8439
+    },
+    {
+     "text": "and had just been refitted.",
+     "from": 8439,
+     "to": 8493
+    },
+    {
+     "text": "A captain who cannot pump, and does not trust his position, wants land.",
+     "from": 8493,
+     "to": 8636
     }
    ]
   },
   {
-   "id": "fast",
-   "comp": "Fast",
-   "chapter": "A tenth of a second",
-   "from": 7796,
-   "dur": 881,
-   "start_s": 259.85,
-   "caps": [
-    {
-     "text": "So why didn't face reading die?",
-     "from": 7809,
-     "to": 7872
-    },
-    {
-     "text": "Because the instinct behind it never went away.",
-     "from": 7872,
-     "to": 7968
-    },
-    {
-     "text": "In 2006,",
-     "from": 7968,
-     "to": 7985
-    },
-    {
-     "text": "psychologists Janine Willis and Alexander Todorov showed people unfamiliar faces for just one tenth of a second.",
-     "from": 7985,
-     "to": 8213
-    },
-    {
-     "text": "That was enough.",
-     "from": 8213,
-     "to": 8246
-    },
-    {
-     "text": "People's snap ratings of trustworthiness,",
-     "from": 8246,
-     "to": 8329
-    },
-    {
-     "text": "competence and likeability closely matched ratings made with no time limit at all.",
-     "from": 8329,
-     "to": 8497
-    },
-    {
-     "text": "More time made them more confident, but it did not really change their minds.",
-     "from": 8497,
-     "to": 8654
-    }
-   ]
-  },
-  {
-   "id": "vote",
-   "comp": "Vote",
+   "id": "barrels",
+   "comp": "Barrels",
    "chapter": null,
-   "from": 8676,
-   "dur": 683,
-   "start_s": 289.21,
+   "from": 8658,
+   "dur": 899,
+   "start_s": 288.61,
    "caps": [
     {
-     "text": "And those snap judgments shape real decisions.",
-     "from": 8690,
-     "to": 8783
+     "text": "The other clue appeared when the cargo was unloaded.",
+     "from": 8672,
+     "to": 8778
     },
     {
-     "text": "In another study, people looked at pairs of election candidates they had never heard of,",
-     "from": 8783,
-     "to": 8961
+     "text": "Nine of the barrels were empty.",
+     "from": 8778,
+     "to": 8840
     },
     {
-     "text": "and simply chose which face looked more competent.",
-     "from": 8961,
-     "to": 9062
+     "text": "They were made of red oak, a more porous wood than the white oak of the rest.",
+     "from": 8840,
+     "to": 8997
     },
     {
-     "text": "The more competent-looking face had won about seventy percent of the time.",
-     "from": 9062,
-     "to": 9211
+     "text": "In 2006, the chemist Andrea Sella, at University College London,",
+     "from": 8997,
+     "to": 9127
     },
     {
-     "text": "Nobody consulted a chart.",
-     "from": 9211,
-     "to": 9262
+     "text": "built a replica of the hold and ignited vapour inside it.",
+     "from": 9127,
+     "to": 9243
     },
     {
-     "text": "The chart was already in their heads.",
-     "from": 9262,
-     "to": 9337
+     "text": "The result was a pressure wave: a frightening blast that left paper models of the barrels unburned.",
+     "from": 9243,
+     "to": 9444
+    },
+    {
+     "text": "Fumes, a bang, no scorch marks.",
+     "from": 9444,
+     "to": 9507
+    },
+    {
+     "text": "That fits too.",
+     "from": 9507,
+     "to": 9535
     }
    ]
   },
   {
-   "id": "court",
-   "comp": "Court",
+   "id": "island",
+   "comp": "Island",
+   "chapter": "The island",
+   "from": 9558,
+   "dur": 797,
+   "start_s": 318.59,
+   "caps": [
+    {
+     "text": "Both explanations lead to the same place.",
+     "from": 9571,
+     "to": 9651
+    },
+    {
+     "text": "The last entry on the ship's log slate puts her at eight in the morning on November the twenty-fifth,",
+     "from": 9651,
+     "to": 9848
+    },
+    {
+     "text": "about six miles from Santa Maria, in the Azores.",
+     "from": 9848,
+     "to": 9941
+    },
+    {
+     "text": "Land was in sight.",
+     "from": 9941,
+     "to": 9976
+    },
+    {
+     "text": "If Briggs believed his ship was filling, or about to explode,",
+     "from": 9976,
+     "to": 10095
+    },
+    {
+     "text": "the sensible thing was to put everyone in the boat, take the papers and instruments,",
+     "from": 10095,
+     "to": 10258
+    },
+    {
+     "text": "and stand off until the danger passed.",
+     "from": 10258,
+     "to": 10332
+    }
+   ]
+  },
+  {
+   "id": "sailed",
+   "comp": "Sailed",
    "chapter": null,
-   "from": 9359,
-   "dur": 869,
-   "start_s": 311.98,
+   "from": 10355,
+   "dur": 670,
+   "start_s": 345.16,
    "caps": [
     {
-     "text": "The darkest example comes from the courtroom.",
-     "from": 9373,
-     "to": 9464
+     "text": "The danger never came.",
+     "from": 10368,
+     "to": 10412
     },
     {
-     "text": "In 2015,",
-     "from": 9464,
-     "to": 9481
+     "text": "The Mary Celeste did not sink, and she did not explode.",
+     "from": 10412,
+     "to": 10521
     },
     {
-     "text": "researchers showed photographs of men convicted of first-degree murder in Florida to raters who knew nothing about the cases.",
-     "from": 9481,
-     "to": 9735
+     "text": "With nobody at the wheel, she sailed on alone for nine days, and hundreds of miles,",
+     "from": 10521,
+     "to": 10685
     },
     {
-     "text": "Men whose faces were rated less trustworthy were more likely to have been sentenced to death rather than life in prison.",
-     "from": 9735,
-     "to": 9979
+     "text": "until the Dei Gratia found her.",
+     "from": 10685,
+     "to": 10746
     },
     {
-     "text": "And the same pattern appeared in the faces of men who were later exonerated.",
-     "from": 9979,
-     "to": 10133
+     "text": "No trace of the ten people in the small boat was ever found.",
+     "from": 10746,
+     "to": 10865
     },
     {
-     "text": "Innocent men, judged by their faces.",
-     "from": 10133,
-     "to": 10206
+     "text": "On the winter Atlantic, in an open boat, they did not need a monster.",
+     "from": 10865,
+     "to": 11002
     }
    ]
   },
   {
-   "id": "mirror",
-   "comp": "Mirror",
-   "chapter": "The real map",
-   "from": 10229,
-   "dur": 772,
-   "start_s": 340.95,
-   "caps": [
-    {
-     "text": "So here is the strange truth about face reading.",
-     "from": 10242,
-     "to": 10343
-    },
-    {
-     "text": "The old charts were not random.",
-     "from": 10343,
-     "to": 10408
-    },
-    {
-     "text": "Lavater's noble foreheads, Lombroso's criminal jaws,",
-     "from": 10408,
-     "to": 10517
-    },
-    {
-     "text": "the lucky noses of the face-reading manuals: they are a fairly honest map of the snap judgments human beings share.",
-     "from": 10517,
-     "to": 10758
-    },
-    {
-     "text": "What they are not is a map of character.",
-     "from": 10758,
-     "to": 10842
-    },
-    {
-     "text": "They describe the person looking, not the person being looked at.",
-     "from": 10842,
-     "to": 10978
-    }
-   ]
-  },
-  {
-   "id": "end",
-   "comp": "End",
+   "id": "close",
+   "comp": "Close",
    "chapter": null,
-   "from": 11001,
-   "dur": 734,
-   "start_s": 366.69,
+   "from": 11024,
+   "dur": 784,
+   "start_s": 367.48,
    "caps": [
     {
-     "text": "FitzRoy looked at a young man's nose and saw weakness.",
-     "from": 11014,
-     "to": 11118
+     "text": "That is the real mystery of the Mary Celeste.",
+     "from": 11038,
+     "to": 11124
     },
     {
-     "text": "History looked at the same face and saw one of the most determined minds of the century.",
-     "from": 11118,
-     "to": 11287
+     "text": "Not what came out of the sea, but what a careful captain believed, in one frightening hour,",
+     "from": 11124,
+     "to": 11300
     },
     {
-     "text": "The next time a face tells you everything you need to know about someone,",
-     "from": 11287,
-     "to": 11428
+     "text": "with that wet iron rod in his hand.",
+     "from": 11300,
+     "to": 11367
     },
     {
-     "text": "it might be worth remembering whose nose almost missed the boat.",
-     "from": 11428,
-     "to": 11551
+     "text": "The ship was trying to tell him she was fine.",
+     "from": 11367,
+     "to": 11454
     },
     {
-     "text": "The face tells you about your first impression.",
-     "from": 11551,
-     "to": 11641
+     "text": "A story told the rest of us she was haunted.",
+     "from": 11454,
+     "to": 11539
     },
     {
-     "text": "Only time tells you about the person.",
-     "from": 11641,
-     "to": 11712
+     "text": "And for more than a century, we believed the story.",
+     "from": 11539,
+     "to": 11637
+    },
+    {
+     "text": "For another mystery that ends in evidence, watch the Dyatlov Pass video next.",
+     "from": 11637,
+     "to": 11785
     }
    ]
   }
