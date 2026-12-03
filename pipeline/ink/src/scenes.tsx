@@ -1,636 +1,508 @@
 import React from 'react';
-import {W, H, INK, SNOW, CREAM, RED, AMBER, SERIF, SANS, ip, rng, Sky, Snow, Ridge, Tent, Hiker, Pine, Label, Cam, Card, Marker} from './kit';
-import {DeadTree, Fog} from './kit';
-import {InkOpenScene} from './InkOpen';
+import {W, H, INK, CREAM, RED, AMBER, SERIF, SANS, ip, rng, Sky, Snow, Ridge, Label, Cam, Card, Fog, DeadTree} from './kit';
 
 type P = {f: number; D: number};
-const slopeY = (x: number) => 620 + (x / W) * 360; // open-scene slope
+const PAPER = '#e8e2d4';
 
-// ---------- 1. cold open ----------
-export const Open: React.FC<P> = ({f, D}) => <InkOpenScene f={f * 590 / D} />;
+// ---------- shared drawing helpers (face-reading video) ----------
+// Generic profile head facing right, origin = front of neck at shoulder line. nose/brow/jaw tweak the outline.
+export const profilePath = (nose = 0, brow = 0, jaw = 0) =>
+	`M -70 0 L -78 -120 Q -120 -250 -40 -320 Q 40 -360 100 -300 Q 118 -270 ${112 + brow} -222 L ${118 + brow} -205 Q 112 -196 108 -190 ` +
+	`L ${146 + nose} -138 Q ${150 + nose} -128 ${138 + nose * 0.6} -124 L 112 -122 Q 122 -112 116 -104 Q 124 -96 116 -88 ` +
+	`Q ${112 + jaw} -70 ${108 + jaw} -58 Q ${100 + jaw} -38 64 -36 L 50 0 Z`;
 
-// ---------- 2. thesis ----------
-export const Thesis: React.FC<P> = ({f, D}) => {
-	const p = f / D;
-	const pulse = 0.85 + 0.15 * Math.sin(f * 0.12);
-	return (
-		<>
-			<Sky id="night" />
-			<Cam z={1 + 0.06 * p} cx={W / 2} cy={700}>
-				<Tent x={W / 2 - 60} y={1010} s={3.1} cut={1} canvas="#7b7462" />
-				<circle cx={W / 2 + 110} cy={840} r={260 * pulse} fill="url(#redGlow)" opacity={0.35} />
-			</Cam>
-			<rect width={W} height={H} fill="#0c0c0c" opacity={0.35} />
-			<Label x={W / 2} y={250} text="THE CUT" serif size={150} o={ip(p, [0.08, 0.2], [0, 1])} />
-			<Label x={W / 2} y={320} text="NOT PROOF OF A MONSTER · THE BEST CLUE WE HAVE" size={28} o={ip(p, [0.3, 0.42], [0, 1])} color="#d6d0c3" />
-			<Snow f={f} n={90} wind={3} speed={2} seed={5} />
-		</>
-	);
-};
-
-// ---------- 3. the group ----------
-const Train: React.FC<{x: number; y: number; f: number}> = ({x, y, f}) => (
-	<g transform={`translate(${x} ${y})`} filter="url(#ps)">
-		{[0, 1, 2, 3].map((i) => (
-			<g key={i} transform={`translate(${-230 - i * 205} 0)`}>
-				<rect x={0} y={-80} width={195} height={70} rx={6} fill="#2a2826" />
-				{[20, 65, 110, 155].map((wx) => <rect key={wx} x={wx} y={-66} width={26} height={22} fill="#efe2c2" opacity={0.85} />)}
-				<circle cx={40} cy={-6} r={12} fill={INK} /><circle cx={155} cy={-6} r={12} fill={INK} />
-			</g>
-		))}
-		<rect x={-20} y={-100} width={200} height={90} rx={8} fill="#1c1b19" />
-		<rect x={120} y={-140} width={34} height={44} fill="#1c1b19" />
-		<rect x={-20} y={-122} width={70} height={30} fill="#1c1b19" />
-		<circle cx={20} cy={-6} r={16} fill={INK} /><circle cx={80} cy={-6} r={16} fill={INK} /><circle cx={140} cy={-6} r={16} fill={INK} />
-		{[0, 1, 2, 3, 4].map((i) => {
-			const k = ((f * 0.02 + i * 0.2) % 1);
-			return <circle key={i} cx={137 - k * 260} cy={-150 - k * 90} r={18 + k * 45} fill="#e6e2d9" opacity={0.65 * (1 - k)} />;
-		})}
+export const Head: React.FC<{x: number; y: number; s?: number; nose?: number; brow?: number; jaw?: number; fill?: string; flip?: boolean; o?: number; stroke?: string}> = ({x, y, s = 1, nose = 0, brow = 0, jaw = 0, fill = INK, flip, o = 1, stroke}) => (
+	<g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`} opacity={o}>
+		<path d={profilePath(nose, brow, jaw)} fill={fill} stroke={stroke ?? 'none'} strokeWidth={stroke ? 5 / s : 0} strokeLinejoin="round" />
 	</g>
 );
-export const Group: React.FC<P> = ({f, D}) => {
-	const p = f / D;
-	const tx = ip(p, [0, 0.55], [-200, 1500], true);
-	const r = rng(7);
-	return (
-		<>
-			<Sky id="day" />
-			<Ridge seed={21} base={600} amp={110} fill="#a7b6c9" />
-			<g fill="#6f6b64">
-				{Array.from({length: 18}, (_, i) => {
-					const h = 60 + r() * 120;
-					return <g key={i}><rect x={40 + i * 46} y={620 - h} width={38} height={h} stroke="#141414" strokeWidth={2.5} /><rect x={40 + i * 46} y={620 - h} width={38} height={h} fill="url(#hatchFine)" opacity={0.35} />{Array.from({length: Math.floor(h / 26)}, (_, k) => <rect key={k} x={48 + i * 46} y={632 - h + k * 26} width={8} height={11} fill="#efe2c2" opacity={0.8} />)}</g>;
-				})}
-				<rect x={300} y={430} width={14} height={80} /><rect x={520} y={460} width={12} height={60} />
-			</g>
-			<rect x={-50} y={620} width={W + 100} height={500} fill="url(#snowfield)" />
-			<rect x={-50} y={700} width={W + 100} height={8} fill="#3a3835" />
-			<Train x={tx} y={700} f={f} />
-			<Label x={W / 2} y={150} text="SVERDLOVSK · 23 JANUARY 1959" size={40} color={INK} o={ip(p, [0.03, 0.12], [0, 1])} />
-			<g opacity={ip(p, [0.5, 0.58], [0, 1])}>
-				<rect x={0} y={650} width={W} height={430} fill="#1a1918" opacity={0.88} />
-				{Array.from({length: 10}, (_, i) => (
-					<Hiker key={i} x={300 + i * 112} y={830} s={0.85} walking={false} color={i === 0 ? CREAM : '#d9d5cc'} opacity={ip(p, [0.52 + i * 0.015, 0.56 + i * 0.015], [0, 1])} />
-				))}
-				<Label x={300} y={695} text="IGOR DYATLOV · 23" size={24} color={CREAM} o={ip(p, [0.65, 0.7], [0, 1])} />
-				<Label x={W - 80} y={760} text="10 HIKERS" serif size={70} anchor="end" color={CREAM} />
-				<Label x={W - 80} y={805} text="GOAL: MT OTORTEN · CATEGORY III" size={22} anchor="end" color="#d9d5cc" o={ip(p, [0.8, 0.86], [0, 1])} />
-			</g>
-		</>
-	);
-};
 
-// ---------- 4. Yudin ----------
-export const Yudin: React.FC<P> = ({f, D}) => {
-	const p = f / D;
-	const ridgeY = (x: number) => 760 - Math.sin(x / 400) * 30;
-	const turn = 0.28;
-	return (
-		<>
-			<Sky id="grey" />
-			<Ridge seed={31} base={560} amp={200} fill="#8796ac" cap="#d6dde6" />
-			<Ridge seed={33} base={690} amp={60} fill="#a8b4c4" />
-			<path d={`M -400 ${H + 100} L -400 760 Q 600 700 1000 760 T ${W + 400} 740 L ${W + 400} ${H + 100} Z`} fill="url(#snowfield)" filter="url(#ps)" />
-			{Array.from({length: 10}, (_, i) => {
-				const isY = i === 9;
-				let x = 1450 - i * 115 + f * 1.6;
-				let flip = false, op = 1, walking = true;
-				if (isY && p > turn) {
-					const back = (p - turn) * D;
-					x = 1450 - i * 115 + turn * D * 1.6 - back * 1.4;
-					flip = true; op = ip(p, [turn + 0.1, 0.75], [1, 0]);
-				}
-				return <Hiker key={i} x={x - 400} y={ridgeY(x - 400) + 10} s={0.8} phase={f * 0.2 + i * 0.7} flip={flip} color={isY ? '#5a5752' : INK} opacity={op} walking={walking} />;
-			})}
-			<Label x={W / 2} y={170} text="28 JANUARY · YURI YUDIN TURNS BACK" size={38} color={INK} o={ip(p, [0.3, 0.38], [0, 1])} />
-			<Label x={W / 2} y={230} text="the only one who came home" serif size={44} color="#2b2a28" o={ip(p, [0.55, 0.65], [0, 1])} />
-			<Snow f={f} n={70} wind={1.5} speed={1.4} seed={9} color="#ffffff" />
-		</>
-	);
-};
+// Tall Victorian gentleman: frock coat + top hat (generic, no likeness)
+const Gent: React.FC<{x: number; y: number; s?: number; hat?: boolean; flip?: boolean; color?: string; o?: number; sway?: number}> = ({x, y, s = 1, hat = true, flip, color = INK, o = 1, sway = 0}) => (
+	<g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s}) rotate(${sway})`} opacity={o} fill={color}>
+		<path d="M -10 0 L -6 -90 L 6 -90 L 10 0 L 22 0 L 16 -100 Z" />
+		<path d="M -14 0 L -10 -100 L -22 -100 L -26 0 Z" />
+		<path d="M -34 -60 Q -40 -150 -26 -190 Q 0 -206 26 -190 Q 40 -150 34 -60 Q 0 -40 -34 -60 Z" />
+		<path d="M 24 -180 Q 40 -130 30 -96" stroke={color} strokeWidth={10} strokeLinecap="round" fill="none" />
+		<rect x={-8} y={-212} width={16} height={18} />
+		<ellipse cx={2} cy={-226} rx={16} ry={19} />
+		<path d="M 16 -228 L 24 -220 L 16 -216 Z" />
+		{hat && <g><rect x={-15} y={-288} width={32} height={50} rx={2} /><rect x={-26} y={-242} width={54} height={7} rx={3} /></g>}
+	</g>
+);
 
-// ---------- cross section (camp + slab) ----------
-const L0 = (x: number) => 300 + (x - 200) * 0.387; // ground
-const sT = (x: number) => L0(x) - 58; // snow top
-const CUTX = 820;
-export const Section: React.FC<{f: number; dig: number; tent: number; accum?: number; crack?: number; slide?: number; squash?: number; labels?: boolean}> = ({f, dig, tent, accum = 0, crack = 0, slide = 0, squash = 0}) => {
-	const platY = sT(CUTX) + 42 * dig;
-	const xEnd = 200 + (platY + 58 - 300) / 0.387;
-	const snowPath = `M -200 ${sT(-200)} L ${CUTX} ${sT(CUTX)} L ${CUTX} ${platY} L ${xEnd} ${platY} L ${W + 200} ${sT(W + 200)} L ${W + 200} ${L0(W + 200)} L -200 ${L0(-200)} Z`;
-	const ground = `M -200 ${L0(-200)} L ${W + 200} ${L0(W + 200)} L ${W + 200} ${H + 200} L -200 ${H + 200} Z`;
-	// accumulated wind slab above the cut
-	const a = accum * 46;
-	const slab = `M ${CUTX - 420} ${sT(CUTX - 420)} L ${CUTX - 380} ${sT(CUTX - 380) - a * 0.6} Q ${CUTX - 200} ${sT(CUTX - 200) - a * 1.2} ${CUTX - 10} ${sT(CUTX) - a} L ${CUTX} ${sT(CUTX)} Z`;
-	const sl = slide * 160;
+// Two-masted brig silhouette
+const Ship: React.FC<{x: number; y: number; s?: number; f?: number; o?: number}> = ({x, y, s = 1, f = 0, o = 1}) => {
+	const rock = Math.sin(f * 0.04) * 1.5;
 	return (
-		<g>
-			<path d={ground} fill="#2a2826" />
-			<path d={snowPath} fill="url(#nightsnow)" filter="url(#ps)" />
-			<path d={`M -200 ${sT(-200)} L ${CUTX} ${sT(CUTX)}`} stroke="#b8b4ab" strokeWidth={3} />
-			{accum > 0 && (
-				<g transform={`translate(${sl} ${sl * 0.387 + slide * 30})`}>
-					<path d={slab} fill="#e9e5dc" filter="url(#psl)" />
-					{crack > 0 && <path d={`M ${CUTX - 420} ${sT(CUTX - 420) + 2} L ${CUTX - 400} ${sT(CUTX - 400) - 20 * crack} L ${CUTX - 410} ${sT(CUTX - 410) - 40 * crack}`} stroke={RED} strokeWidth={5} fill="none" />}
+		<g transform={`translate(${x} ${y}) scale(${s}) rotate(${rock})`} opacity={o}>
+			<path d="M -300 -40 L 290 -40 L 250 30 L -260 30 Z" fill={INK} />
+			<path d="M -300 -40 L -360 -70" stroke={INK} strokeWidth={6} />
+			{[-130, 110].map((mx, i) => (
+				<g key={i} stroke={INK}>
+					<line x1={mx} y1={-40} x2={mx} y2={-420} strokeWidth={9} />
+					{[0, 1, 2].map((k) => <line key={k} x1={mx - 110 + k * 20} y1={-150 - k * 95} x2={mx + 110 - k * 20} y2={-150 - k * 95} strokeWidth={6} />)}
+					{[0, 1, 2].map((k) => <path key={k} d={`M ${mx - 100 + k * 20} ${-150 - k * 95} Q ${mx} ${-108 - k * 95} ${mx + 100 - k * 20} ${-150 - k * 95}`} fill="#d9d4c8" strokeWidth={3} opacity={0.9} />)}
+					<line x1={mx} y1={-420} x2={mx + (i ? 300 : -230)} y2={-40} strokeWidth={2} opacity={0.6} />
 				</g>
-			)}
-			{tent > 0 && <Tent x={(CUTX + xEnd) / 2 + 10} y={platY + 2} s={0.34} collapse={squash} canvas="#a89a7c" rot={0} />}
+			))}
+			{[-220, -150, -80, -10, 60, 130, 200].map((px) => <rect key={px} x={px} y={-22} width={20} height={12} fill={AMBER} opacity={0.6} />)}
 		</g>
 	);
 };
 
-// ---------- 5. camp ----------
-export const Camp: React.FC<P> = ({f, D}) => {
-	const p = f / D;
-	const dig = ip(p, [0.3, 0.55], [0, 1], true);
-	const tent = p > 0.6 ? 1 : 0;
-	return (
-		<>
-			<Sky id="storm" />
-			<Ridge seed={41} base={380} amp={140} fill="#2f3a52" />
-			<Cam z={1.05 + 0.25 * ip(p, [0.25, 0.7], [0, 1], true)} cx={860} cy={470}>
-				<Section f={f} dig={dig} tent={tent} />
-				<g opacity={ip(p, [0.05, 0.15], [0, 1])}>
-					{[1350, 1460, 1570, 1690, 1810].map((x, i) => <Pine key={i} x={x} y={L0(x) - 40} s={0.55} />)}
-				</g>
-				<g opacity={ip(p, [0.72, 0.8], [0, 1])}>
-					<path d={`M 640 340 Q 740 330 805 ${sT(CUTX) + 12}`} stroke={RED} strokeWidth={4} fill="none" strokeDasharray="10 8" />
-					<Label x={560} y={330} text="THEY CUT INTO THE SLOPE" size={26} color={RED} />
-				</g>
-			</Cam>
-			<Label x={W / 2} y={120} text="KHOLAT SYAKHL · 1 FEBRUARY 1959" size={34} color={CREAM} o={ip(p, [0.04, 0.12], [0, 1])} />
-			<Snow f={f} n={200} wind={6} speed={3} seed={4} />
-		</>
-	);
-};
-
-// ---------- 6. silence ----------
-export const Silence: React.FC<P> = ({f, D}) => {
-	const p = f / D;
-	const day = Math.round(ip(p, [0.08, 0.38], [1, 12]) * (p < 0.55 ? 1 : 0) + (p >= 0.55 ? ip(p, [0.55, 0.75], [12, 20]) : 0));
-	const tele = ip(p, [0.3, 0.4], [0, 1]);
-	const stamp = ip(p, [0.42, 0.46], [2, 1]);
-	return (
-		<>
-			<Sky id="night" />
-			<Snow f={f} n={60} wind={1} speed={1} seed={12} />
-			<Card x={720} y={540} w={420} h={480} rot={-3}>
-				<rect x={-210} y={-240} width={420} height={110} rx={6} fill="#7a2618" />
-				<text x={0} y={-168} textAnchor="middle" fontFamily={SANS} fontSize={40} fill={CREAM} letterSpacing={8} fontWeight={700}>FEBRUARY</text>
-				<text x={0} y={110} textAnchor="middle" fontFamily={SERIF} fontSize={260} fill={INK}>{Math.max(1, day)}</text>
-				<text x={0} y={190} textAnchor="middle" fontFamily={SANS} fontSize={28} fill="#555" letterSpacing={6}>1959</text>
-			</Card>
-			<g opacity={tele} transform={`translate(${ip(tele, [0, 1], [80, 0])} 0)`}>
-				<Card x={1250} y={500} w={520} h={300} rot={4} fill="#e8e2d4">
-					<text x={-230} y={-90} fontFamily={SANS} fontSize={26} fill="#333" letterSpacing={5} fontWeight={700}>TELEGRAM</text>
-					<line x1={-230} y1={-70} x2={230} y2={-70} stroke="#333" strokeWidth={2} />
-					<text x={-230} y={-20} fontFamily={'"Courier 10 Pitch", Courier, monospace'} fontSize={28} fill="#333">EXPECTED BY: 12 FEB</text>
-					<text x={-230} y={25} fontFamily={'"Courier 10 Pitch", Courier, monospace'} fontSize={28} fill="#333">FROM: I. DYATLOV</text>
-					<g transform={`translate(20 90) rotate(-10) scale(${stamp * 0.85})`} opacity={ip(p, [0.42, 0.44], [0, 1])}>
-						<rect x={-150} y={-42} width={300} height={84} fill="none" stroke={RED} strokeWidth={6} rx={6} />
-						<text x={0} y={16} textAnchor="middle" fontFamily={SANS} fontSize={44} fontWeight={700} fill={RED} letterSpacing={4}>NO MESSAGE</text>
-					</g>
-				</Card>
-			</g>
-			<Label x={1250} y={790} text="20 FEBRUARY · SEARCH TEAMS SET OUT" size={32} color={AMBER} o={ip(p, [0.72, 0.8], [0, 1])} />
-		</>
-	);
-};
-
-// ---------- 7. tent found ----------
-const Item: React.FC<{x: number; y: number; o: number; kind: 'boot' | 'coat' | 'bread'; label: string}> = ({x, y, o, kind, label}) => (
-	<g transform={`translate(${x} ${y}) scale(${0.6 + 0.4 * o})`} opacity={o}>
-		<circle r={70} fill={CREAM} filter="url(#ps)" />
-		{kind === 'boot' && <path d="M -22 -40 L 8 -40 L 8 8 L 38 14 Q 44 30 30 32 L -22 32 Z" fill={INK} />}
-		{kind === 'coat' && <path d="M -30 -38 L -12 -44 L 0 -30 L 12 -44 L 30 -38 L 40 30 L 22 30 L 20 -6 L 16 34 L -16 34 L -20 -6 L -22 30 L -40 30 Z" fill={INK} />}
-		{kind === 'bread' && <path d="M -40 10 Q -40 -30 0 -30 Q 40 -30 40 10 L 40 24 L -40 24 Z M -20 -18 L -14 0 M 0 -22 L 6 -2 M 20 -18 L 26 0" fill={INK} stroke={CREAM} strokeWidth={3} />}
-		<Label x={0} y={108} text={label} size={24} color={CREAM} />
+const Water: React.FC<{f: number; y: number; dark?: boolean}> = ({f, y, dark}) => (
+	<g>
+		<rect x={-400} y={y} width={W + 800} height={H} fill={dark ? '#2c2b29' : '#8f8b84'} />
+		<rect x={-400} y={y} width={W + 800} height={H} fill="url(#hatchFine)" opacity={0.35} />
+		{Array.from({length: 14}, (_, i) => {
+			const yy = y + 14 + i * i * 3.2;
+			const off = (f * (0.6 + i * 0.08) + i * 97) % 240;
+			return <path key={i} d={`M ${-240 + off} ${yy} ${Array.from({length: 12}, (_, k) => `q 60 -6 120 0 t 120 0`).join(' ')}`} stroke={dark ? '#6d6a64' : '#d8d3c8'} strokeWidth={1.5 + i * 0.15} fill="none" opacity={0.6} />;
+		})}
 	</g>
 );
-export const TentFound: React.FC<P> = ({f, D}) => {
+
+const Rain: React.FC<{f: number; n?: number; seed?: number}> = ({f, n = 120, seed = 3}) => <Snow f={f} n={n} wind={0.8} speed={9} seed={seed} size={2} color="#d9d6cf" />;
+
+// ---------- 1. the nose ----------
+export const Nose: React.FC<P> = ({f, D}) => {
 	const p = f / D;
-	const sx = (x: number) => 560 + (x / W) * 240;
+	const z = ip(p, [0, 0.55, 1], [1, 1.25, 2.1], true);
+	const ring = ip(p, [0.72, 0.82], [0, 1]);
 	return (
 		<>
-			<Sky id="grey" />
-			<Ridge seed={51} base={470} amp={160} fill="#87837c" cap="#dfe5ec" />
-			<path d={`M -400 ${sx(-400)} L ${W + 400} ${sx(W + 400)} L ${W + 400} ${H + 300} L -400 ${H + 300} Z`} fill="url(#snowfield)" filter="url(#ps)" />
-			<Cam z={1 + 0.22 * ip(p, [0, 0.6], [0, 1], true)} cx={980} cy={700}>
-				<Tent x={980} y={sx(980) + 6} s={0.9} collapse={0.75} cut={ip(p, [0.72, 0.85], [0, 1])} snowCover={1} canvas="#a59878" />
-				{[0, 1, 2].map((i) => {
-					const x = ip(p, [0, 0.35], [-200 - i * 120, 470 - i * 130], true);
-					return <Hiker key={i} x={x} y={sx(x) + 8} s={0.95} phase={p < 0.35 ? f * 0.2 + i : 0} walking={p < 0.35} color="#2b2a28" />;
-				})}
+			<Sky id="dawn" />
+			<Cam z={z} cx={1220} cy={560}>
+				<Ridge seed={4} base={640} amp={50} fill="#4a4844" step={90} />
+				<g>{[0, 1, 2, 3, 4, 5, 6].map((i) => <rect key={i} x={60 + i * 120} y={470 - (i % 3) * 40} width={100} height={200 + (i % 3) * 40} fill="#3a3835" stroke={INK} strokeWidth={2} />)}</g>
+				<Ship x={560} y={700} s={0.8} f={f} />
+				<Water f={f} y={700} />
+				<rect x={900} y={740} width={W} height={400} fill="#3c3a36" />
+				<rect x={900} y={740} width={W} height={400} fill="url(#hatch)" opacity={0.35} />
+				<line x1={900} y1={740} x2={W + 400} y2={740} stroke={INK} strokeWidth={6} />
+				<Gent x={1080} y={760} s={1.2} />
+				<Gent x={1300} y={760} s={1.1} hat={false} flip />
+				<circle cx={1272} cy={514} r={44 * ring} fill="none" stroke={RED} strokeWidth={4} opacity={ring} />
 			</Cam>
-			<DeadTree x={1820} y={1160} s={2.6} seed={29} sway={Math.sin(f * 0.04) * 0.5} />
-			<Label x={W / 2} y={130} text="26 FEBRUARY · THE TENT IS FOUND" size={38} color={INK} o={ip(p, [0.02, 0.1], [0, 1])} />
-			<Item x={1380} y={300} o={ip(p, [0.42, 0.48], [0, 1])} kind="boot" label="BOOTS" />
-			<Item x={1560} y={300} o={ip(p, [0.48, 0.54], [0, 1])} kind="coat" label="COATS" />
-			<Item x={1740} y={300} o={ip(p, [0.54, 0.6], [0, 1])} kind="bread" label="FOOD" />
-			<Label x={1230} y={980} text="CUT OPEN FROM THE INSIDE" size={34} color={RED} o={ip(p, [0.8, 0.88], [0, 1])} />
-			<Snow f={f} n={40} wind={1} speed={0.8} seed={14} color="#ffffff" />
+			<Fog f={f} y={640} o={0.35} seed={3} />
+			<Rain f={f} />
+			<Label x={W - 120} y={160} text="LONDON · SEPTEMBER 1831" anchor="end" size={30} o={ip(p, [0.05, 0.15, 0.6, 0.7], [0, 1, 1, 0])} />
 		</>
 	);
 };
 
-// ---------- 8. tracks ----------
-export const Tracks: React.FC<P> = ({f, D}) => {
+// ---------- 2. thesis ----------
+export const Thesis: React.FC<P> = ({f, D}) => {
 	const p = f / D;
-	const reveal = ip(p, [0.08, 0.8], [0, 1]);
-	const T = {x: 260, y: 230}, F = {x: 1680, y: 880};
+	const a = ip(p, [0.55, 0.65], [0, 1]), b = ip(p, [0.78, 0.88], [0, 1]);
 	return (
 		<>
-			<rect width={W} height={H} fill="url(#snowfield)" />
-			<Cam z={1.15} px={ip(p, [0, 1], [-220, 220], true)} py={ip(p, [0, 1], [-140, 120], true)}>
-				{Array.from({length: 40}, (_, i) => {
-					const r = rng(100 + i);
-					return <path key={i} d={`M ${r() * W} ${r() * H} q 60 -8 140 0`} stroke="#bdb9b0" strokeWidth={3} fill="none" opacity={0.6} />;
-				})}
-				<g filter="url(#ps)">
-					{Array.from({length: 11}, (_, i) => <Pine key={i} x={1480 + i * 70 + (i % 2) * 30} y={940 + (i % 3) * 40} s={0.6} snowy />)}
-				</g>
-				<Tent x={T.x} y={T.y} s={0.35} collapse={0.75} snowCover={1} cut={1} canvas="#a59878" />
-				{Array.from({length: 9}, (_, lane) => {
-					const off = (lane - 4) * 16;
-					const steps = 46;
-					return (
-						<g key={lane}>
-							{Array.from({length: steps}, (_, k) => {
-								const t = k / steps;
-								if (t > reveal) return null;
-								const x = T.x + 80 + (F.x - T.x - 120) * t + off * 0.6 + Math.sin(t * 9 + lane) * 14;
-								const y = T.y + 30 + (F.y - T.y - 60) * t + off + (k % 2 ? 6 : -6);
-								const fade = t > 0.33 ? ip(t, [0.33, 0.45], [1, 0.25]) : 1;
-								return <ellipse key={k} cx={x} cy={y} rx={6} ry={3.6} fill="#2b2a28" opacity={0.85 * fade} transform={`rotate(25 ${x} ${y})`} />;
-							})}
-						</g>
-					);
-				})}
-				<g opacity={ip(p, [0.3, 0.4], [0, 1])}>
-					<Label x={520} y={300} text="SOCKS" size={22} color={INK} />
-					<Label x={700} y={430} text="ONE SHOE" size={22} color={INK} />
-					<Label x={900} y={480} text="BAREFOOT" size={22} color={INK} />
-				</g>
-				<g opacity={ip(p, [0.75, 0.85], [0, 1])}>
-					<path d={`M ${T.x + 60} ${T.y - 80} L ${F.x - 40} ${F.y - 150}`} stroke={RED} strokeWidth={3} strokeDasharray="12 10" />
-					<Label x={(T.x + F.x) / 2 + 40} y={(T.y + F.y) / 2 - 140} text="≈ 1.5 KM TO THE FOREST" size={30} color={RED} />
-				</g>
+			<rect width={W} height={H} fill="#1d1c1a" />
+			<Cam z={1 + 0.05 * p}>
+				<circle cx={620} cy={520} r={420} fill="url(#lampPool)" />
+				<Head x={560} y={900} s={2.1} fill="#0d0d0d" stroke="#5a5650" />
+				<path d="M 860 610 L 1010 560" stroke={RED} strokeWidth={4} strokeDasharray="10 8" opacity={ip(p, [0.15, 0.25], [0, 1])} />
+				<circle cx={862} cy={612} r={8} fill={RED} opacity={ip(p, [0.15, 0.25], [0, 1])} />
 			</Cam>
-			<Snow f={f} n={50} wind={2} speed={1} seed={16} color="#87837c" size={2.4} />
+			<Label x={1080} y={430} text="A FACE IS" size={34} anchor="start" o={ip(p, [0.4, 0.5], [0, 1])} />
+			<Label x={1080} y={540} text="wrong about them" serif size={84} anchor="start" o={a} />
+			<text x={1080} y={660} fontFamily={SERIF} fontSize={84} fill={CREAM} opacity={b}>right about <tspan fill={RED}>us</tspan></text>
 		</>
 	);
 };
 
-// ---------- 9. pine ----------
-export const PineScene: React.FC<P> = ({f, D}) => {
+// ---------- 3. ancient charts ----------
+const FaceMap: React.FC<{p: number}> = ({p}) => (
+	<g>
+		<ellipse cx={0} cy={0} rx={150} ry={200} fill="none" stroke={INK} strokeWidth={4} />
+		{/* mountains as features */}
+		<path d="M -110 -120 L -70 -160 L -40 -130 L 0 -175 L 40 -130 L 70 -160 L 110 -120" fill="none" stroke={INK} strokeWidth={3} />
+		<path d="M -90 -40 Q -60 -60 -30 -40 M 30 -40 Q 60 -60 90 -40" stroke={INK} strokeWidth={4} fill="none" />
+		<path d="M 0 -30 L -22 50 L 22 50 Z" fill="none" stroke={RED} strokeWidth={4} opacity={ip(p, [0.55, 0.65], [0, 1])} />
+		<path d="M -50 110 Q 0 130 50 110" stroke={INK} strokeWidth={4} fill="none" />
+		{[[-150, -150, 'FOREHEAD'], [-170, -40, 'EYES'], [-150, 60, 'NOSE'], [-150, 130, 'MOUTH']].map(([x, y, t], i) => (
+			<g key={i}><line x1={(x as number) + 10} y1={y as number} x2={(x as number) + 60} y2={y as number} stroke={INK} strokeWidth={1.5} /><text x={(x as number) - 4} y={(y as number) + 6} textAnchor="end" fontFamily={SANS} fontSize={18} letterSpacing={3} fill={i === 2 ? RED : INK}>{t as string}</text></g>
+		))}
+	</g>
+);
+export const Old: React.FC<P> = ({f, D}) => {
 	const p = f / D;
-	const fire = ip(p, [0.08, 0.2], [0, 1]) * (0.7 + 0.3 * Math.sin(f * 0.7) * Math.sin(f * 0.31));
-	const sY = (x: number) => 380 + (1 - x / W) * -0 + (x / W) * 520;
 	return (
 		<>
-			<Sky id="night" />
-			<Ridge seed={61} base={460} amp={120} fill="#1d2a45" />
-			<path d={`M -400 ${sY(-400)} L ${W + 400} ${sY(W + 400)} L ${W + 400} ${H + 300} L -400 ${H + 300} Z`} fill="url(#nightsnow)" filter="url(#ps)" />
-			<Cam z={1.05} px={ip(p, [0, 0.45, 1], [120, 120, -180], true)}>
-				<g filter="url(#ps)">
-					{[1280, 1420, 1780, 1880].map((x, i) => <Pine key={i} x={x} y={sY(x) + 30} s={0.9 + (i % 2) * 0.2} />)}
-					<Pine x={1600} y={sY(1600) + 40} s={1.7} />
-				</g>
-				<circle cx={1560} cy={sY(1560) + 30} r={200} fill="url(#amberGlow)" opacity={0.7 * fire} />
-				<path d={`M 1540 ${sY(1560) + 34} l 20 -40 l 18 40 z`} fill={AMBER} opacity={fire} />
-				<Marker x={1500} y={sY(1500) + 40} o={ip(p, [0.25, 0.3], [0, 1])} />
-				<Marker x={1650} y={sY(1650) + 46} o={ip(p, [0.28, 0.33], [0, 1])} />
-				{[1180, 820, 480].map((x, i) => <Marker key={i} x={x} y={sY(x) + 10} o={ip(p, [0.55 + i * 0.06, 0.6 + i * 0.06], [0, 1])} />)}
-				<g opacity={ip(p, [0.75, 0.85], [0, 1])}>
-					<path d={`M 1300 ${sY(1300) - 40} L 260 ${sY(260) - 40}`} stroke={CREAM} strokeWidth={3} strokeDasharray="10 10" />
-					<path d={`M 260 ${sY(260) - 40} l 24 -14 l -2 26 z`} fill={CREAM} />
-					<Label x={700} y={sY(700) - 70} text="TOWARD THE TENT" size={26} color={CREAM} />
-				</g>
-			</Cam>
-			<DeadTree x={60} y={1180} s={3} seed={11} sway={Math.sin(f * 0.05) * 0.6} />
-			<Label x={W / 2} y={120} text="THE PINE AT THE FOREST EDGE · FIRST TWO FOUND HERE" size={30} color={CREAM} o={ip(p, [0.3, 0.38], [0, 1])} />
-			<Snow f={f} n={120} wind={2.5} speed={1.8} seed={18} />
-		</>
-	);
-};
-
-// ---------- 10. ravine + case closed ----------
-export const Ravine: React.FC<P> = ({f, D}) => {
-	const p = f / D;
-	const folder = ip(p, [0.5, 0.6], [0, 1], true);
-	return (
-		<>
-			<Sky id="night" />
-			<Cam z={1 + 0.1 * p}>
-				<path d="M -200 420 L 640 470 Q 820 980 960 990 Q 1100 980 1280 470 L 2200 420 L 2200 1300 L -200 1300 Z" fill="#1c1b19" filter="url(#ps)" />
-				<path d="M 700 560 Q 820 600 960 600 Q 1100 600 1220 560 Q 1140 990 960 990 Q 780 990 700 560 Z" fill="url(#snowfield)" opacity={0.92} />
-				{[0, 1, 2, 3].map((i) => <Marker key={i} x={880 + i * 55} y={940 - (i % 2) * 14} o={ip(p, [0.15 + i * 0.04, 0.2 + i * 0.04], [0, 1])} color="#b8b4ab" />)}
-				<g opacity={ip(p, [0.1, 0.2], [0, 1])}>
-					<path d="M 1320 600 L 1320 960 M 1300 600 L 1340 600 M 1300 960 L 1340 960" stroke={CREAM} strokeWidth={4} />
-					<Label x={1360} y={800} text="4 M OF SNOW" size={30} anchor="start" />
-				</g>
-				<Label x={W / 2} y={200} text="4 MAY 1959 · THE LAST FOUR" size={38} o={ip(p, [0.03, 0.1], [0, 1])} />
-			</Cam>
-			<rect width={W} height={H} fill="#000" opacity={0.55 * folder} />
-			<g transform={`translate(${ip(folder, [0, 1], [700, 0])} 0)`} opacity={folder}>
-				<Card x={W / 2} y={560} w={980} h={600} rot={-2} fill="#cfc7b5">
-					<rect x={-490} y={-330} width={300} height={60} rx={8} fill="#cfc7b5" />
-					<text x={-430} y={-200} fontFamily={'"Courier 10 Pitch", Courier, monospace'} fontSize={34} fill="#3a2f1f">CRIMINAL CASE · 1959</text>
-					<text x={-430} y={-130} fontFamily={'"Courier 10 Pitch", Courier, monospace'} fontSize={34} fill="#3a2f1f">CAUSE OF DEATH:</text>
-					<text x={-430} y={-50} fontFamily={SERIF} fontSize={58} fill="#2a2116" fontStyle="italic">“a compelling natural force”</text>
-					<g transform={`translate(160 150) rotate(-12) scale(${ip(p, [0.68, 0.72], [2.2, 1])})`} opacity={ip(p, [0.68, 0.7], [0, 1])}>
-						<rect x={-230} y={-62} width={460} height={124} fill="none" stroke={RED} strokeWidth={8} rx={8} />
-						<text x={0} y={24} textAnchor="middle" fontFamily={SANS} fontSize={66} fontWeight={700} fill={RED} letterSpacing={6}>CASE CLOSED</text>
+			<rect width={W} height={H} fill="#24221f" />
+			<rect width={W} height={H} fill="url(#hatchFine)" opacity={0.25} />
+			<Cam z={1.02 + 0.06 * p} px={ip(p, [0, 1], [-40, 40])}>
+				<Card x={560} y={560} w={620} h={620} rot={-4} o={ip(p, [0, 0.1], [0, 1])}>
+					<text x={0} y={-240} textAnchor="middle" fontFamily={SERIF} fontSize={44} fill={INK}>ΦΥΣΙΟΓΝΩΜΟΝΙΚΑ</text>
+					<g transform="translate(40 20) scale(0.92)">
+						<Head x={-60} y={200} s={0.95} fill="none" stroke={INK} />
+						<path d="M 80 -100 L 200 -100 M 90 -40 L 200 -40 M 70 20 L 200 20" stroke={INK} strokeWidth={2} />
+						{[0, 1, 2, 3, 4].map((i) => <line key={i} x1={-220} y1={240 + i * 18} x2={200} y2={240 + i * 18} stroke="#6a6660" strokeWidth={2} />)}
 					</g>
-					<text x={-430} y={240} fontFamily={SANS} fontSize={26} fill="#5a4a30" letterSpacing={4} opacity={ip(p, [0.8, 0.86], [0, 1])}>FILES SENT TO A SECRET ARCHIVE</text>
 				</Card>
+				<Card x={1340} y={560} w={600} h={640} rot={3} o={ip(p, [0.25, 0.35], [0, 1])}>
+					<text x={0} y={-250} textAnchor="middle" fontFamily={SERIF} fontSize={52} fill={INK}>麻衣神相</text>
+					<g transform="translate(60 20) scale(0.92)"><FaceMap p={p} /></g>
+				</Card>
+			</Cam>
+			<Label x={560} y={175} text="ANCIENT GREECE" size={28} o={ip(p, [0.05, 0.15], [0, 1])} />
+			<Label x={1340} y={175} text="CHINA · THE HEMP-ROBED MASTER" size={28} o={ip(p, [0.3, 0.4], [0, 1])} />
+		</>
+	);
+};
+
+// ---------- 4. Macbeth ----------
+const Curtain: React.FC<{x: number; flip?: boolean; open: number; f: number}> = ({x, flip, open, f}) => (
+	<g transform={`translate(${x} 0) scale(${flip ? -1 : 1} 1)`}>
+		<path d={`M 0 -20 L ${520 - open * 260} -20 Q ${470 - open * 260 + Math.sin(f * 0.03) * 6} 500 ${560 - open * 260} ${H + 20} L 0 ${H + 20} Z`} fill="#2e2c29" stroke={INK} strokeWidth={5} />
+		{[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M ${60 + i * (90 - open * 45)} -20 Q ${40 + i * (90 - open * 45)} 500 ${70 + i * (95 - open * 45)} ${H + 20}`} stroke={INK} strokeWidth={3} fill="none" opacity={0.7} />)}
+	</g>
+);
+export const Macbeth: React.FC<P> = ({f, D}) => {
+	const p = f / D;
+	const open = ip(p, [0, 0.2], [0, 1], true);
+	return (
+		<>
+			<rect width={W} height={H} fill="#141312" />
+			<ellipse cx={W / 2} cy={760} rx={620} ry={260} fill="url(#lampPool)" opacity={1.6} />
+			<rect x={0} y={800} width={W} height={300} fill="#3a3733" />
+			<rect x={0} y={800} width={W} height={300} fill="url(#hatch)" opacity={0.4} />
+			<line x1={0} y1={800} x2={W} y2={800} stroke={INK} strokeWidth={6} />
+			<g>
+				<Gent x={820} y={810} s={1.25} hat={false} />
+				<path d="M 790 528 L 800 508 L 812 524 L 824 504 L 836 524 L 848 508 L 856 528 Z" fill={AMBER} stroke={INK} strokeWidth={2} />
+				<Gent x={1120} y={810} s={1.25} hat={false} flip color="#2a2826" />
+			</g>
+			<Curtain x={-40} open={open} f={f} />
+			<Curtain x={W + 40} flip open={open} f={f} />
+			<g opacity={ip(p, [0.25, 0.35], [0, 1])}>
+				<text x={W / 2} y={180} textAnchor="middle" fontFamily={SERIF} fontStyle="italic" fontSize={58} fill={CREAM}>“There's no art</text>
+				<text x={W / 2} y={260} textAnchor="middle" fontFamily={SERIF} fontStyle="italic" fontSize={58} fill={CREAM}>To find the mind's construction in the <tspan fill={RED}>face</tspan>”</text>
+				<text x={W / 2} y={320} textAnchor="middle" fontFamily={SANS} fontSize={24} letterSpacing={5} fill="#bdb7aa">MACBETH · ACT 1, SCENE 4</text>
 			</g>
 		</>
 	);
 };
 
-// ---------- 11. theories ----------
-export const Theories: React.FC<P> = ({f, D}) => {
+// ---------- 5. Lavater: the silhouette machine ----------
+export const Lavater: React.FC<P> = ({f, D}) => {
 	const p = f / D;
-	const q = ip(p, [0.62, 0.72], [0, 1]);
-	const cards = [
-		{x: 470, y: 470, rot: -6, t: 0.12, label: 'WEAPONS TEST', kind: 0},
-		{x: 960, y: 430, rot: 3, t: 0.22, label: 'LIGHTS IN THE SKY', kind: 1},
-		{x: 1450, y: 480, rot: 7, t: 0.32, label: 'A YETI?', kind: 2},
-	];
+	const flick = 0.9 + 0.08 * Math.sin(f * 0.11);
+	const draw = ip(p, [0.3, 0.75], [0, 1]);
 	return (
 		<>
-			<rect width={W} height={H} fill="#121110" />
-			<Snow f={f} n={70} wind={0.6} speed={0.6} seed={22} color="#77736c" />
-			{cards.map((c, i) => {
-				const o = ip(p, [c.t, c.t + 0.06], [0, 1]) * (1 - 0.7 * q);
-				const dy = ip(p, [c.t, c.t + 0.08], [80, 0], true) + Math.sin(f * 0.03 + i) * 8;
-				return (
-					<Card key={i} x={c.x} y={c.y + dy} w={400} h={480} rot={c.rot} o={o} fill="#e9e0c9">
-						<rect x={-170} y={-210} width={340} height={330} fill="#2c2b29" />
-						<path d="M -170 120 L -100 40 L -40 90 L 40 -10 L 110 70 L 170 20 L 170 120 Z" fill="#3c3a37" />
-						{c.kind === 0 && <><path d={`M -120 60 Q 0 -80 130 -170`} stroke={AMBER} strokeWidth={6} fill="none" /><circle cx={130} cy={-170} r={14} fill="#ffffff" /></>}
-						{c.kind === 1 && [[-60, -120], [20, -150], [90, -90]].map(([x, y], k) => <g key={k}><circle cx={x} cy={y} r={50} fill="url(#starGlow)" /><circle cx={x} cy={y} r={10} fill="#ffffff" /></g>)}
-						{c.kind === 2 && <path d="M -30 110 L -40 30 Q -70 -10 -40 -60 Q -30 -110 10 -110 Q 50 -100 50 -60 Q 80 -20 60 30 L 40 110 L 15 110 L 10 50 L -5 50 L -10 110 Z" fill="#0d0d0d" />}
-						<text x={0} y={190} textAnchor="middle" fontFamily={SANS} fontSize={30} fontWeight={700} fill={INK} letterSpacing={4}>{c.label}</text>
-					</Card>
-				);
-			})}
-			<g opacity={q}>
-				<Label x={W / 2} y={880} text="Why abandon the only shelter?" serif size={84} />
-			</g>
+			<rect width={W} height={H} fill="#1a1917" />
+			<Cam z={1.05 + 0.08 * p} cx={900} cy={560}>
+				{/* candle */}
+				<circle cx={330} cy={520} r={360 * flick} fill="url(#amberGlow)" opacity={0.6} />
+				<rect x={318} y={540} width={24} height={110} fill={CREAM} stroke={INK} strokeWidth={3} />
+				<path d={`M 330 ${538 - 34 * flick} Q 342 515 330 538 Q 318 515 330 ${538 - 34 * flick} Z`} fill="#fff3d6" />
+				<rect x={280} y={648} width={100} height={14} fill={INK} />
+				{/* sitter */}
+				<rect x={560} y={760} width={170} height={16} fill={INK} /><rect x={570} y={776} width={12} height={150} fill={INK} /><rect x={708} y={776} width={12} height={150} fill={INK} />
+				<rect x={560} y={560} width={16} height={216} fill={INK} />
+				<Head x={640} y={770} s={0.85} fill="#0e0e0e" />
+				{/* screen with shadow */}
+				<rect x={980} y={240} width={520} height={640} fill="#efe6cf" stroke={INK} strokeWidth={6} />
+				<rect x={980} y={240} width={520} height={640} fill="url(#hatchLight)" opacity={0.12} />
+				<Head x={1150} y={800} s={1.5} fill="#151515" o={0.85} />
+				<path d={profilePath()} transform="translate(1150 800) scale(1.5)" fill="none" stroke={RED} strokeWidth={2.4} strokeDasharray="2600" strokeDashoffset={2600 * (1 - draw)} />
+				<line x1={1000} y1={880} x2={1000} y2={980} stroke={INK} strokeWidth={8} /><line x1={1480} y1={880} x2={1480} y2={980} stroke={INK} strokeWidth={8} />
+			</Cam>
+			<Label x={150} y={190} text="J. K. LAVATER · ZÜRICH · 1770s" anchor="start" size={30} o={ip(p, [0.05, 0.15], [0, 1])} />
+			<Label x={150} y={250} text="Essays on Physiognomy" serif size={44} anchor="start" o={ip(p, [0.15, 0.25], [0, 1])} />
 		</>
 	);
 };
 
-// ---------- 12. logic ----------
-export const Logic: React.FC<P> = ({f, D}) => {
+// ---------- 6. Darwin's autobiography ----------
+export const DarwinQuote: React.FC<P> = ({f, D}) => {
 	const p = f / D;
-	const L = ip(p, [0.08, 0.16], [0, 1]);
-	const R = ip(p, [0.45, 0.53], [0, 1]);
-	const press = ip(p, [0.55, 0.7], [0, 1], true);
+	const u = ip(p, [0.55, 0.7], [0, 1]);
+	const lines = ['He was an ardent disciple of Lavater,', '… and he doubted whether any one', 'with my nose could possess sufficient', 'energy and determination for the voyage.'];
 	return (
 		<>
-			<Sky id="night" />
-			<g opacity={L}>
-				<rect x={120} y={160} width={780} height={760} rx={18} fill="#1e1d1b" filter="url(#ps)" />
-				<Label x={510} y={250} text="DANGER OUTSIDE" size={36} />
-				<Tent x={510} y={700} s={0.9} glow={0.8} canvas="#8e8470" />
-				{[0, 1, 2].map((i) => <path key={i} d={`M ${180 + i * 30} ${420 + i * 60} l 120 40`} stroke="#b8b4ab" strokeWidth={6} markerEnd="" opacity={0.7} />)}
-				<Label x={510} y={850} text="→ YOU STAY IN" size={32} color="#e6e2d9" />
-			</g>
-			<g opacity={R}>
-				<rect x={1020} y={160} width={780} height={760} rx={18} fill="#1e1d1b" filter="url(#ps)" />
-				<Label x={1410} y={250} text="DANGER IS THE TENT" size={36} color={RED} />
-				<g transform={`translate(0 ${-200 * (1 - press)})`}>
-					<path d="M 1150 470 L 1690 430 L 1700 540 L 1160 580 Z" fill="#e9e5dc" filter="url(#ps)" />
-					<Label x={1425} y={520} text="WEIGHT" size={26} color={INK} />
-				</g>
-				<Tent x={1410} y={700} s={0.9} collapse={press * 0.6} cut={ip(p, [0.7, 0.8], [0, 1])} canvas="#8e8470" />
-				<Label x={1410} y={850} text="→ YOU CUT YOUR WAY OUT" size={32} color={RED} o={ip(p, [0.78, 0.86], [0, 1])} />
-			</g>
+			<rect width={W} height={H} fill="#22201d" />
+			<rect width={W} height={H} fill="url(#hatchFine)" opacity={0.2} />
+			<Cam z={1 + 0.07 * p} cx={W / 2} cy={480}>
+				<Card x={W / 2} y={470} w={1240} h={600} rot={-1.5}>
+					<text x={-560} y={-220} fontFamily={SANS} fontSize={22} letterSpacing={5} fill="#5a5650">CHARLES DARWIN · AUTOBIOGRAPHY</text>
+					{lines.map((l, i) => (
+						<text key={i} x={-560} y={-110 + i * 92} fontFamily={SERIF} fontStyle="italic" fontSize={58} fill={INK} opacity={ip(p, [0.08 + i * 0.1, 0.16 + i * 0.1], [0, 1])}>{l}</text>
+					))}
+					<line x1={-560 + 130} y1={-110 + 2 * 92 + 14} x2={-560 + 130 + 220 * u} y2={-110 + 2 * 92 + 14} stroke={RED} strokeWidth={6} />
+				</Card>
+			</Cam>
 		</>
 	);
 };
 
-// ---------- 13. science ----------
-export const Science: React.FC<P> = ({f, D}) => {
+// ---------- 7. the voyage ----------
+const route: [number, number][] = [[880, 300], [760, 470], [720, 620], [640, 760], [560, 840], [500, 880], [470, 790], [430, 640], [340, 560], [140, 560], [60, 600]];
+export const Falsely: React.FC<P> = ({f, D}) => {
 	const p = f / D;
-	const items = [
-		{y: '2019', t: 'Case reopened', s: 'Russian prosecutors', at: 0.05},
-		{y: '2020', t: 'Avalanche named as cause', s: 'Official conclusion', at: 0.15},
-		{y: '2021', t: 'Gaume & Puzrin', s: 'Communications Earth & Environment', at: 0.62},
-	];
+	const k = ip(p, [0.05, 0.7], [0, 1], true);
+	let d = `M ${route[0][0]} ${route[0][1]}`;
+	route.slice(1).forEach(([x, y]) => (d += ` L ${x} ${y}`));
+	const idx = k * (route.length - 1), i0 = Math.floor(idx), fr = idx - i0;
+	const a = route[Math.min(i0, route.length - 1)], b = route[Math.min(i0 + 1, route.length - 1)];
+	const sx = a[0] + (b[0] - a[0]) * fr, sy = a[1] + (b[1] - a[1]) * fr;
 	return (
 		<>
-			<rect width={W} height={H} fill="#1b1a18" />
-			<Cam px={ip(p, [0, 1], [-120, 160], true)}>
-				<line x1={160} y1={620} x2={1800} y2={620} stroke={CREAM} strokeWidth={4} opacity={0.7} />
-				{items.map((it, i) => {
-					const o = ip(p, [it.at, it.at + 0.06], [0, 1]);
-					const x = 400 + i * 560;
-					return (
-						<g key={i} opacity={o}>
-							<circle cx={x} cy={620} r={14} fill={i === 2 ? AMBER : CREAM} />
-							<Card x={x} y={430} w={440} h={240} rot={i === 1 ? 2 : -2} fill="#ece3cf">
-								<text x={0} y={-40} textAnchor="middle" fontFamily={SERIF} fontSize={90} fill={INK}>{it.y}</text>
-								<text x={0} y={30} textAnchor="middle" fontFamily={SANS} fontSize={30} fontWeight={700} fill={INK}>{it.t}</text>
-								<text x={0} y={76} textAnchor="middle" fontFamily={SANS} fontSize={17} fill="#555" letterSpacing={1}>{it.s}</text>
-							</Card>
-						</g>
-					);
-				})}
-				{['SLOPE TOO GENTLE?', 'NO VISIBLE DEBRIS?'].map((t, i) => (
-					<g key={i} opacity={ip(p, [0.3 + i * 0.08, 0.36 + i * 0.08], [0, 1])} transform={`translate(${720 + i * 360} ${800}) rotate(${i ? 4 : -5})`}>
-						<rect x={-160} y={-50} width={320} height={100} fill="#e8d3c8" filter="url(#ps)" />
-						<text x={0} y={12} textAnchor="middle" fontFamily={SANS} fontSize={28} fontWeight={700} fill="#7a2618">{t}</text>
+			<rect width={W} height={H} fill="#2a2825" />
+			<Cam z={1.02} px={ip(p, [0, 1], [30, -30])}>
+				<Card x={W / 2} y={470} w={1500} h={680} rot={-1}>
+					<g transform="translate(-700 -340) scale(0.875 0.78)">
+						{/* rough continents */}
+						<path d="M 820 200 Q 900 160 980 220 Q 1040 300 960 340 Q 900 320 860 290 Z" fill="#b7b1a4" stroke={INK} strokeWidth={3} />
+						<path d="M 980 330 Q 1080 380 1060 520 Q 1020 640 960 560 Q 930 450 980 330 Z" fill="#b7b1a4" stroke={INK} strokeWidth={3} />
+						<path d="M 420 420 Q 520 430 560 520 Q 590 640 520 760 Q 480 820 470 700 Q 440 600 400 520 Z" fill="#b7b1a4" stroke={INK} strokeWidth={3} />
+						<path d="M 200 200 Q 380 160 470 260 Q 430 360 330 380 Q 250 330 200 200 Z" fill="#b7b1a4" stroke={INK} strokeWidth={3} />
+						{[0, 1, 2, 3, 4, 5, 6, 7].map((i) => <line key={i} x1={0} y1={100 * i + 40} x2={1600} y2={100 * i + 40} stroke="#9a958b" strokeWidth={1} />)}
+						<path d={d} fill="none" stroke={INK} strokeWidth={3} strokeDasharray="12 10" opacity={0.35} />
+						<path d={d} fill="none" stroke={RED} strokeWidth={4} strokeDasharray="3000" strokeDashoffset={3000 * (1 - k)} pathLength={3000} />
+						<circle cx={sx} cy={sy} r={10} fill={RED} />
+						<text x={890} y={285} fontFamily={SANS} fontSize={20} letterSpacing={3} fill={INK}>ENGLAND</text>
+						<text x={580} y={700} fontFamily={SANS} fontSize={20} letterSpacing={3} fill={INK} opacity={ip(p, [0.3, 0.4], [0, 1])}>THE ANDES</text>
+						<text x={150} y={540} fontFamily={SANS} fontSize={20} letterSpacing={3} fill={INK} opacity={ip(p, [0.55, 0.62], [0, 1])}>GALÁPAGOS</text>
 					</g>
+				</Card>
+			</Cam>
+			<Label x={W - 220} y={95} text="H.M.S. BEAGLE · 1831–1836" anchor="end" size={30} o={ip(p, [0.05, 0.15], [0, 1])} />
+			<g opacity={ip(p, [0.74, 0.84], [0, 1])}>
+				<rect x={0} y={0} width={W} height={H} fill="#0d0d0d" opacity={0.9} />
+				<text x={W / 2} y={470} textAnchor="middle" fontFamily={SERIF} fontStyle="italic" fontSize={64} fill={CREAM}>“…my nose had</text>
+				<text x={W / 2} y={560} textAnchor="middle" fontFamily={SERIF} fontStyle="italic" fontSize={64} fill={RED}>spoken falsely.”</text>
+			</g>
+		</>
+	);
+};
+
+// ---------- 8. Lombroso ----------
+export const Lombroso: React.FC<P> = ({f, D}) => {
+	const p = f / D;
+	const r = rng(11);
+	const cards = Array.from({length: 12}, (_, i) => ({x: 250 + (i % 6) * 285, y: 300 + Math.floor(i / 6) * 330, nose: (r() - 0.5) * 30, brow: (r() - 0.5) * 24, jaw: r() * 26, rot: (r() - 0.5) * 6}));
+	const cal = ip(p, [0.45, 0.75], [0, 1], true);
+	return (
+		<>
+			<rect width={W} height={H} fill="#1f1e1c" />
+			<Cam z={1 + 0.1 * p} cx={W / 2} cy={460}>
+				{cards.map((c, i) => (
+					<Card key={i} x={c.x} y={c.y} w={230} h={290} rot={c.rot} o={ip(p, [i * 0.02, i * 0.02 + 0.08], [0, 1])}>
+						<Head x={-30} y={110} s={0.55} nose={c.nose} brow={c.brow} jaw={c.jaw} fill="#2a2826" />
+						<text x={0} y={128} textAnchor="middle" fontFamily="Courier New, monospace" fontSize={18} fill={INK}>N° {101 + i}</text>
+					</Card>
 				))}
-				<g opacity={ip(p, [0.72, 0.8], [0, 1])}>
-					<Hiker x={1520} y={980} s={0.9} walking={false} pack={false} poles={false} color="#2b2a28" />
-					<Hiker x={1680} y={980} s={0.9} walking={false} pack={false} poles={false} color="#2b2a28" flip />
-					<Label x={1600} y={1030} text="EPFL · ETH ZURICH" size={22} />
+				{/* calipers on one card */}
+				<g transform={`translate(${cards[8].x + 20} ${cards[8].y - 60}) rotate(${-10 + cal * 18})`} opacity={ip(p, [0.4, 0.48], [0, 1])}>
+					<path d="M 0 0 Q -60 80 -20 170" stroke={RED} strokeWidth={6} fill="none" />
+					<path d="M 0 0 Q 60 80 20 170" stroke={RED} strokeWidth={6} fill="none" />
+					<circle r={10} fill={RED} />
 				</g>
 			</Cam>
+			<Label x={W / 2} y={110} text="C. LOMBROSO · CRIMINAL MAN · 1876" size={30} o={ip(p, [0.05, 0.15], [0, 1])} />
 		</>
 	);
 };
 
-// ---------- 14. slab ----------
-export const Slab: React.FC<P> = ({f, D}) => {
+// ---------- 9. Galton composites ----------
+export const Galton: React.FC<P> = ({f, D}) => {
 	const p = f / D;
-	const accum = ip(p, [0.15, 0.55], [0.05, 1]);
-	const hours = Math.round(ip(p, [0.15, 0.58], [0, 9]));
-	const crack = ip(p, [0.6, 0.66], [0, 1]);
-	const slide = ip(p, [0.68, 0.78], [0, 1], true);
-	const squash = ip(p, [0.74, 0.8], [0, 0.7]);
+	const r = rng(5);
+	const faces = Array.from({length: 8}, () => ({dx: (r() - 0.5) * 120, dy: (r() - 0.5) * 60, nose: (r() - 0.5) * 40, brow: (r() - 0.5) * 30, jaw: r() * 30}));
+	const merge = ip(p, [0.15, 0.6], [1, 0], true);
 	return (
 		<>
-			<Sky id="storm" />
-			<Cam z={1.35} cx={700} cy={430}>
-				<Section f={f} dig={1} tent={1} accum={accum} crack={crack} slide={slide} squash={squash} />
-				{p < 0.6 && Array.from({length: 7}, (_, i) => {
-					const k = ((f * 0.012 + i / 7) % 1);
-					return <path key={i} d={`M ${120 + k * 520} ${180 + i * 22 + k * 160} l 70 20`} stroke="#e1ddd4" strokeWidth={4} strokeLinecap="round" opacity={0.7 * Math.sin(k * Math.PI)} />;
-				})}
-				<Label x={330} y={160} text="WIND" size={24} color="#e1ddd4" o={ip(p, [0.12, 0.2], [0, 1]) * (p < 0.6 ? 1 : 0)} />
+			<rect width={W} height={H} fill="#151413" />
+			<Cam z={1 + 0.06 * p} cx={700} cy={500}>
+				<rect x={360} y={140} width={680} height={760} fill="#c9c2b2" stroke={INK} strokeWidth={8} />
+				<rect x={360} y={140} width={680} height={760} fill="url(#hatchLight)" opacity={0.2} />
+				{faces.map((c, i) => (
+					<Head key={i} x={620 + c.dx * merge} y={820 + c.dy * merge} s={1.25} nose={c.nose * merge} brow={c.brow * merge} jaw={c.jaw * merge + 6} fill="#1c1b1a" o={0.12 + 0.05 * (1 - merge)} />
+				))}
+				<Head x={620} y={826} s={1.25} jaw={6} fill="none" stroke={RED} o={ip(p, [0.55, 0.65], [0, 0.9])} />
 			</Cam>
-			<g opacity={ip(p, [0.15, 0.2], [0, 1])}>
-				<rect x={1480} y={110} width={330} height={150} rx={14} fill="#1b1a18" opacity={0.8} />
-				<Label x={1645} y={175} text="AFTER THE CUT" size={20} color="#b8b4ab" />
-				<Label x={1645} y={240} text={`+${hours} h`} serif size={70} color={hours >= 9 ? AMBER : CREAM} />
+			<Label x={1530} y={200} text="F. GALTON · COMPOSITE PORTRAITS" size={26} o={ip(p, [0.05, 0.15], [0, 1])} />
+			<g opacity={ip(p, [0.35, 0.45], [0, 1])}>
+				{['“the features of the', 'composites are much', 'better looking than', 'those of the components.”'].map((l, i) => (
+					<text key={i} x={1530} y={330 + i * 74} textAnchor="middle" fontFamily={SERIF} fontStyle="italic" fontSize={52} fill={i === 2 ? RED : CREAM}>{l}</text>
+				))}
 			</g>
-			<Label x={W / 2} y={1000} text="SLAB ≈ THE SIZE OF A LARGE CAR" size={34} color={CREAM} o={ip(p, [0.82, 0.9], [0, 1])} />
-			<Snow f={f} n={150} wind={7} speed={2.4} seed={24} />
 		</>
 	);
 };
 
-// ---------- 15. frozen simulation ----------
-export const Frozen: React.FC<P> = ({f, D}) => {
+// ---------- 10. Goring ----------
+export const Goring: React.FC<P> = ({f, D}) => {
 	const p = f / D;
-	const fall = ip(p, [0.12, 0.55], [0, 1]);
-	const pts = React.useMemo(() => {
-		const r = rng(77);
-		return Array.from({length: 360}, (_, i) => ({gx: (i % 30), gy: Math.floor(i / 30), j: r()}));
-	}, []);
-	const bars = [0.55, 0.8, 0.95, 0.7, 0.45];
+	const g1 = ip(p, [0.15, 0.45], [0, 1], true), g2 = ip(p, [0.3, 0.6], [0, 1], true);
+	const curve = (h: number, sx: number) => {
+		let d = `M -500 0`;
+		for (let x = -500; x <= 500; x += 20) d += ` L ${x} ${-h * Math.exp(-((x - sx) ** 2) / (2 * 150 ** 2))}`;
+		return d;
+	};
 	return (
 		<>
-			<rect width={W} height={H} fill="#131211" />
-			{Array.from({length: 25}, (_, i) => <line key={i} x1={i * 80} y1={0} x2={i * 80} y2={H} stroke="#232220" strokeWidth={2} />)}
-			{Array.from({length: 14}, (_, i) => <line key={i} x1={0} y1={i * 80} x2={W} y2={i * 80} stroke="#232220" strokeWidth={2} />)}
-			<Label x={560} y={140} text="SNOW SIMULATION · CODE FROM DISNEY'S FROZEN" size={26} color="#e6e2d9" o={ip(p, [0.03, 0.1], [0, 1])} />
-			<rect x={140} y={820} width={840} height={30} fill="#3a3835" />
-			<g fill="none" stroke={CREAM} strokeWidth={4} opacity={0.9}>
-				<circle cx={260} cy={790} r={28} />
-				<path d="M 290 780 L 520 770 L 700 780 L 900 790 L 900 812 L 700 812 L 520 815 L 290 815 Z" />
+			<rect width={W} height={H} fill="#262421" />
+			<Cam z={1.02 + 0.04 * p}>
+				<Card x={W / 2} y={520} w={1400} h={720} rot={0.8}>
+					<g transform="translate(0 200)">
+						<line x1={-560} y1={0} x2={560} y2={0} stroke={INK} strokeWidth={3} />
+						{Array.from({length: 23}, (_, i) => <line key={i} x1={-550 + i * 50} y1={0} x2={-550 + i * 50} y2={10} stroke={INK} strokeWidth={2} />)}
+						<path d={curve(360 * g1, -10)} fill="none" stroke={INK} strokeWidth={5} />
+						<path d={curve(340 * g2, 10)} fill="none" stroke={RED} strokeWidth={5} strokeDasharray="14 10" />
+						<text x={-560} y={60} fontFamily="Courier New, monospace" fontSize={26} fill={INK}>HEAD · JAW · EAR · FOREHEAD … 96 TRAITS</text>
+						<text x={-540} y={-400} fontFamily={SANS} fontSize={24} letterSpacing={4} fill={INK} opacity={g1}>■ ORDINARY MEN</text>
+						<text x={-540} y={-360} fontFamily={SANS} fontSize={24} letterSpacing={4} fill={RED} opacity={g2}>■ 3,000+ CONVICTS</text>
+					</g>
+				</Card>
+			</Cam>
+			<Label x={W / 2} y={120} text="C. GORING · THE ENGLISH CONVICT · 1913" size={30} o={ip(p, [0.03, 0.12], [0, 1])} />
+			<g opacity={ip(p, [0.7, 0.78], [0, 1])}>
+				<rect x={W / 2 - 430} y={300} width={860} height={130} fill="#141414" opacity={0.85} transform="rotate(-4 960 365)" />
+				<text x={W / 2} y={392} textAnchor="middle" fontFamily={SANS} fontWeight={700} fontSize={64} letterSpacing={8} fill={RED} transform="rotate(-4 960 365)">NO CRIMINAL TYPE</text>
 			</g>
-			<circle cx={260} cy={790} r={60} fill="url(#redGlow)" opacity={ip(p, [0.6, 0.68], [0, 0.8])} />
-			<circle cx={420} cy={795} r={80} fill="url(#redGlow)" opacity={ip(p, [0.63, 0.7], [0, 0.8])} />
-			<Label x={260} y={885} text="SKULL" size={22} color={RED} o={ip(p, [0.6, 0.68], [0, 1])} />
-			<Label x={430} y={885} text="CHEST" size={22} color={RED} o={ip(p, [0.63, 0.7], [0, 1])} />
-			{pts.map((d, i) => {
-				const x0 = 250 + d.gx * 22, y0 = 160 + d.gy * 22;
-				const land = 760 - (11 - d.gy) * 12 - Math.sin(d.gx / 4) * 10;
-				const y = y0 + (land - y0) * Math.min(1, fall * (1.2 + d.j * 0.3));
-				return <circle key={i} cx={x0 + (fall > 0.9 ? (d.j - 0.5) * 8 : 0)} cy={y} r={6} fill="#e9e5dc" opacity={0.85} />;
-			})}
-			<g opacity={ip(p, [0.35, 0.42], [0, 1])}>
-				<rect x={1180} y={240} width={620} height={560} rx={14} fill="#1e1d1b" filter="url(#ps)" />
-				<Label x={1490} y={310} text="+ CRASH-TEST DATA" size={28} color="#e6e2d9" />
-				{bars.map((b, i) => <rect key={i} x={1260 + i * 105} y={740 - 360 * b * ip(p, [0.42 + i * 0.03, 0.55 + i * 0.03], [0, 1])} width={70} height={360 * b * ip(p, [0.42 + i * 0.03, 0.55 + i * 0.03], [0, 1])} fill={i === 2 ? RED : '#6d6a64'} />)}
-				<line x1={1240} y1={742} x2={1760} y2={742} stroke={CREAM} strokeWidth={3} />
-			</g>
-			<Label x={W / 2} y={1010} text="RESULT: INJURIES CONSISTENT WITH THE 1959 FINDINGS" size={30} color={CREAM} o={ip(p, [0.75, 0.83], [0, 1])} />
 		</>
 	);
 };
 
-// ---------- 16. replay ----------
-export const Replay: React.FC<P> = ({f, D}) => {
+// ---------- 11. a tenth of a second ----------
+export const Fast: React.FC<P> = ({f, D}) => {
 	const p = f / D;
-	const hit = ip(p, [0.12, 0.2], [0, 1], true);
-	const shake = p > 0.18 && p < 0.24 ? Math.sin(f * 3) * 8 : 0;
-	const cut = ip(p, [0.3, 0.38], [0, 1]);
-	const fire = ip(p, [0.72, 0.8], [0, 1]) * (0.75 + 0.25 * Math.sin(f * 0.6));
+	const flash = ip(p, [0.18, 0.2, 0.23, 0.26], [0, 1, 1, 0]);
+	const bars = [['TRUSTWORTHY', 0.72], ['COMPETENT', 0.55], ['LIKEABLE', 0.66]] as const;
+	const sweep = ip(p, [0.05, 0.3], [0, 360]);
 	return (
-		<Cam z={1.08} px={ip(p, [0.35, 0.9], [-380, 380], true) + shake} cx={W / 2} cy={700}>
-			<Sky id="night" />
-			<Ridge seed={3} base={560} amp={170} fill="#1b2944" cap="#3f5276" />
-			<path d={`M -900 ${slopeY(-900)} L ${W + 900} ${slopeY(W + 900)} L ${W + 900} ${H + 400} L -900 ${H + 400} Z`} fill="url(#nightsnow)" filter="url(#ps)" />
-			<g transform={`translate(${-260 + hit * 230} ${-120 + hit * 95})`} opacity={ip(p, [0.05, 0.1], [0, 1])}>
-				<path d={`M 700 ${slopeY(700) - 70} L 900 ${slopeY(900) - 40} L 930 ${slopeY(930)} L 690 ${slopeY(690)} Z`} fill="#e9e5dc" filter="url(#psl)" />
+		<>
+			<rect width={W} height={H} fill="#121211" />
+			<g transform="translate(520 520)">
+				<circle r={300} fill="#e8e2d4" stroke={INK} strokeWidth={10} />
+				{Array.from({length: 60}, (_, i) => <line key={i} x1={0} y1={-280} x2={0} y2={i % 5 ? -262 : -240} stroke={INK} strokeWidth={i % 5 ? 2 : 5} transform={`rotate(${i * 6})`} />)}
+				<path d={`M 0 0 L 0 -270 A 270 270 0 ${sweep > 180 ? 1 : 0} 1 ${270 * Math.sin((sweep * Math.PI) / 180)} ${-270 * Math.cos((sweep * Math.PI) / 180)} Z`} fill={RED} opacity={0.18} />
+				<line x1={0} y1={0} x2={0} y2={-250} stroke={RED} strokeWidth={6} transform={`rotate(${sweep})`} />
+				<rect x={-20} y={-340} width={40} height={40} fill={INK} />
+				<circle r={14} fill={INK} />
+				<Head x={-60} y={200} s={0.95} fill={INK} o={flash} />
 			</g>
-			<Tent x={900} y={slopeY(820) + 2} s={0.55} collapse={hit * 0.7} glow={ip(p, [0.15, 0.2], [0.9, 0])} cut={cut} canvas="#8e8470" />
-			{Array.from({length: 9}, (_, i) => {
-				const t = ip(p, [0.4 + i * 0.015, 0.95], [0, 1]);
-				if (t <= 0) return null;
-				const x = 980 + t * 1250 - i * 34;
-				return <Hiker key={i} x={x} y={slopeY(x) + 4} s={0.38} phase={f * 0.2 + i} pack={false} poles={false} color="#121212" opacity={ip(t, [0, 0.05], [0, 1])} />;
-			})}
-			{Array.from({length: 6}, (_, i) => <Pine key={i} x={2300 + i * 80} y={slopeY(2300 + i * 80) + 20} s={0.8} />)}
-			<circle cx={2280} cy={slopeY(2280)} r={220} fill="url(#amberGlow)" opacity={fire} />
-			<Snow f={f} n={210} wind={5} speed={3} seed={2} />
-		</Cam>
+			<text x={1000} y={330} fontFamily={SERIF} fontSize={150} fill={CREAM} opacity={ip(p, [0.28, 0.36], [0, 1])}><tspan fill={RED}>0.1</tspan> sec</text>
+			{bars.map(([t, v], i) => (
+				<g key={t} transform={`translate(1000 ${470 + i * 110})`} opacity={ip(p, [0.42 + i * 0.07, 0.5 + i * 0.07], [0, 1])}>
+					<text x={0} y={-14} fontFamily={SANS} fontSize={24} letterSpacing={4} fill="#cfc9bc">{t}</text>
+					<rect x={0} y={0} width={640} height={22} fill="none" stroke="#6b675f" strokeWidth={2} />
+					<rect x={0} y={0} width={640 * v * ip(p, [0.45 + i * 0.07, 0.62 + i * 0.07], [0, 1], true)} height={22} fill={CREAM} />
+				</g>
+			))}
+			<Label x={W - 120} y={150} text="WILLIS & TODOROV · 2006" anchor="end" size={26} o={ip(p, [0.05, 0.15], [0, 1])} />
+		</>
 	);
 };
 
-// ---------- 17. doubt ----------
-export const Doubt: React.FC<P> = ({f, D}) => {
+// ---------- 12. ballots ----------
+export const Vote: React.FC<P> = ({f, D}) => {
 	const p = f / D;
-	const tilt = ip(p, [0.35, 0.6], [0, -6], true) + Math.sin(f * 0.05) * 0.6;
-	const forItems = ['Cut slope', 'Wind loading', 'Injuries match'];
-	const against = ['Gentle slope', 'Little debris'];
+	const pick = ip(p, [0.35, 0.45], [0, 1]);
+	return (
+		<>
+			<rect width={W} height={H} fill="#272522" />
+			<Cam z={1 + 0.05 * p}>
+				{[0, 1].map((i) => (
+					<Card key={i} x={640 + i * 640} y={530} w={440} h={520} rot={i ? 2 : -2}>
+						<Head x={-60} y={210} s={1.1} jaw={i ? 22 : 0} nose={i ? -8 : 10} brow={i ? 8 : -4} fill="#2b2927" />
+						<text x={0} y={250} textAnchor="middle" fontFamily="Courier New, monospace" fontSize={26} fill={INK}>CANDIDATE {i ? 'B' : 'A'}</text>
+						{i === 1 && <path d="M -150 -170 L -100 -110 L 0 -240" stroke={RED} strokeWidth={14} fill="none" strokeLinecap="round" strokeDasharray="400" strokeDashoffset={400 * (1 - pick)} />}
+					</Card>
+				))}
+			</Cam>
+			<Label x={W / 2} y={170} text="WHICH FACE LOOKS MORE COMPETENT?" size={34} o={ip(p, [0.05, 0.15, 0.52, 0.58], [0, 1, 1, 0])} />
+			<text x={W / 2} y={200} textAnchor="middle" fontFamily={SERIF} fontSize={84} fill={CREAM} opacity={ip(p, [0.6, 0.7], [0, 1])}>won ≈ <tspan fill={RED}>70%</tspan> of races</text>
+		</>
+	);
+};
+
+// ---------- 13. courtroom ----------
+export const Court: React.FC<P> = ({f, D}) => {
+	const p = f / D;
+	const r = rng(23);
+	const mugs = Array.from({length: 5}, () => ({nose: (r() - 0.5) * 26, brow: (r() - 0.5) * 20, jaw: r() * 24}));
 	return (
 		<>
 			<rect width={W} height={H} fill="#1b1a18" />
-			<g transform="translate(960 300)">
-				<rect x={-10} y={0} width={20} height={520} fill="#6c6862" />
-				<path d="M -120 520 L 120 520 L 80 480 L -80 480 Z" fill="#6c6862" />
-				<g transform={`rotate(${tilt})`}>
-					<rect x={-560} y={-8} width={1120} height={16} rx={8} fill="#8f8a80" />
-					{[-1, 1].map((side) => {
-						const items = side < 0 ? forItems : against;
-						const color = side < 0 ? '#e6e2d9' : '#e88a74';
-						return (
-							<g key={side} transform={`translate(${side * 520} 0) rotate(${-tilt})`}>
-								<line x1={0} y1={0} x2={-150} y2={240} stroke="#8f8a80" strokeWidth={3} />
-								<line x1={0} y1={0} x2={150} y2={240} stroke="#8f8a80" strokeWidth={3} />
-								<path d="M -180 240 L 180 240 Q 150 300 0 300 Q -150 300 -180 240 Z" fill="#8f8a80" filter="url(#ps)" />
-								<Label x={0} y={-30} text={side < 0 ? 'FOR' : 'AGAINST'} size={30} color={color} />
-								{items.map((t, i) => (
-									<g key={i} opacity={ip(p, [0.08 + (side < 0 ? 0 : 0.25) + i * 0.05, 0.12 + (side < 0 ? 0 : 0.25) + i * 0.05], [0, 1])}>
-										<rect x={-150} y={170 - i * 58} width={300} height={50} rx={6} fill="#ece3cf" filter="url(#psl)" />
-										<text x={0} y={204 - i * 58} textAnchor="middle" fontFamily={SANS} fontSize={24} fontWeight={700} fill={INK}>{t}</text>
-									</g>
-								))}
-							</g>
-						);
-					})}
+			<Cam z={ip(p, [0, 1], [1, 1.12], true)} cx={W / 2} cy={420}>
+				{/* bench */}
+				<rect x={300} y={520} width={1320} height={320} fill="#34312d" stroke={INK} strokeWidth={6} />
+				<rect x={300} y={520} width={1320} height={320} fill="url(#hatch)" opacity={0.35} />
+				{[0, 1, 2, 3, 4, 5].map((i) => <rect key={i} x={340 + i * 216} y={570} width={180} height={230} fill="none" stroke={INK} strokeWidth={3} />)}
+				<Gent x={W / 2} y={560} s={1.1} hat={false} color="#0f0f0f" />
+				{/* photos pinned above */}
+				{mugs.map((m, i) => (
+					<Card key={i} x={440 + i * 260} y={235} w={170} h={210} rot={(i - 2) * 2} o={ip(p, [0.1 + i * 0.05, 0.18 + i * 0.05], [0, 1])}>
+						<Head x={-24} y={84} s={0.42} nose={m.nose} brow={m.brow} jaw={m.jaw} fill="#2a2826" />
+						{i === 3 && <rect x={-85} y={-105} width={170} height={210} fill="none" stroke={RED} strokeWidth={8} opacity={ip(p, [0.62, 0.7], [0, 1])} />}
+					</Card>
+				))}
+				{/* gavel */}
+				<g transform={`translate(1460 500) rotate(${-25 + 25 * ip(p, [0.4, 0.43, 0.46], [0, 1, 0])})`}>
+					<rect x={-10} y={-120} width={20} height={130} fill={INK} /><rect x={-60} y={-150} width={120} height={50} rx={10} fill={INK} />
 				</g>
+			</Cam>
+			<g opacity={ip(p, [0.62, 0.72], [0, 1])}>
+				<rect x={1280} y={370} width={420} height={70} fill={RED} transform="rotate(-6 1490 405)" />
+				<text x={1490} y={420} textAnchor="middle" fontFamily={SANS} fontWeight={700} fontSize={40} letterSpacing={6} fill="#f6f1e6" transform="rotate(-6 1490 405)">EXONERATED</text>
 			</g>
-			<g opacity={ip(p, [0.55, 0.65], [0, 1])}>
-				<Label x={W / 2} y={160} text="“No one really knows what happened that night.”" serif size={54} />
-				<Label x={W / 2} y={215} text="JOHAN GAUME" size={22} color="#b8b4ab" />
-			</g>
+			<Label x={W / 2} y={75} text="FLORIDA · STUDY PUBLISHED 2015" anchor="middle" size={26} o={ip(p, [0.05, 0.15], [0, 1])} />
 		</>
 	);
 };
 
-// ---------- 18. end ----------
+// ---------- 14. the mirror ----------
+export const Mirror: React.FC<P> = ({f, D}) => {
+	const p = f / D;
+	const turn = ip(p, [0.55, 0.75], [0, 1], true);
+	return (
+		<>
+			<rect width={W} height={H} fill="#191816" />
+			<circle cx={W / 2} cy={500} r={620} fill="url(#lampPool)" />
+			<Cam z={1 + 0.06 * p}>
+				{/* the chart */}
+				<Card x={640} y={500} w={560} h={700} rot={-2} o={1 - turn * 0.6}>
+					<Head x={-80} y={240} s={1.15} fill="none" stroke={INK} />
+					{[['NOBLE BROW', -260], ['FIRM JAW', 120], ['LUCKY NOSE', -70]].map(([t, y], i) => (
+						<g key={i}><line x1={90} y1={y as number} x2={130} y2={(y as number) - 30} stroke={i === 2 ? RED : INK} strokeWidth={2} /><text x={134} y={(y as number) - 34} fontFamily={SANS} fontSize={16} letterSpacing={2} fill={i === 2 ? RED : INK}>{t as string}</text></g>
+					))}
+				</Card>
+				{/* hand mirror */}
+				<g transform="translate(1330 470)">
+					<rect x={-22} y={240} width={44} height={260} rx={14} fill={INK} />
+					<ellipse cx={0} cy={0} rx={260} ry={300} fill="#2b2a27" stroke={INK} strokeWidth={22} />
+					<ellipse cx={0} cy={0} rx={240} ry={280} fill="#cdc8bd" />
+					<path d="M -150 -200 Q -60 -260 40 -240" stroke="#f4f1ea" strokeWidth={10} fill="none" opacity={0.7} />
+					<Head x={60} y={260} s={1.05} flip fill="#1d1c1a" o={turn} />
+				</g>
+			</Cam>
+			<Label x={W / 2} y={130} text="A MAP OF THE ONE WHO IS LOOKING" size={32} o={ip(p, [0.7, 0.8], [0, 1])} />
+		</>
+	);
+};
+
+// ---------- 15. end: the ship leaves ----------
 export const End: React.FC<P> = ({f, D}) => {
 	const p = f / D;
-	const stars = [[420, 220], [610, 160], [800, 250], [960, 140], [1120, 240], [1300, 170], [1480, 230], [700, 330], [1220, 330]];
-	return (
-		<Cam z={1.08 - 0.08 * p} cy={600}>
-			<Sky id="dawn" />
-			{stars.map(([x, y], i) => {
-				const o = ip(p, [0.1 + i * 0.05, 0.16 + i * 0.05], [0, 1]) * (0.85 + 0.15 * Math.sin(f * 0.07 + i));
-				return <g key={i} opacity={o}><circle cx={x} cy={y} r={46} fill="url(#starGlow)" /><circle cx={x} cy={y} r={5} fill="#fff8e6" /></g>;
-			})}
-			<Ridge seed={91} base={700} amp={220} fill="#1d1f33" cap="#6a5a72" />
-			<Ridge seed={93} base={820} amp={80} fill="#121426" />
-			<Label x={W / 2} y={850} text="DYATLOV PASS · 1–2 FEBRUARY 1959" size={30} color={CREAM} o={ip(p, [0.6, 0.7], [0, 1])} />
-			<Label x={W / 2} y={900} text="in memory of the nine" serif size={38} color="#f2ebe0" o={ip(p, [0.68, 0.78], [0, 1])} />
-			<Snow f={f} n={50} wind={0.8} speed={0.6} seed={30} />
-		</Cam>
-	);
-};
-
-// ---------- 19. outro ----------
-export const Outro: React.FC<P> = ({f, D}) => {
-	const p = f / D;
 	return (
 		<>
-			<rect width={W} height={H} fill="#131211" />
-			<Snow f={f} n={80} wind={1} speed={0.8} seed={33} color="#77736c" />
-			<Label x={W / 2} y={420} text="WOW FACTORY" size={44} spacing={16} o={ip(p, [0.02, 0.1], [0, 1])} />
-			<Label x={W / 2} y={520} text="Cold cases, explained without the myths" serif size={64} o={ip(p, [0.1, 0.2], [0, 1])} />
-			<g opacity={ip(p, [0.25, 0.35], [0, 1])} transform={`translate(960 650) scale(${1 + 0.03 * Math.sin(f * 0.15)})`}>
-				<rect x={-170} y={-45} width={340} height={90} rx={45} fill={RED} filter="url(#ps)" />
-				<text x={0} y={14} textAnchor="middle" fontFamily={SANS} fontSize={34} fontWeight={700} fill="#fff" letterSpacing={4}>SUBSCRIBE</text>
+			<Sky id="dawn" />
+			<Cam z={1 + 0.04 * p}>
+				<Ridge seed={9} base={650} amp={40} fill="#3e3c38" step={110} />
+				<Ship x={ip(p, [0, 1], [900, 1500])} y={705} s={ip(p, [0, 1], [0.6, 0.4])} f={f} />
+				<Water f={f} y={700} dark />
+				<DeadTree x={180} y={1100} s={2.6} seed={6} sway={Math.sin(f * 0.03) * 1.2} />
+			</Cam>
+			<Fog f={f} y={660} o={0.45} seed={8} />
+			<g opacity={ip(p, [0.45, 0.58], [0, 1])}>
+				<text x={W / 2} y={290} textAnchor="middle" fontFamily={SERIF} fontSize={74} fill={CREAM}>The face shows your first impression.</text>
+				<text x={W / 2} y={390} textAnchor="middle" fontFamily={SERIF} fontSize={74} fill={RED}>Only time shows the person.</text>
 			</g>
-			<Label x={W / 2} y={800} text="WHICH MYSTERY NEXT? TELL ME IN THE COMMENTS" size={24} color="#b8b4ab" o={ip(p, [0.5, 0.6], [0, 1])} />
 		</>
 	);
 };

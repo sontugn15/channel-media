@@ -1,0 +1,90 @@
+{
+ "slug": "face-reading-darwin-nose",
+ "title": "Darwin Was Almost Rejected Because of His Nose | The Strange Science of Face Reading",
+ "voice": "am_michael",
+ "speed": 0.96,
+ "lang": "en-us",
+ "scenes": [
+  {
+   "id": "nose",
+   "chapter": "The nose",
+   "comp": "Nose",
+   "text": "London, the autumn of 1831. A young naval captain is interviewing a twenty-two-year-old who wants to sail around the world as his companion. The young man has no degree in science and no experience at sea. But that is not what worries the captain. What worries him is the young man's nose."
+  },
+  {
+   "id": "thesis",
+   "comp": "Thesis",
+   "text": "The captain was Robert FitzRoy. The young man was Charles Darwin. And the idea that nearly kept Darwin off the Beagle is one of the oldest ideas we have: that you can read a person's character in their face. This video makes a claim that sounds like a contradiction. Face reading is almost completely wrong about other people. But it is remarkably accurate about us."
+  },
+  {
+   "id": "old",
+   "chapter": "An ancient art",
+   "comp": "Old",
+   "text": "Face reading is everywhere in history. The ancient Greeks wrote treatises on it. In China, a whole tradition of face reading grew up around a manual attributed to a Taoist sage known as the Hemp-Robed Master, mapping the forehead, the eyes and the nose like mountains and rivers on a landscape. Different cultures, different charts, but the same promise. Look closely enough, and the face will tell you who someone really is."
+  },
+  {
+   "id": "macbeth",
+   "comp": "Macbeth",
+   "text": "Not everyone believed it. In Macbeth, written around 1606, King Duncan has just been betrayed by a nobleman he trusted completely. His verdict is short. There's no art to find the mind's construction in the face. He was a gentleman on whom I built an absolute trust. A few scenes later, Duncan trusts the wrong face again, and it costs him his life."
+  },
+  {
+   "id": "lavater",
+   "chapter": "The bestseller",
+   "comp": "Lavater",
+   "text": "But in the 1770s, a Swiss pastor named Johann Kaspar Lavater turned face reading into a craze. His Essays on Physiognomy were lavishly illustrated with profiles and silhouettes, and they were translated across Europe. Lavater did not offer it as magic. He offered it as a science, with rules. A certain forehead meant intelligence. A certain chin meant firmness of will. Educated people studied the faces of their servants, their suitors, and their friends."
+  },
+  {
+   "id": "darwinquote",
+   "comp": "DarwinQuote",
+   "text": "Captain FitzRoy was one of them. Years later, Darwin wrote about it in his autobiography. He was an ardent disciple of Lavater, Darwin explains, and he doubted whether any one with my nose could possess sufficient energy and determination for the voyage."
+  },
+  {
+   "id": "falsely",
+   "comp": "Falsely",
+   "text": "FitzRoy took him anyway. The voyage lasted almost five years. Darwin rode across the pampas, climbed the Andes, and filled notebook after notebook in the Galapagos. And the book that came out of that journey changed biology forever. Darwin's dry conclusion about the captain: I think he was afterwards well satisfied that my nose had spoken falsely."
+  },
+  {
+   "id": "lombroso",
+   "chapter": "The criminal face",
+   "comp": "Lombroso",
+   "text": "That should have been the end of it. Instead, face reading put on a lab coat. In 1876, an Italian doctor named Cesare Lombroso claimed that criminals were born, not made, and that you could recognise them by their bodies: heavy jaws, sloping foreheads, unusual ears. He measured prisoners' skulls and filled books with their portraits. For decades, his ideas were taken seriously in courtrooms and prisons."
+  },
+  {
+   "id": "galton",
+   "comp": "Galton",
+   "text": "In England, Francis Galton went looking for the criminal face with a camera. He layered the portraits of many convicts onto a single photographic plate, hoping the shared features would emerge. What emerged surprised him. It will be observed, he wrote, that the features of the composites are much better looking than those of the components. The special villainous irregularities in the latter have disappeared, and the common humanity that underlies them has prevailed."
+  },
+  {
+   "id": "goring",
+   "comp": "Goring",
+   "text": "Then, in 1913, a prison doctor named Charles Goring did what Lombroso never had. He compared more than three thousand English convicts with ordinary men of the same age and background, measuring ninety-six traits. His conclusion was blunt. There was no such thing as a criminal type."
+  },
+  {
+   "id": "fast",
+   "chapter": "A tenth of a second",
+   "comp": "Fast",
+   "text": "So why didn't face reading die? Because the instinct behind it never went away. In 2006, psychologists Janine Willis and Alexander Todorov showed people unfamiliar faces for just one tenth of a second. That was enough. People's snap ratings of trustworthiness, competence and likeability closely matched ratings made with no time limit at all. More time made them more confident, but it did not really change their minds."
+  },
+  {
+   "id": "vote",
+   "comp": "Vote",
+   "text": "And those snap judgments shape real decisions. In another study, people looked at pairs of election candidates they had never heard of, and simply chose which face looked more competent. The more competent-looking face had won about seventy percent of the time. Nobody consulted a chart. The chart was already in their heads."
+  },
+  {
+   "id": "court",
+   "comp": "Court",
+   "text": "The darkest example comes from the courtroom. In 2015, researchers showed photographs of men convicted of first-degree murder in Florida to raters who knew nothing about the cases. Men whose faces were rated less trustworthy were more likely to have been sentenced to death rather than life in prison. And the same pattern appeared in the faces of men who were later exonerated. Innocent men, judged by their faces."
+  },
+  {
+   "id": "mirror",
+   "chapter": "The real map",
+   "comp": "Mirror",
+   "text": "So here is the strange truth about face reading. The old charts were not random. Lavater's noble foreheads, Lombroso's criminal jaws, the lucky noses of the face-reading manuals: they are a fairly honest map of the snap judgments human beings share. What they are not is a map of character. They describe the person looking, not the person being looked at."
+  },
+  {
+   "id": "end",
+   "comp": "End",
+   "text": "FitzRoy looked at a young man's nose and saw weakness. History looked at the same face and saw one of the most determined minds of the century. The next time a face tells you everything you need to know about someone, it might be worth remembering whose nose almost missed the boat. The face tells you about your first impression. Only time tells you about the person."
+  }
+ ]
+}

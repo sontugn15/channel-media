@@ -1,656 +1,631 @@
 {
  "fps": 30,
- "total": 10229,
+ "total": 11765,
  "scenes": [
   {
-   "id": "open",
-   "chapter": "The cut",
+   "id": "nose",
+   "comp": "Nose",
+   "chapter": "The nose",
    "from": 0,
-   "dur": 550,
+   "dur": 677,
    "start_s": 0.0,
    "caps": [
     {
-     "text": "February, 1959.",
+     "text": "London, the autumn of 1831.",
      "from": 14,
-     "to": 47
+     "to": 74
     },
     {
-     "text": "On a bare mountainside in the northern Urals,",
-     "from": 47,
-     "to": 147
+     "text": "A young naval captain is interviewing a twenty-two-year-old who wants to sail around the world as his companion.",
+     "from": 74,
+     "to": 326
     },
     {
-     "text": "nine young hikers did something experienced hikers never do.",
-     "from": 147,
-     "to": 280
+     "text": "The young man has no degree in science and no experience at sea.",
+     "from": 326,
+     "to": 470
     },
     {
-     "text": "At night, in a storm, they cut open their own tent from the inside,",
-     "from": 280,
-     "to": 430
+     "text": "But that is not what worries the captain.",
+     "from": 470,
+     "to": 562
     },
     {
-     "text": "and walked out into the snow in their socks.",
-     "from": 430,
-     "to": 527
+     "text": "What worries him is the young man's nose.",
+     "from": 562,
+     "to": 654
     }
-   ],
-   "comp": "Open"
+   ]
   },
   {
    "id": "thesis",
+   "comp": "Thesis",
    "chapter": null,
-   "from": 550,
-   "dur": 466,
-   "start_s": 18.33,
+   "from": 677,
+   "dur": 769,
+   "start_s": 22.55,
    "caps": [
     {
-     "text": "Most stories about Dyatlov Pass treat that slash in the canvas as proof of something monstrous.",
-     "from": 563,
-     "to": 755
+     "text": "The captain was Robert FitzRoy.",
+     "from": 690,
+     "to": 753
     },
     {
-     "text": "I think it's the opposite.",
-     "from": 755,
-     "to": 808
+     "text": "The young man was Charles Darwin.",
+     "from": 753,
+     "to": 820
     },
     {
-     "text": "That cut is the best clue we have.",
-     "from": 808,
-     "to": 876
+     "text": "And the idea that nearly kept Darwin off the Beagle is one of the oldest ideas we have: that you can read a person's character in their face.",
+     "from": 820,
+     "to": 1106
     },
     {
-     "text": "And it points somewhere far more ordinary, and far sadder.",
-     "from": 876,
-     "to": 994
+     "text": "This video makes a claim that sounds like a contradiction.",
+     "from": 1106,
+     "to": 1224
+    },
+    {
+     "text": "Face reading is almost completely wrong about other people.",
+     "from": 1224,
+     "to": 1344
+    },
+    {
+     "text": "But it is remarkably accurate about us.",
+     "from": 1344,
+     "to": 1423
     }
-   ],
-   "comp": "Thesis"
+   ]
   },
   {
-   "id": "group",
-   "chapter": "The expedition",
-   "from": 1016,
-   "dur": 691,
-   "start_s": 33.87,
+   "id": "old",
+   "comp": "Old",
+   "chapter": "An ancient art",
+   "from": 1445,
+   "dur": 849,
+   "start_s": 48.18,
    "caps": [
     {
-     "text": "The group set out on January twenty-third, from Sverdlovsk, today's Yekaterinburg.",
-     "from": 1030,
-     "to": 1199
+     "text": "Face reading is everywhere in history.",
+     "from": 1459,
+     "to": 1533
     },
     {
-     "text": "Ten people, mostly students and graduates of the Ural Polytechnic Institute,",
-     "from": 1199,
-     "to": 1356
+     "text": "The ancient Greeks wrote treatises on it.",
+     "from": 1533,
+     "to": 1612
     },
     {
-     "text": "led by a twenty-three-year-old radio engineering student named Igor Dyatlov.",
-     "from": 1356,
-     "to": 1513
+     "text": "In China,",
+     "from": 1612,
+     "to": 1630
     },
     {
-     "text": "Their goal was Mount Otorten, on a route graded in the highest difficulty category.",
-     "from": 1513,
-     "to": 1685
+     "text": "a whole tradition of face reading grew up around a manual attributed to a Taoist sage known as the Hemp-Robed Master,",
+     "from": 1630,
+     "to": 1857
+    },
+    {
+     "text": "mapping the forehead, the eyes and the nose like mountains and rivers on a landscape.",
+     "from": 1857,
+     "to": 2021
+    },
+    {
+     "text": "Different cultures, different charts, but the same promise.",
+     "from": 2021,
+     "to": 2136
+    },
+    {
+     "text": "Look closely enough, and the face will tell you who someone really is.",
+     "from": 2136,
+     "to": 2272
     }
-   ],
-   "comp": "Group"
+   ]
   },
   {
-   "id": "yudin",
+   "id": "macbeth",
+   "comp": "Macbeth",
    "chapter": null,
-   "from": 1707,
-   "dur": 310,
-   "start_s": 56.91,
+   "from": 2294,
+   "dur": 776,
+   "start_s": 76.47,
    "caps": [
     {
-     "text": "On January twenty-eighth, one of them, Yuri Yudin, turned back with joint pain.",
-     "from": 1721,
-     "to": 1875
+     "text": "Not everyone believed it.",
+     "from": 2308,
+     "to": 2362
     },
     {
-     "text": "He was the only member of the group who would ever come home.",
-     "from": 1875,
-     "to": 1995
+     "text": "In Macbeth, written around 1606,",
+     "from": 2362,
+     "to": 2431
+    },
+    {
+     "text": "King Duncan has just been betrayed by a nobleman he trusted completely.",
+     "from": 2431,
+     "to": 2584
+    },
+    {
+     "text": "His verdict is short.",
+     "from": 2584,
+     "to": 2629
+    },
+    {
+     "text": "There's no art to find the mind's construction in the face.",
+     "from": 2629,
+     "to": 2756
+    },
+    {
+     "text": "He was a gentleman on whom I built an absolute trust.",
+     "from": 2756,
+     "to": 2871
+    },
+    {
+     "text": "A few scenes later, Duncan trusts the wrong face again, and it costs him his life.",
+     "from": 2871,
+     "to": 3048
     }
-   ],
-   "comp": "Yudin"
+   ]
   },
   {
-   "id": "camp",
+   "id": "lavater",
+   "comp": "Lavater",
+   "chapter": "The bestseller",
+   "from": 3070,
+   "dur": 955,
+   "start_s": 102.34,
+   "caps": [
+    {
+     "text": "But in the 1770s, a Swiss pastor named Johann Kaspar Lavater turned face reading into a craze.",
+     "from": 3084,
+     "to": 3276
+    },
+    {
+     "text": "His Essays on Physiognomy were lavishly illustrated with profiles and silhouettes,",
+     "from": 3276,
+     "to": 3443
+    },
+    {
+     "text": "and they were translated across Europe.",
+     "from": 3443,
+     "to": 3523
+    },
+    {
+     "text": "Lavater did not offer it as magic.",
+     "from": 3523,
+     "to": 3592
+    },
+    {
+     "text": "He offered it as a science, with rules.",
+     "from": 3592,
+     "to": 3672
+    },
+    {
+     "text": "A certain forehead meant intelligence.",
+     "from": 3672,
+     "to": 3749
+    },
+    {
+     "text": "A certain chin meant firmness of will.",
+     "from": 3749,
+     "to": 3827
+    },
+    {
+     "text": "Educated people studied the faces of their servants, their suitors, and their friends.",
+     "from": 3827,
+     "to": 4003
+    }
+   ]
+  },
+  {
+   "id": "darwinquote",
+   "comp": "DarwinQuote",
    "chapter": null,
-   "from": 2017,
-   "dur": 618,
-   "start_s": 67.24,
-   "caps": [
-    {
-     "text": "On February first, bad weather pushed the nine off course,",
-     "from": 2031,
-     "to": 2141
-    },
-    {
-     "text": "onto the open slope of a mountain called Kholat Syakhl.",
-     "from": 2141,
-     "to": 2245
-    },
-    {
-     "text": "Instead of dropping down to the shelter of the forest,",
-     "from": 2245,
-     "to": 2348
-    },
-    {
-     "text": "they dug a flat platform into the snowy slope, pitched their tent,",
-     "from": 2348,
-     "to": 2473
-    },
-    {
-     "text": "and settled in for the night.",
-     "from": 2473,
-     "to": 2528
-    },
-    {
-     "text": "Remember that detail.",
-     "from": 2528,
-     "to": 2568
-    },
-    {
-     "text": "They cut into the slope.",
-     "from": 2568,
-     "to": 2613
-    }
-   ],
-   "comp": "Camp"
-  },
-  {
-   "id": "silence",
-   "chapter": "The search",
-   "from": 2636,
-   "dur": 378,
-   "start_s": 87.86,
-   "caps": [
-    {
-     "text": "Dyatlov was due to send a telegram by February twelfth.",
-     "from": 2649,
-     "to": 2765
-    },
-    {
-     "text": "Nothing came.",
-     "from": 2765,
-     "to": 2793
-    },
-    {
-     "text": "Delays were common, so it took until February twentieth for the first search teams to set out.",
-     "from": 2793,
-     "to": 2992
-    }
-   ],
-   "comp": "Silence"
-  },
-  {
-   "id": "tent",
-   "chapter": null,
-   "from": 3014,
-   "dur": 459,
-   "start_s": 100.47,
-   "caps": [
-    {
-     "text": "On February twenty-sixth, searchers found the tent.",
-     "from": 3028,
-     "to": 3131
-    },
-    {
-     "text": "It was half collapsed and buried in snow.",
-     "from": 3131,
-     "to": 3215
-    },
-    {
-     "text": "Inside were boots, coats and food.",
-     "from": 3215,
-     "to": 3284
-    },
-    {
-     "text": "Everything you would need to survive.",
-     "from": 3284,
-     "to": 3359
-    },
-    {
-     "text": "And the canvas had been cut open from within.",
-     "from": 3359,
-     "to": 3451
-    }
-   ],
-   "comp": "TentFound"
-  },
-  {
-   "id": "tracks",
-   "chapter": null,
-   "from": 3473,
-   "dur": 384,
-   "start_s": 115.77,
-   "caps": [
-    {
-     "text": "Nine sets of footprints led down the slope.",
-     "from": 3487,
-     "to": 3574
-    },
-    {
-     "text": "Some in socks, one in a single shoe, some barefoot.",
-     "from": 3574,
-     "to": 3678
-    },
-    {
-     "text": "They headed toward the edge of the forest, about a kilometre and a half away.",
-     "from": 3678,
-     "to": 3834
-    }
-   ],
-   "comp": "Tracks"
-  },
-  {
-   "id": "pine",
-   "chapter": null,
-   "from": 3857,
-   "dur": 436,
-   "start_s": 128.55,
-   "caps": [
-    {
-     "text": "Under a large pine at the forest edge, searchers found the remains of a small fire,",
-     "from": 3870,
-     "to": 4027
-    },
-    {
-     "text": "and the first two of the hikers.",
-     "from": 4027,
-     "to": 4087
-    },
-    {
-     "text": "Three more lay on the slope between the pine and the tent,",
-     "from": 4087,
-     "to": 4197
-    },
-    {
-     "text": "as if they had been trying to get back.",
-     "from": 4197,
-     "to": 4270
-    }
-   ],
-   "comp": "PineScene"
-  },
-  {
-   "id": "ravine",
-   "chapter": null,
-   "from": 4293,
-   "dur": 647,
-   "start_s": 143.09,
-   "caps": [
-    {
-     "text": "The last four were not found until May, under four metres of snow in a ravine nearby.",
-     "from": 4306,
-     "to": 4496
-    },
-    {
-     "text": "Three of them had severe injuries: a fractured skull, and badly broken ribs.",
-     "from": 4496,
-     "to": 4667
-    },
-    {
-     "text": "In 1959, investigators closed the case, blaming a compelling natural force.",
-     "from": 4667,
-     "to": 4835
-    },
-    {
-     "text": "The files went into a secret archive.",
-     "from": 4835,
-     "to": 4917
-    }
-   ],
-   "comp": "Ravine"
-  },
-  {
-   "id": "theories",
-   "chapter": "The theories",
-   "from": 4940,
-   "dur": 610,
-   "start_s": 164.66,
-   "caps": [
-    {
-     "text": "That vague phrase, those sealed files and those injuries created a vacuum,",
-     "from": 4953,
-     "to": 5110
-    },
-    {
-     "text": "and the theories rushed in.",
-     "from": 5110,
-     "to": 5167
-    },
-    {
-     "text": "Secret weapons tests.",
-     "from": 5167,
-     "to": 5212
-    },
-    {
-     "text": "Strange lights in the sky.",
-     "from": 5212,
-     "to": 5267
-    },
-    {
-     "text": "Even a yeti.",
-     "from": 5267,
-     "to": 5292
-    },
-    {
-     "text": "But every theory has to answer one question first.",
-     "from": 5292,
-     "to": 5398
-    },
-    {
-     "text": "Why would nine experienced hikers abandon their only shelter?",
-     "from": 5398,
-     "to": 5527
-    }
-   ],
-   "comp": "Theories"
-  },
-  {
-   "id": "logic",
-   "chapter": null,
-   "from": 5550,
-   "dur": 510,
-   "start_s": 185.0,
-   "caps": [
-    {
-     "text": "Here is the thing.",
-     "from": 5563,
-     "to": 5598
-    },
-    {
-     "text": "You don't cut your way out of a tent because of something outside it.",
-     "from": 5598,
-     "to": 5729
-    },
-    {
-     "text": "If the danger is outside, you stay in.",
-     "from": 5729,
-     "to": 5801
-    },
-    {
-     "text": "You cut your way out when the danger is the tent itself.",
-     "from": 5801,
-     "to": 5908
-    },
-    {
-     "text": "When the entrance is blocked, and something is pressing down on you.",
-     "from": 5908,
-     "to": 6038
-    }
-   ],
-   "comp": "Logic"
-  },
-  {
-   "id": "science",
-   "chapter": "The science",
-   "from": 6060,
-   "dur": 791,
-   "start_s": 202.01,
-   "caps": [
-    {
-     "text": "In 2019, Russian prosecutors reopened the case,",
-     "from": 6074,
-     "to": 6181
-    },
-    {
-     "text": "and in 2020 they named an avalanche as the cause.",
-     "from": 6181,
-     "to": 6293
-    },
-    {
-     "text": "Many people scoffed.",
-     "from": 6293,
-     "to": 6338
-    },
-    {
-     "text": "The slope was gentle, and searchers had seen no obvious avalanche debris.",
-     "from": 6338,
-     "to": 6505
-    },
-    {
-     "text": "Then, in January 2021, two scientists in Switzerland, Johan Gaume and Alexander Puzrin,",
-     "from": 6505,
-     "to": 6703
-    },
-    {
-     "text": "published a model that took those objections seriously.",
-     "from": 6703,
-     "to": 6828
-    }
-   ],
-   "comp": "Science"
-  },
-  {
-   "id": "slab",
-   "chapter": null,
-   "from": 6851,
-   "dur": 708,
-   "start_s": 228.36,
-   "caps": [
-    {
-     "text": "Their idea is simple.",
-     "from": 6864,
-     "to": 6905
-    },
-    {
-     "text": "The cut the hikers made for their tent weakened the snow above them.",
-     "from": 6905,
-     "to": 7036
-    },
-    {
-     "text": "Through the night, wind carried more snow onto the slope, adding weight little by little.",
-     "from": 7036,
-     "to": 7208
-    },
-    {
-     "text": "At least nine hours later, a slab of hard snow, roughly the size of a large car,",
-     "from": 7208,
-     "to": 7362
-    },
-    {
-     "text": "broke loose and slid onto the tent.",
-     "from": 7362,
-     "to": 7430
-    },
-    {
-     "text": "Small enough to leave few traces.",
-     "from": 7430,
-     "to": 7494
-    },
-    {
-     "text": "Heavy enough to crush.",
-     "from": 7494,
-     "to": 7536
-    }
-   ],
-   "comp": "Slab"
-  },
-  {
-   "id": "frozen",
-   "chapter": null,
-   "from": 7559,
-   "dur": 608,
-   "start_s": 251.96,
-   "caps": [
-    {
-     "text": "To test whether a slab like that could cause those injuries,",
-     "from": 7572,
-     "to": 7694
-    },
-    {
-     "text": "Gaume borrowed the snow simulation code Disney built for the film Frozen,",
-     "from": 7694,
-     "to": 7841
-    },
-    {
-     "text": "and combined it with decades-old crash test data.",
-     "from": 7841,
-     "to": 7940
-    },
-    {
-     "text": "The result matched.",
-     "from": 7940,
-     "to": 7979
-    },
-    {
-     "text": "Severe chest and skull injuries, for people lying on hard ground under the weight.",
-     "from": 7979,
-     "to": 8144
-    }
-   ],
-   "comp": "Frozen"
-  },
-  {
-   "id": "replay",
-   "chapter": "The night, replayed",
-   "from": 8167,
+   "from": 4025,
    "dur": 572,
-   "start_s": 272.23,
+   "start_s": 134.17,
    "caps": [
     {
-     "text": "Now replay the night.",
-     "from": 8180,
-     "to": 8221
+     "text": "Captain FitzRoy was one of them.",
+     "from": 4039,
+     "to": 4107
     },
     {
-     "text": "Weight slams onto one end of the tent.",
-     "from": 8221,
-     "to": 8295
+     "text": "Years later, Darwin wrote about it in his autobiography.",
+     "from": 4107,
+     "to": 4226
     },
     {
-     "text": "Some of them are hurt.",
-     "from": 8295,
-     "to": 8338
+     "text": "He was an ardent disciple of Lavater, Darwin explains,",
+     "from": 4226,
+     "to": 4342
     },
     {
-     "text": "The entrance is buried.",
-     "from": 8338,
-     "to": 8382
-    },
-    {
-     "text": "Someone cuts through the canvas.",
-     "from": 8382,
-     "to": 8444
-    },
-    {
-     "text": "In the dark and the wind, afraid of another slide, they head for the trees,",
-     "from": 8444,
-     "to": 8590
-    },
-    {
-     "text": "probably planning to come back.",
-     "from": 8590,
-     "to": 8650
-    },
-    {
-     "text": "The ones on the slope died trying.",
-     "from": 8650,
-     "to": 8716
+     "text": "and he doubted whether any one with my nose could possess sufficient energy and determination for the voyage.",
+     "from": 4342,
+     "to": 4574
     }
-   ],
-   "comp": "Replay"
+   ]
   },
   {
-   "id": "doubt",
+   "id": "falsely",
+   "comp": "Falsely",
    "chapter": null,
-   "from": 8739,
-   "dur": 631,
-   "start_s": 291.29,
+   "from": 4597,
+   "dur": 762,
+   "start_s": 153.23,
    "caps": [
     {
-     "text": "It isn't airtight.",
-     "from": 8752,
-     "to": 8786
+     "text": "FitzRoy took him anyway.",
+     "from": 4610,
+     "to": 4661
     },
     {
-     "text": "Critics point out that slab avalanches usually need steeper slopes,",
-     "from": 8786,
-     "to": 8914
+     "text": "The voyage lasted almost five years.",
+     "from": 4661,
+     "to": 4737
     },
     {
-     "text": "and some of the original searchers insist there simply wasn't enough snow.",
-     "from": 8914,
-     "to": 9055
+     "text": "Darwin rode across the pampas, climbed the Andes,",
+     "from": 4737,
+     "to": 4840
     },
     {
-     "text": "Gaume himself says no one really knows what happened that night.",
-     "from": 9055,
-     "to": 9177
+     "text": "and filled notebook after notebook in the Galapagos.",
+     "from": 4840,
+     "to": 4950
     },
     {
-     "text": "But it is the one explanation that starts from the evidence, instead of from the mystery.",
-     "from": 9177,
-     "to": 9347
+     "text": "And the book that came out of that journey changed biology forever.",
+     "from": 4950,
+     "to": 5091
+    },
+    {
+     "text": "Darwin's dry conclusion about the captain: I think he was afterwards well satisfied that my nose had spoken falsely.",
+     "from": 5091,
+     "to": 5336
     }
-   ],
-   "comp": "Doubt"
+   ]
+  },
+  {
+   "id": "lombroso",
+   "comp": "Lombroso",
+   "chapter": "The criminal face",
+   "from": 5359,
+   "dur": 885,
+   "start_s": 178.62,
+   "caps": [
+    {
+     "text": "That should have been the end of it.",
+     "from": 5372,
+     "to": 5448
+    },
+    {
+     "text": "Instead, face reading put on a lab coat.",
+     "from": 5448,
+     "to": 5533
+    },
+    {
+     "text": "In 1876, an Italian doctor named Cesare Lombroso claimed that criminals were born,",
+     "from": 5533,
+     "to": 5707
+    },
+    {
+     "text": "not made, and that you could recognise them by their bodies: heavy jaws, sloping foreheads,",
+     "from": 5707,
+     "to": 5900
+    },
+    {
+     "text": "unusual ears.",
+     "from": 5900,
+     "to": 5928
+    },
+    {
+     "text": "He measured prisoners' skulls and filled books with their portraits.",
+     "from": 5928,
+     "to": 6072
+    },
+    {
+     "text": "For decades, his ideas were taken seriously in courtrooms and prisons.",
+     "from": 6072,
+     "to": 6221
+    }
+   ]
+  },
+  {
+   "id": "galton",
+   "comp": "Galton",
+   "chapter": null,
+   "from": 6243,
+   "dur": 893,
+   "start_s": 208.11,
+   "caps": [
+    {
+     "text": "In England, Francis Galton went looking for the criminal face with a camera.",
+     "from": 6257,
+     "to": 6397
+    },
+    {
+     "text": "He layered the portraits of many convicts onto a single photographic plate,",
+     "from": 6397,
+     "to": 6536
+    },
+    {
+     "text": "hoping the shared features would emerge.",
+     "from": 6536,
+     "to": 6609
+    },
+    {
+     "text": "What emerged surprised him.",
+     "from": 6609,
+     "to": 6659
+    },
+    {
+     "text": "It will be observed, he wrote,",
+     "from": 6659,
+     "to": 6715
+    },
+    {
+     "text": "that the features of the composites are much better looking than those of the components.",
+     "from": 6715,
+     "to": 6879
+    },
+    {
+     "text": "The special villainous irregularities in the latter have disappeared,",
+     "from": 6879,
+     "to": 7007
+    },
+    {
+     "text": "and the common humanity that underlies them has prevailed.",
+     "from": 7007,
+     "to": 7114
+    }
+   ]
+  },
+  {
+   "id": "goring",
+   "comp": "Goring",
+   "chapter": null,
+   "from": 7136,
+   "dur": 659,
+   "start_s": 237.87,
+   "caps": [
+    {
+     "text": "Then, in 1913, a prison doctor named Charles Goring did what Lombroso never had.",
+     "from": 7150,
+     "to": 7328
+    },
+    {
+     "text": "He compared more than three thousand English convicts with ordinary men of the same age and background,",
+     "from": 7328,
+     "to": 7559
+    },
+    {
+     "text": "measuring ninety-six traits.",
+     "from": 7559,
+     "to": 7621
+    },
+    {
+     "text": "His conclusion was blunt.",
+     "from": 7621,
+     "to": 7677
+    },
+    {
+     "text": "There was no such thing as a criminal type.",
+     "from": 7677,
+     "to": 7773
+    }
+   ]
+  },
+  {
+   "id": "fast",
+   "comp": "Fast",
+   "chapter": "A tenth of a second",
+   "from": 7796,
+   "dur": 881,
+   "start_s": 259.85,
+   "caps": [
+    {
+     "text": "So why didn't face reading die?",
+     "from": 7809,
+     "to": 7872
+    },
+    {
+     "text": "Because the instinct behind it never went away.",
+     "from": 7872,
+     "to": 7968
+    },
+    {
+     "text": "In 2006,",
+     "from": 7968,
+     "to": 7985
+    },
+    {
+     "text": "psychologists Janine Willis and Alexander Todorov showed people unfamiliar faces for just one tenth of a second.",
+     "from": 7985,
+     "to": 8213
+    },
+    {
+     "text": "That was enough.",
+     "from": 8213,
+     "to": 8246
+    },
+    {
+     "text": "People's snap ratings of trustworthiness,",
+     "from": 8246,
+     "to": 8329
+    },
+    {
+     "text": "competence and likeability closely matched ratings made with no time limit at all.",
+     "from": 8329,
+     "to": 8497
+    },
+    {
+     "text": "More time made them more confident, but it did not really change their minds.",
+     "from": 8497,
+     "to": 8654
+    }
+   ]
+  },
+  {
+   "id": "vote",
+   "comp": "Vote",
+   "chapter": null,
+   "from": 8676,
+   "dur": 683,
+   "start_s": 289.21,
+   "caps": [
+    {
+     "text": "And those snap judgments shape real decisions.",
+     "from": 8690,
+     "to": 8783
+    },
+    {
+     "text": "In another study, people looked at pairs of election candidates they had never heard of,",
+     "from": 8783,
+     "to": 8961
+    },
+    {
+     "text": "and simply chose which face looked more competent.",
+     "from": 8961,
+     "to": 9062
+    },
+    {
+     "text": "The more competent-looking face had won about seventy percent of the time.",
+     "from": 9062,
+     "to": 9211
+    },
+    {
+     "text": "Nobody consulted a chart.",
+     "from": 9211,
+     "to": 9262
+    },
+    {
+     "text": "The chart was already in their heads.",
+     "from": 9262,
+     "to": 9337
+    }
+   ]
+  },
+  {
+   "id": "court",
+   "comp": "Court",
+   "chapter": null,
+   "from": 9359,
+   "dur": 869,
+   "start_s": 311.98,
+   "caps": [
+    {
+     "text": "The darkest example comes from the courtroom.",
+     "from": 9373,
+     "to": 9464
+    },
+    {
+     "text": "In 2015,",
+     "from": 9464,
+     "to": 9481
+    },
+    {
+     "text": "researchers showed photographs of men convicted of first-degree murder in Florida to raters who knew nothing about the cases.",
+     "from": 9481,
+     "to": 9735
+    },
+    {
+     "text": "Men whose faces were rated less trustworthy were more likely to have been sentenced to death rather than life in prison.",
+     "from": 9735,
+     "to": 9979
+    },
+    {
+     "text": "And the same pattern appeared in the faces of men who were later exonerated.",
+     "from": 9979,
+     "to": 10133
+    },
+    {
+     "text": "Innocent men, judged by their faces.",
+     "from": 10133,
+     "to": 10206
+    }
+   ]
+  },
+  {
+   "id": "mirror",
+   "comp": "Mirror",
+   "chapter": "The real map",
+   "from": 10229,
+   "dur": 772,
+   "start_s": 340.95,
+   "caps": [
+    {
+     "text": "So here is the strange truth about face reading.",
+     "from": 10242,
+     "to": 10343
+    },
+    {
+     "text": "The old charts were not random.",
+     "from": 10343,
+     "to": 10408
+    },
+    {
+     "text": "Lavater's noble foreheads, Lombroso's criminal jaws,",
+     "from": 10408,
+     "to": 10517
+    },
+    {
+     "text": "the lucky noses of the face-reading manuals: they are a fairly honest map of the snap judgments human beings share.",
+     "from": 10517,
+     "to": 10758
+    },
+    {
+     "text": "What they are not is a map of character.",
+     "from": 10758,
+     "to": 10842
+    },
+    {
+     "text": "They describe the person looking, not the person being looked at.",
+     "from": 10842,
+     "to": 10978
+    }
+   ]
   },
   {
    "id": "end",
-   "chapter": "What the cut tells us",
-   "from": 9369,
-   "dur": 536,
-   "start_s": 312.3,
-   "caps": [
-    {
-     "text": "So that is what the cut tent tells us.",
-     "from": 9383,
-     "to": 9461
-    },
-    {
-     "text": "Not panic.",
-     "from": 9461,
-     "to": 9482
-    },
-    {
-     "text": "Not monsters.",
-     "from": 9482,
-     "to": 9509
-    },
-    {
-     "text": "Nine young people making a fast, rational decision in impossible conditions, and paying for it.",
-     "from": 9509,
-     "to": 9705
-    },
-    {
-     "text": "The real mystery was never what they ran from.",
-     "from": 9705,
-     "to": 9800
-    },
-    {
-     "text": "It was how close they came to surviving.",
-     "from": 9800,
-     "to": 9883
-    }
-   ],
-   "comp": "End"
-  },
-  {
-   "id": "outro",
+   "comp": "End",
    "chapter": null,
-   "from": 9906,
-   "dur": 293,
-   "start_s": 330.19,
+   "from": 11001,
+   "dur": 734,
+   "start_s": 366.69,
    "caps": [
     {
-     "text": "If you want more cold cases explained without the myths, subscribe.",
-     "from": 9919,
-     "to": 10053
+     "text": "FitzRoy looked at a young man's nose and saw weakness.",
+     "from": 11014,
+     "to": 11118
     },
     {
-     "text": "And tell me in the comments which mystery we should open next.",
-     "from": 10053,
-     "to": 10176
+     "text": "History looked at the same face and saw one of the most determined minds of the century.",
+     "from": 11118,
+     "to": 11287
+    },
+    {
+     "text": "The next time a face tells you everything you need to know about someone,",
+     "from": 11287,
+     "to": 11428
+    },
+    {
+     "text": "it might be worth remembering whose nose almost missed the boat.",
+     "from": 11428,
+     "to": 11551
+    },
+    {
+     "text": "The face tells you about your first impression.",
+     "from": 11551,
+     "to": 11641
+    },
+    {
+     "text": "Only time tells you about the person.",
+     "from": 11641,
+     "to": 11712
     }
-   ],
-   "comp": "Outro"
+   ]
   }
  ]
 }

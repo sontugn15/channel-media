@@ -1,0 +1,631 @@
+{
+ "fps": 30,
+ "total": 11765,
+ "scenes": [
+  {
+   "id": "nose",
+   "comp": "Nose",
+   "chapter": "The nose",
+   "from": 0,
+   "dur": 677,
+   "start_s": 0.0,
+   "caps": [
+    {
+     "text": "London, the autumn of 1831.",
+     "from": 14,
+     "to": 74
+    },
+    {
+     "text": "A young naval captain is interviewing a twenty-two-year-old who wants to sail around the world as his companion.",
+     "from": 74,
+     "to": 326
+    },
+    {
+     "text": "The young man has no degree in science and no experience at sea.",
+     "from": 326,
+     "to": 470
+    },
+    {
+     "text": "But that is not what worries the captain.",
+     "from": 470,
+     "to": 562
+    },
+    {
+     "text": "What worries him is the young man's nose.",
+     "from": 562,
+     "to": 654
+    }
+   ]
+  },
+  {
+   "id": "thesis",
+   "comp": "Thesis",
+   "chapter": null,
+   "from": 677,
+   "dur": 769,
+   "start_s": 22.55,
+   "caps": [
+    {
+     "text": "The captain was Robert FitzRoy.",
+     "from": 690,
+     "to": 753
+    },
+    {
+     "text": "The young man was Charles Darwin.",
+     "from": 753,
+     "to": 820
+    },
+    {
+     "text": "And the idea that nearly kept Darwin off the Beagle is one of the oldest ideas we have: that you can read a person's character in their face.",
+     "from": 820,
+     "to": 1106
+    },
+    {
+     "text": "This video makes a claim that sounds like a contradiction.",
+     "from": 1106,
+     "to": 1224
+    },
+    {
+     "text": "Face reading is almost completely wrong about other people.",
+     "from": 1224,
+     "to": 1344
+    },
+    {
+     "text": "But it is remarkably accurate about us.",
+     "from": 1344,
+     "to": 1423
+    }
+   ]
+  },
+  {
+   "id": "old",
+   "comp": "Old",
+   "chapter": "An ancient art",
+   "from": 1445,
+   "dur": 849,
+   "start_s": 48.18,
+   "caps": [
+    {
+     "text": "Face reading is everywhere in history.",
+     "from": 1459,
+     "to": 1533
+    },
+    {
+     "text": "The ancient Greeks wrote treatises on it.",
+     "from": 1533,
+     "to": 1612
+    },
+    {
+     "text": "In China,",
+     "from": 1612,
+     "to": 1630
+    },
+    {
+     "text": "a whole tradition of face reading grew up around a manual attributed to a Taoist sage known as the Hemp-Robed Master,",
+     "from": 1630,
+     "to": 1857
+    },
+    {
+     "text": "mapping the forehead, the eyes and the nose like mountains and rivers on a landscape.",
+     "from": 1857,
+     "to": 2021
+    },
+    {
+     "text": "Different cultures, different charts, but the same promise.",
+     "from": 2021,
+     "to": 2136
+    },
+    {
+     "text": "Look closely enough, and the face will tell you who someone really is.",
+     "from": 2136,
+     "to": 2272
+    }
+   ]
+  },
+  {
+   "id": "macbeth",
+   "comp": "Macbeth",
+   "chapter": null,
+   "from": 2294,
+   "dur": 776,
+   "start_s": 76.47,
+   "caps": [
+    {
+     "text": "Not everyone believed it.",
+     "from": 2308,
+     "to": 2362
+    },
+    {
+     "text": "In Macbeth, written around 1606,",
+     "from": 2362,
+     "to": 2431
+    },
+    {
+     "text": "King Duncan has just been betrayed by a nobleman he trusted completely.",
+     "from": 2431,
+     "to": 2584
+    },
+    {
+     "text": "His verdict is short.",
+     "from": 2584,
+     "to": 2629
+    },
+    {
+     "text": "There's no art to find the mind's construction in the face.",
+     "from": 2629,
+     "to": 2756
+    },
+    {
+     "text": "He was a gentleman on whom I built an absolute trust.",
+     "from": 2756,
+     "to": 2871
+    },
+    {
+     "text": "A few scenes later, Duncan trusts the wrong face again, and it costs him his life.",
+     "from": 2871,
+     "to": 3048
+    }
+   ]
+  },
+  {
+   "id": "lavater",
+   "comp": "Lavater",
+   "chapter": "The bestseller",
+   "from": 3070,
+   "dur": 955,
+   "start_s": 102.34,
+   "caps": [
+    {
+     "text": "But in the 1770s, a Swiss pastor named Johann Kaspar Lavater turned face reading into a craze.",
+     "from": 3084,
+     "to": 3276
+    },
+    {
+     "text": "His Essays on Physiognomy were lavishly illustrated with profiles and silhouettes,",
+     "from": 3276,
+     "to": 3443
+    },
+    {
+     "text": "and they were translated across Europe.",
+     "from": 3443,
+     "to": 3523
+    },
+    {
+     "text": "Lavater did not offer it as magic.",
+     "from": 3523,
+     "to": 3592
+    },
+    {
+     "text": "He offered it as a science, with rules.",
+     "from": 3592,
+     "to": 3672
+    },
+    {
+     "text": "A certain forehead meant intelligence.",
+     "from": 3672,
+     "to": 3749
+    },
+    {
+     "text": "A certain chin meant firmness of will.",
+     "from": 3749,
+     "to": 3827
+    },
+    {
+     "text": "Educated people studied the faces of their servants, their suitors, and their friends.",
+     "from": 3827,
+     "to": 4003
+    }
+   ]
+  },
+  {
+   "id": "darwinquote",
+   "comp": "DarwinQuote",
+   "chapter": null,
+   "from": 4025,
+   "dur": 572,
+   "start_s": 134.17,
+   "caps": [
+    {
+     "text": "Captain FitzRoy was one of them.",
+     "from": 4039,
+     "to": 4107
+    },
+    {
+     "text": "Years later, Darwin wrote about it in his autobiography.",
+     "from": 4107,
+     "to": 4226
+    },
+    {
+     "text": "He was an ardent disciple of Lavater, Darwin explains,",
+     "from": 4226,
+     "to": 4342
+    },
+    {
+     "text": "and he doubted whether any one with my nose could possess sufficient energy and determination for the voyage.",
+     "from": 4342,
+     "to": 4574
+    }
+   ]
+  },
+  {
+   "id": "falsely",
+   "comp": "Falsely",
+   "chapter": null,
+   "from": 4597,
+   "dur": 762,
+   "start_s": 153.23,
+   "caps": [
+    {
+     "text": "FitzRoy took him anyway.",
+     "from": 4610,
+     "to": 4661
+    },
+    {
+     "text": "The voyage lasted almost five years.",
+     "from": 4661,
+     "to": 4737
+    },
+    {
+     "text": "Darwin rode across the pampas, climbed the Andes,",
+     "from": 4737,
+     "to": 4840
+    },
+    {
+     "text": "and filled notebook after notebook in the Galapagos.",
+     "from": 4840,
+     "to": 4950
+    },
+    {
+     "text": "And the book that came out of that journey changed biology forever.",
+     "from": 4950,
+     "to": 5091
+    },
+    {
+     "text": "Darwin's dry conclusion about the captain: I think he was afterwards well satisfied that my nose had spoken falsely.",
+     "from": 5091,
+     "to": 5336
+    }
+   ]
+  },
+  {
+   "id": "lombroso",
+   "comp": "Lombroso",
+   "chapter": "The criminal face",
+   "from": 5359,
+   "dur": 885,
+   "start_s": 178.62,
+   "caps": [
+    {
+     "text": "That should have been the end of it.",
+     "from": 5372,
+     "to": 5448
+    },
+    {
+     "text": "Instead, face reading put on a lab coat.",
+     "from": 5448,
+     "to": 5533
+    },
+    {
+     "text": "In 1876, an Italian doctor named Cesare Lombroso claimed that criminals were born,",
+     "from": 5533,
+     "to": 5707
+    },
+    {
+     "text": "not made, and that you could recognise them by their bodies: heavy jaws, sloping foreheads,",
+     "from": 5707,
+     "to": 5900
+    },
+    {
+     "text": "unusual ears.",
+     "from": 5900,
+     "to": 5928
+    },
+    {
+     "text": "He measured prisoners' skulls and filled books with their portraits.",
+     "from": 5928,
+     "to": 6072
+    },
+    {
+     "text": "For decades, his ideas were taken seriously in courtrooms and prisons.",
+     "from": 6072,
+     "to": 6221
+    }
+   ]
+  },
+  {
+   "id": "galton",
+   "comp": "Galton",
+   "chapter": null,
+   "from": 6243,
+   "dur": 893,
+   "start_s": 208.11,
+   "caps": [
+    {
+     "text": "In England, Francis Galton went looking for the criminal face with a camera.",
+     "from": 6257,
+     "to": 6397
+    },
+    {
+     "text": "He layered the portraits of many convicts onto a single photographic plate,",
+     "from": 6397,
+     "to": 6536
+    },
+    {
+     "text": "hoping the shared features would emerge.",
+     "from": 6536,
+     "to": 6609
+    },
+    {
+     "text": "What emerged surprised him.",
+     "from": 6609,
+     "to": 6659
+    },
+    {
+     "text": "It will be observed, he wrote,",
+     "from": 6659,
+     "to": 6715
+    },
+    {
+     "text": "that the features of the composites are much better looking than those of the components.",
+     "from": 6715,
+     "to": 6879
+    },
+    {
+     "text": "The special villainous irregularities in the latter have disappeared,",
+     "from": 6879,
+     "to": 7007
+    },
+    {
+     "text": "and the common humanity that underlies them has prevailed.",
+     "from": 7007,
+     "to": 7114
+    }
+   ]
+  },
+  {
+   "id": "goring",
+   "comp": "Goring",
+   "chapter": null,
+   "from": 7136,
+   "dur": 659,
+   "start_s": 237.87,
+   "caps": [
+    {
+     "text": "Then, in 1913, a prison doctor named Charles Goring did what Lombroso never had.",
+     "from": 7150,
+     "to": 7328
+    },
+    {
+     "text": "He compared more than three thousand English convicts with ordinary men of the same age and background,",
+     "from": 7328,
+     "to": 7559
+    },
+    {
+     "text": "measuring ninety-six traits.",
+     "from": 7559,
+     "to": 7621
+    },
+    {
+     "text": "His conclusion was blunt.",
+     "from": 7621,
+     "to": 7677
+    },
+    {
+     "text": "There was no such thing as a criminal type.",
+     "from": 7677,
+     "to": 7773
+    }
+   ]
+  },
+  {
+   "id": "fast",
+   "comp": "Fast",
+   "chapter": "A tenth of a second",
+   "from": 7796,
+   "dur": 881,
+   "start_s": 259.85,
+   "caps": [
+    {
+     "text": "So why didn't face reading die?",
+     "from": 7809,
+     "to": 7872
+    },
+    {
+     "text": "Because the instinct behind it never went away.",
+     "from": 7872,
+     "to": 7968
+    },
+    {
+     "text": "In 2006,",
+     "from": 7968,
+     "to": 7985
+    },
+    {
+     "text": "psychologists Janine Willis and Alexander Todorov showed people unfamiliar faces for just one tenth of a second.",
+     "from": 7985,
+     "to": 8213
+    },
+    {
+     "text": "That was enough.",
+     "from": 8213,
+     "to": 8246
+    },
+    {
+     "text": "People's snap ratings of trustworthiness,",
+     "from": 8246,
+     "to": 8329
+    },
+    {
+     "text": "competence and likeability closely matched ratings made with no time limit at all.",
+     "from": 8329,
+     "to": 8497
+    },
+    {
+     "text": "More time made them more confident, but it did not really change their minds.",
+     "from": 8497,
+     "to": 8654
+    }
+   ]
+  },
+  {
+   "id": "vote",
+   "comp": "Vote",
+   "chapter": null,
+   "from": 8676,
+   "dur": 683,
+   "start_s": 289.21,
+   "caps": [
+    {
+     "text": "And those snap judgments shape real decisions.",
+     "from": 8690,
+     "to": 8783
+    },
+    {
+     "text": "In another study, people looked at pairs of election candidates they had never heard of,",
+     "from": 8783,
+     "to": 8961
+    },
+    {
+     "text": "and simply chose which face looked more competent.",
+     "from": 8961,
+     "to": 9062
+    },
+    {
+     "text": "The more competent-looking face had won about seventy percent of the time.",
+     "from": 9062,
+     "to": 9211
+    },
+    {
+     "text": "Nobody consulted a chart.",
+     "from": 9211,
+     "to": 9262
+    },
+    {
+     "text": "The chart was already in their heads.",
+     "from": 9262,
+     "to": 9337
+    }
+   ]
+  },
+  {
+   "id": "court",
+   "comp": "Court",
+   "chapter": null,
+   "from": 9359,
+   "dur": 869,
+   "start_s": 311.98,
+   "caps": [
+    {
+     "text": "The darkest example comes from the courtroom.",
+     "from": 9373,
+     "to": 9464
+    },
+    {
+     "text": "In 2015,",
+     "from": 9464,
+     "to": 9481
+    },
+    {
+     "text": "researchers showed photographs of men convicted of first-degree murder in Florida to raters who knew nothing about the cases.",
+     "from": 9481,
+     "to": 9735
+    },
+    {
+     "text": "Men whose faces were rated less trustworthy were more likely to have been sentenced to death rather than life in prison.",
+     "from": 9735,
+     "to": 9979
+    },
+    {
+     "text": "And the same pattern appeared in the faces of men who were later exonerated.",
+     "from": 9979,
+     "to": 10133
+    },
+    {
+     "text": "Innocent men, judged by their faces.",
+     "from": 10133,
+     "to": 10206
+    }
+   ]
+  },
+  {
+   "id": "mirror",
+   "comp": "Mirror",
+   "chapter": "The real map",
+   "from": 10229,
+   "dur": 772,
+   "start_s": 340.95,
+   "caps": [
+    {
+     "text": "So here is the strange truth about face reading.",
+     "from": 10242,
+     "to": 10343
+    },
+    {
+     "text": "The old charts were not random.",
+     "from": 10343,
+     "to": 10408
+    },
+    {
+     "text": "Lavater's noble foreheads, Lombroso's criminal jaws,",
+     "from": 10408,
+     "to": 10517
+    },
+    {
+     "text": "the lucky noses of the face-reading manuals: they are a fairly honest map of the snap judgments human beings share.",
+     "from": 10517,
+     "to": 10758
+    },
+    {
+     "text": "What they are not is a map of character.",
+     "from": 10758,
+     "to": 10842
+    },
+    {
+     "text": "They describe the person looking, not the person being looked at.",
+     "from": 10842,
+     "to": 10978
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "comp": "End",
+   "chapter": null,
+   "from": 11001,
+   "dur": 734,
+   "start_s": 366.69,
+   "caps": [
+    {
+     "text": "FitzRoy looked at a young man's nose and saw weakness.",
+     "from": 11014,
+     "to": 11118
+    },
+    {
+     "text": "History looked at the same face and saw one of the most determined minds of the century.",
+     "from": 11118,
+     "to": 11287
+    },
+    {
+     "text": "The next time a face tells you everything you need to know about someone,",
+     "from": 11287,
+     "to": 11428
+    },
+    {
+     "text": "it might be worth remembering whose nose almost missed the boat.",
+     "from": 11428,
+     "to": 11551
+    },
+    {
+     "text": "The face tells you about your first impression.",
+     "from": 11551,
+     "to": 11641
+    },
+    {
+     "text": "Only time tells you about the person.",
+     "from": 11641,
+     "to": 11712
+    }
+   ]
+  }
+ ]
+}
