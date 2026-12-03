@@ -17,6 +17,25 @@ and asked for every new video to use it. Reference: `examples/dyatlov/` (scenes,
 - Documents/clues as paper cards (`Card`) on a dark desk: letters, telegrams, book pages with the quote,
   stamps in red. Typewriter = Courier, headings = Cardo (serif), labels = DM Sans caps with letter-spacing.
 
+## Art direction rules (Tung, 2026-12-04, from Fini Yang's 4 rules for AI-made games)
+Give the scene code numbers and materials, never "make it nicer".
+- **Colour ratio per frame:** ~60 % base (aged paper #e9e4d8 or deep greys #141414–#3a3835), ~30 % material greys
+  (hatching, wood, stone, water, fog), ≤ 10 % accent = RED + warm lamp light together.
+  Name real materials in comments and shapes (tarred hull, weathered oak, wet planks, slate, wool, canvas).
+- **Banned:** blue/purple/teal tints (also bluish greys), neon or glowing colours, flat modern gradients
+  as a main fill (gradients only for sky and light falloff), pure white areas larger than a caption, more than one red detail per scene.
+- **One sheet per video:** draw each video's figures, props and vehicles once as shared components (same stroke width,
+  same light direction: light from upper left, hard shadows down-right via `#ps`/`#psl`) and reuse them in every scene.
+  For a new era, first build a small model sheet of its figures (front/side silhouettes) before writing scenes.
+- **Grounding (mandatory):** every object standing on ground, deck, floor or water gets a contact shadow
+  (`ContactShadow` in kit.tsx: a flat dark ellipse under the base, no blur). Nothing may look like it floats.
+- **Water has depth:** darker and denser hatching toward deep/far water, lighter near shore or near the viewer's shallows,
+  a darker band under hulls, bridges and piers. Never a single flat water fill.
+- **Warm vs cold light:** backgrounds stay cold and grey (night, fog, rain, overcast). Warm amber is reserved for
+  light sources (lamp, lantern, fire, window) and should sit on or point to the key detail of the scene,
+  next to the one red accent.
+- Check these four points on the stills montage before rendering (shadows, water, light, palette).
+
 ## Motion
 - The camera always moves slowly (`Cam` zoom/pan, eased); push in on the key detail, pull out at the end of a beat.
 - Parallax: far layers move less than near layers. Foreground elements sway in the wind.

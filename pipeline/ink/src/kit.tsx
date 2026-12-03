@@ -245,3 +245,11 @@ export const Marker: React.FC<{x: number; y: number; o?: number; color?: string}
 		<circle cy={-30} r={5} fill={RED} />
 	</g>
 );
+
+// Contact shadow: flat dark ellipse under anything standing on ground/deck/water (STYLE.md "Grounding"). No blur.
+export const ContactShadow: React.FC<{x: number; y: number; w: number; h?: number; o?: number}> = ({x, y, w, h, o = 0.45}) => (
+	<g opacity={o}>
+		<ellipse cx={x + w * 0.04} cy={y} rx={w / 2} ry={h ?? Math.max(4, w * 0.07)} fill="#000" opacity={0.55} />
+		<ellipse cx={x + w * 0.02} cy={y} rx={w * 0.32} ry={(h ?? Math.max(4, w * 0.07)) * 0.6} fill="#000" />
+	</g>
+);
