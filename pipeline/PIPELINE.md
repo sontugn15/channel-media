@@ -1,23 +1,38 @@
-# Weekly video pipeline — literature analysis channel (English)
+# Video pipeline — The Margin Notes (English): strange true history, mysteries & classics
 
-Owner: Tung. Runs unattended once a week. Goal: one original, well-researched
-analysis video of a public-domain classic, published on YouTube via Metricool.
+Owner: Tung. Runs unattended twice a week (Mon/Thu). Goal: one original, well-researched
+video per run, published on YouTube via Metricool, plus TikTok clips.
+
+## Content mix (Tung's decision 2026-12-03, based on first-week data)
+Early numbers: Dyatlov Pass mystery clip 215 TikTok views vs literature clips 1–105. vidIQ outliers
+(Dec 2026) show the same pattern for small history channels: ONE concrete strange object/event +
+a "why?" in the title + a payoff with evidence ("solved", "finally", "scans revealed").
+- About 2 of every 3 videos: **strange true history / unsolved-or-solved mysteries** with an
+  evidence-based answer (Dyatlov, Darwin's nose style).
+- About 1 of 3: **a public-domain classic, told as a mystery** (a hidden clue in the book,
+  a question the book answers).
+- Topic backlog (pick from here unless something better comes up; remove when done):
+  Roman dodecahedron (trending; glove-knitting theory) · Mary Celeste 1872 · Roanoke & "CROATOAN" ·
+  Franklin expedition 1845 (wrecks found 2014/2016, lead) · Strasbourg dancing plague 1518 ·
+  Flannan Isles lighthouse 1900 · Princes in the Tower (1674 bones) · Kaspar Hauser 1828 (DNA).
+- Stay with events before ~1950 whose people are long dead; no recent crimes, no victims' families.
+- Title pattern: concrete detail + why/how ("Why Did 9 Hikers Cut Their Way Out of Their Own Tent?").
 
 ## Rules that keep the channel monetizable (YouTube "inauthentic content")
-- Every video needs ONE original thesis (a claim a reader could disagree with),
-  not a plot summary. Bad: "Themes of Frankenstein". Good: "Frankenstein's real
-  monster is the father who walked away".
-- Vary structure between videos (scene count 8-14, mix of quote / text / title
-  scenes, different openings). Never reuse a previous script's sentences.
-- Only works first published before 1929 (public domain). Quote them exactly;
-  check each quote against a full-text source (e.g. Project Gutenberg) with
-  WebFetch before using it. Max ~6 quotes per video.
-- No finance, health, legal or political advice. No real-person likenesses.
-- Narration ~650-900 words (4-6 min). Calm, clear, no clickbait lies.
+- Every video needs ONE original thesis (a claim a viewer could disagree with),
+  not a summary. Bad: "The Mary Celeste mystery". Good: "The Mary Celeste crew fled a danger that never came".
+- Vary structure between videos (scene count 10-20, different openings). Never reuse a previous script's sentences.
+- Quotes: only from texts first published before 1929 (public domain). Quote them exactly;
+  check each quote against a full-text source with WebFetch (gutenberg.org blocks this cloud; use
+  other full-text copies, e.g. university or monadnock/darwin-online pages). Max ~6 quotes per video.
+- Facts and modern research: check each against a primary or reputable source (paper abstract,
+  university/journal press release) and list sources in the description.
+- No finance, health, legal or political advice. No real-person likenesses (silhouettes only).
+- Narration ~750-1000 words (5-7 min). Calm, clear, no clickbait lies.
 - Always declare AI narration in the description and set isAiGeneratedContent=true.
 
 ## Steps
-1. Read `log.md`. Pick a new work not already covered (rotate authors and eras).
+1. Read `log.md`. Pick a new topic not already covered, following the content mix above (rotate eras and places).
    Optionally use vidIQ keyword research (free calls only, credits are scarce).
 2. Write `videos/<slug>/script.json` with the same shape as `pipeline/ink/examples/dyatlov/script.json`:
    title, voice (Kokoro voice id, e.g. bm_george / bf_emma / am_michael — vary it), speed, and
@@ -59,14 +74,17 @@ analysis video of a public-domain classic, published on YouTube via Metricool.
    (until then YouTube rejects custom thumbnails; check whether the last post's status warned about it). Time: next day 21:00 Asia/Saigon.
    Description: 2-sentence hook, chapter timestamps computed from the real scene
    durations, source line, AI-voice disclosure, 3 hashtags.
-7b. TikTok (account @themarginnotes0 "The Marginnote"; Metricool brand label is "designzeos", connected in the same Metricool brand): cut 1-2 vertical clips
-   of 60-90 s from the strongest scenes with
-   `python3 pipeline/make_vertical.py videos/<slug>/final.mp4 <start_s> <end_s> "<hook line>" <slug>-clipN.mp4`
-   (start/end on scene boundaries from the chapter times). Push to repo root, then createScheduledPost with
-   providers [tiktok], tiktokData {privacyOption PUBLIC_TO_EVERYONE, title = hook, isAigc true},
-   short caption + 4-5 hashtags incl. #booktok, pointing to the YouTube channel @themarginnotes0 (https://www.youtube.com/@themarginnotes0). Post clip 1 the same
-   evening as the YouTube video, clip 2 two days later. TikTok is a funnel to YouTube (Creator Rewards
-   does not pay in Vietnam).
+7b. TikTok (account @themarginnotes0 "The Margin Notes"; Metricool brand label is "designzeos"): cut 2 vertical clips
+   of **20-45 s** (shorter keeps more viewers to the end), each telling ONE strange detail, with
+   `python3 pipeline/make_vertical.py videos/<slug>/final.mp4 <start_s> <end_s> "<hook line>" <slug>-clipN.mp4 1600`
+   (crop width 1600 keeps the burned-in subtitles). Start/end on scene or sentence boundaries; the first
+   spoken sentence must already be the hook (never start on "But..." / "Then..."). Hook line = concrete
+   detail + why/how. Push to repo root, then createScheduledPost with providers [tiktok],
+   tiktokData {privacyOption PUBLIC_TO_EVERYONE, title = hook, isAigc true}, short caption + 4-5 hashtags,
+   pointing to the YouTube channel by handle only ("Full video on YouTube: @themarginnotes0").
+   NEVER put a URL in a TikTok caption (the only clip with a link got 1 view).
+   Post clip 1 the same evening as the YouTube video, clip 2 two days later.
+   TikTok is a funnel to YouTube (Creator Rewards does not pay in Vietnam).
 8. After Metricool confirms (it copies the media), delete the root `<slug>.mp4` and clip mp4s
    from the repo to keep it small (keep the jpg). Commit + push.
 9. Append one line to `log.md`: date | slug | title | thesis.
