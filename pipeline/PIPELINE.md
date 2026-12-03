@@ -12,7 +12,7 @@ a "why?" in the title + a payoff with evidence ("solved", "finally", "scans reve
 - About 1 of 3: **a public-domain classic, told as a mystery** (a hidden clue in the book,
   a question the book answers).
 - Topic backlog (pick from here unless something better comes up; remove when done):
-  Roman dodecahedron (trending; glove-knitting theory) · Mary Celeste 1872 · Roanoke & "CROATOAN" ·
+  Roman dodecahedron (trending; glove-knitting theory) · Roanoke & "CROATOAN" ·
   Franklin expedition 1845 (wrecks found 2014/2016, lead) · Strasbourg dancing plague 1518 ·
   Flannan Isles lighthouse 1900 · Princes in the Tower (1674 bones) · Kaspar Hauser 1828 (DNA).
 - Stay with events before ~1950 whose people are long dead; no recent crimes, no victims' families.
