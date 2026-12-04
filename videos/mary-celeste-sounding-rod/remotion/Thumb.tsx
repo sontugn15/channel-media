@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {InkDefs} from './ink';
 import {Defs, Fog} from './kit';
-import {Brig, Sea, Rowboat} from './scenes';
+import {Brig, Sea, Rowboat, HullShadow} from './scenes';
 
 export const Thumb: React.FC = () => (
 	<AbsoluteFill style={{background: '#000'}}>
@@ -13,6 +13,7 @@ export const Thumb: React.FC = () => (
 			<Fog f={40} y={520} o={0.6} seed={2} />
 			<Brig x={1340} y={712} s={1.0} f={0} boat={false} torn={0.5} ghost={1} />
 			<Sea f={30} y={720} dark rows={7} />
+			<HullShadow x={1340} y={720} w={720} f={30} />
 			<Rowboat x={520} y={930} s={0.9} f={10} n={6} />
 			<text x={80} y={230} fontFamily="Cardo, serif" fontSize={140} fill="#f2ede2">The ship</text>
 			<text x={80} y={380} fontFamily="Cardo, serif" fontSize={140} fill="#f2ede2">wasn't</text>

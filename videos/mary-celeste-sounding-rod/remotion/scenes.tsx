@@ -16,6 +16,18 @@ export const Sea: React.FC<{f: number; y: number; dark?: boolean; rows?: number;
 		<g>
 			<rect x={-600} y={y} width={W + 1200} height={H + 600} fill={base} />
 			<rect x={-600} y={y} width={W + 1200} height={H + 600} fill="url(#hatchFine)" opacity={0.3} />
+			<defs>
+				<linearGradient id={`seaDeep${y}`} x1="0" y1="0" x2="0" y2="1">
+					<stop offset="0" stopColor="#000" stopOpacity={dark ? 0.55 : 0.45} />
+					<stop offset="0.35" stopColor="#000" stopOpacity={0.12} />
+					<stop offset="1" stopColor="#000" stopOpacity={0} />
+				</linearGradient>
+				<linearGradient id={`seaNear${y}`} x1="0" y1="0" x2="0" y2="1">
+					<stop offset="0" stopColor="#fff" stopOpacity={0} />
+					<stop offset="1" stopColor="#efe9dc" stopOpacity={dark ? 0.08 : 0.16} />
+				</linearGradient>
+			</defs>
+			<rect x={-600} y={y} width={W + 1200} height={Math.max(60, (H - y) * 0.45)} fill="url(#hatch)" opacity={0.22} />
 			{Array.from({length: rows}, (_, i) => {
 				const k = (i + 1) / rows;
 				const yy = y + 10 + k * k * (H - y + 120);
@@ -32,9 +44,19 @@ export const Sea: React.FC<{f: number; y: number; dark?: boolean; rows?: number;
 					</g>
 				);
 			})}
+			<rect x={-600} y={y} width={W + 1200} height={H - y + 40} fill={`url(#seaDeep${y})`} />
+			<rect x={-600} y={y} width={W + 1200} height={H - y + 40} fill={`url(#seaNear${y})`} />
 		</g>
 	);
 };
+
+// Dark band where a hull sits in the water (draw after Sea). x = ship centre, w = hull length in px
+export const HullShadow: React.FC<{x: number; y: number; w: number; f?: number}> = ({x, y, w, f = 0}) => (
+	<g>
+		<ellipse cx={x} cy={y + 6} rx={w * 0.56} ry={Math.max(6, w * 0.035)} fill="#000" opacity={0.45} />
+		{[0, 1, 2].map((k) => <path key={k} d={`M ${x - w * (0.48 - k * 0.08)} ${y + 16 + k * 10} q ${w * 0.12} ${-4} ${w * 0.24} 0 t ${w * 0.24} 0 t ${w * (0.48 - k * 0.16)} 0`} transform={`translate(${Math.sin(f * 0.04 + k) * 6} 0)`} stroke="#000" strokeWidth={4 - k} fill="none" opacity={0.35 - k * 0.08} />)}
+	</g>
+);
 
 // Brigantine: square-rigged foremast, fore-and-aft main. torn = ragged sails, boat = boat over main hatch
 export const Brig: React.FC<{x: number; y: number; s?: number; f?: number; torn?: number; boat?: boolean; yaw?: number; o?: number; hatches?: boolean; flip?: boolean; lamp?: number; ghost?: number}> = ({x, y, s = 1, f = 0, torn = 0, boat = true, yaw = 0, o = 1, flip, lamp = 0, ghost = 0}) => {
@@ -101,6 +123,7 @@ export const Rowboat: React.FC<{x: number; y: number; s?: number; f?: number; n?
 					</g>
 				);
 			})}
+			<ellipse cx={4} cy={24} rx={112} ry={9} fill="#000" opacity={0.4} />
 			<path d={`M -40 -14 L ${-70 + st * 20} 26 M 40 -14 L ${70 - st * 20} 26`} stroke={INK} strokeWidth={4} />
 			<path d="M -100 -6 L 100 -6 Q 90 18 60 20 L -64 20 Q -94 16 -100 -6 Z" fill="#2b2a27" stroke={INK} strokeWidth={4} />
 		</g>
@@ -110,6 +133,7 @@ export const Rowboat: React.FC<{x: number; y: number; s?: number; f?: number; n?
 // Gorey sailor / figures
 const Sailor: React.FC<{x: number; y: number; s?: number; flip?: boolean; o?: number; color?: string}> = ({x, y, s = 1, flip, o = 1, color = INK}) => (
 	<g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`} opacity={o} fill={color}>
+		<ellipse cx={8} cy={2} rx={40} ry={7} fill="#000" opacity={0.45} />
 		<path d="M -12 0 L -8 -84 L 8 -84 L 12 0 L 2 0 L 0 -60 L -2 0 Z" />
 		<path d="M -30 -76 Q -32 -150 -18 -176 Q 0 -186 18 -176 Q 32 -150 30 -76 Q 0 -66 -30 -76 Z" />
 		<ellipse cx={2} cy={-196} rx={14} ry={17} />
@@ -119,6 +143,7 @@ const Sailor: React.FC<{x: number; y: number; s?: number; flip?: boolean; o?: nu
 );
 const Lady: React.FC<{x: number; y: number; s?: number; o?: number}> = ({x, y, s = 1, o = 1}) => (
 	<g transform={`translate(${x} ${y}) scale(${s})`} opacity={o} fill={INK}>
+		<ellipse cx={8} cy={2} rx={58} ry={8} fill="#000" opacity={0.45} />
 		<path d="M -46 0 Q -30 -60 -16 -120 L 16 -120 Q 30 -60 46 0 Z" />
 		<path d="M -16 -116 Q -20 -160 -10 -176 L 10 -176 Q 20 -160 16 -116 Z" />
 		<ellipse cx={0} cy={-192} rx={13} ry={16} />
@@ -127,6 +152,7 @@ const Lady: React.FC<{x: number; y: number; s?: number; o?: number}> = ({x, y, s
 );
 const Child: React.FC<{x: number; y: number; s?: number; o?: number}> = ({x, y, s = 1, o = 1}) => (
 	<g transform={`translate(${x} ${y}) scale(${s})`} opacity={o} fill={INK}>
+		<ellipse cx={5} cy={2} rx={26} ry={5} fill="#000" opacity={0.45} />
 		<path d="M -18 0 Q -12 -36 -8 -56 L 8 -56 Q 12 -36 18 0 Z" />
 		<circle cx={0} cy={-68} r={12} />
 	</g>
@@ -135,6 +161,7 @@ const Child: React.FC<{x: number; y: number; s?: number; o?: number}> = ({x, y, 
 // Barrel, front view
 const Barrel: React.FC<{x: number; y: number; s?: number; mark?: number; o?: number}> = ({x, y, s = 1, mark = 0, o = 1}) => (
 	<g transform={`translate(${x} ${y}) scale(${s})`} opacity={o}>
+		<ellipse cx={8} cy={52} rx={50} ry={8} fill="#000" opacity={0.5} />
 		<path d="M -36 -50 Q -46 0 -36 50 L 36 50 Q 46 0 36 -50 Z" fill="#5a5650" stroke={INK} strokeWidth={4} />
 		<path d="M -36 -50 Q -46 0 -36 50 L 36 50 Q 46 0 36 -50 Z" fill="url(#hatch)" opacity={0.35} />
 		{[-30, 30].map((yy) => <path key={yy} d={`M -42 ${yy} Q 0 ${yy + 6} 42 ${yy}`} stroke={INK} strokeWidth={5} fill="none" />)}
@@ -201,6 +228,7 @@ export const Rod: React.FC<P> = ({f, D}) => {
 					<Fog f={f} y={520} o={0.5} seed={2} />
 					<Brig x={760} y={592} s={0.62} f={f} boat={false} torn={0.3} />
 					<Sea f={f} y={600} dark />
+					<HullShadow x={760} y={600} w={440} f={f} />
 					<Rowboat x={ip(p, [0.6, 1], [1300, 1520])} y={720} s={0.55} f={f} n={6} />
 				</Cam>
 				<Snow f={f} n={90} wind={1} speed={8} seed={5} size={2} color="#cfccc4" />
@@ -219,6 +247,7 @@ export const Thesis: React.FC<P> = ({f, D}) => {
 				<Fog f={f} y={430} o={0.6} seed={8} />
 				<Brig x={520} y={624} s={0.7} f={f} boat={false} torn={0.4} o={0.85} />
 				<Sea f={f} y={630} dark rows={7} speed={0.6} />
+				<HullShadow x={520} y={630} w={500} f={f} />
 				<Fog f={f * 1.4} y={640} o={0.55} seed={4} />
 			</Cam>
 			{[['PIRATES', 0.14], ['MUTINY', 0.19], ['SEA MONSTER', 0.24]].map(([t, a], i) => (
@@ -246,6 +275,7 @@ export const Voyage: React.FC<P> = ({f, D}) => {
 				<Fog f={f} y={520} o={0.35} seed={6} />
 				<Brig x={720} y={754} s={0.85} f={f * 0.3} />
 				<Sea f={f} y={760} rows={6} speed={0.3} />
+				<HullShadow x={720} y={760} w={600} f={f} />
 				<rect x={1000} y={800} width={1300} height={400} fill="#363431" />
 				<rect x={1000} y={800} width={1300} height={400} fill="url(#hatch)" opacity={0.35} />
 				<line x1={1000} y1={800} x2={2300} y2={800} stroke={INK} strokeWidth={6} />
@@ -272,6 +302,7 @@ export const Found: React.FC<P> = ({f, D}) => {
 				<Fog f={f} y={480} o={0.5} seed={9} />
 				<Brig x={1180} y={556} s={0.42} f={f} torn={1} boat={false} yaw={Math.sin(f * 0.012) * 7} />
 				<Sea f={f} y={560} rows={10} />
+				<HullShadow x={1180} y={560} w={300} f={f} />
 				<Rowboat x={ip(p, [0.35, 1], [520, 1000])} y={800} s={0.6} f={f} n={3} o={ip(p, [0.32, 0.4], [0, 1])} />
 			</Cam>
 			{/* foreground rail of the Dei Gratia, nearer = moves more */}
@@ -385,7 +416,7 @@ export const Suspicion: React.FC<P> = ({f, D}) => {
 				<rect x={640} y={560} width={640} height={140} fill={INK} />
 				<Sailor x={960} y={560} s={0.9} color="#0d0d0d" />
 				<Sailor x={380} y={900} s={1.4} flip />
-				<Sailor x={1560} y={900} s={1.4} />
+				<Sailor x={1770} y={900} s={1.4} />
 				{/* the sword on the table */}
 				<g transform="translate(960 820)">
 					<rect x={-360} y={-20} width={720} height={60} fill="#56524c" stroke={INK} strokeWidth={4} />
@@ -394,9 +425,9 @@ export const Suspicion: React.FC<P> = ({f, D}) => {
 					<circle cx={60} cy={6} r={10} fill={RED} opacity={ip(p, [0.48, 0.54], [0, 1]) * (1 - tested)} />
 				</g>
 			</Cam>
-			<Label x={1600} y={720} text="MURDER?" serif size={80} color={RED} o={ip(p, [0.18, 0.26, 0.66, 0.72], [0, 1, 1, 0])} anchor="middle" />
-			<Label x={1600} y={700} text="NO BLOOD" size={50} color={CREAM} o={tested} />
-			<Label x={1600} y={760} text="NO STRUGGLE" size={50} color={CREAM} o={ip(p, [0.84, 0.9], [0, 1])} />
+			<Label x={1480} y={720} text="MURDER?" serif size={80} color={RED} o={ip(p, [0.18, 0.26, 0.66, 0.72], [0, 1, 1, 0])} anchor="middle" />
+			<Label x={1480} y={700} text="NO BLOOD" size={50} color={CREAM} o={tested} />
+			<Label x={1480} y={760} text="NO STRUGGLE" size={50} color={CREAM} o={ip(p, [0.84, 0.9], [0, 1])} />
 		</>
 	);
 };
@@ -473,6 +504,7 @@ export const Deleted: React.FC<P> = ({f, D}) => {
 				<rect x={0} y={0} width={W / 2} height={H} fill="#55524c" />
 				<Brig x={500} y={594} s={0.6} f={f} boat={false} torn={0.4} ghost={ip(p, [0.08, 0.14], [0, 1])} />
 				<Sea f={f} y={600} rows={6} />
+				<HullShadow x={500} y={600} w={430} f={f} />
 				<Label x={W / 4} y={170} text="THE REAL SHIP" size={34} />
 				<Label x={W / 4} y={230} text="boat gone · hold wet" serif size={44} color={CREAM} o={ip(p, [0.08, 0.14], [0, 1])} />
 			</g>
@@ -480,6 +512,7 @@ export const Deleted: React.FC<P> = ({f, D}) => {
 				<rect x={W / 2} y={0} width={W / 2} height={H} fill="#8a867e" />
 				<Brig x={1460} y={594} s={0.6} f={f} boat />
 				<g transform={`translate(${W / 2} 0)`}><Sea f={f} y={600} rows={6} /></g>
+				<HullShadow x={1460} y={600} w={430} f={f} />
 				<Label x={W * 0.75} y={170} text="THE STORY" size={34} />
 				<Label x={W * 0.75} y={230} text="boats intact · water-tight" serif size={44} color={CREAM} o={ip(p, [0.16, 0.22], [0, 1])} />
 			</g>
@@ -636,6 +669,8 @@ export const Island: React.FC<P> = ({f, D}) => {
 				<Fog f={f} y={530} o={0.45} seed={12} />
 				<Brig x={640} y={564} s={0.7} f={f} boat={lower < 0.5} />
 				<Sea f={f} y={570} rows={10} />
+				<HullShadow x={640} y={570} w={500} f={f} />
+				<HullShadow x={1480} y={570} w={760} f={f * 0.5} />
 				<Rowboat x={ip(lower, [0, 1], [580, 860])} y={ip(lower, [0, 1], [600, 720])} s={0.55} f={f} n={6} o={lower > 0.02 ? 1 : 0} />
 			</Cam>
 			<Card x={1560} y={270} w={440} h={220} rot={2} o={ip(p, [0.05, 0.13], [0, 1])} fill="#3f3d39">
@@ -659,6 +694,7 @@ export const Sailed: React.FC<P> = ({f, D}) => {
 				<Fog f={f} y={480} o={0.4} seed={14} />
 				<Brig x={ip(p, [0, 1], [600, 1400])} y={575} s={0.5} f={f} boat={false} torn={ip(p, [0, 1], [0.2, 1])} yaw={Math.sin(f * 0.01) * 6} />
 				<Sea f={f} y={580} dark rows={10} speed={1.3} />
+				<HullShadow x={ip(p, [0, 1], [600, 1400])} y={580} w={360} f={f} />
 				<path d={`M 600 680 L ${ip(p, [0, 1], [600, 1400])} 680`} stroke={RED} strokeWidth={3} strokeDasharray="12 10" opacity={0.8} />
 			</Cam>
 			<Snow f={f} n={80} wind={2} speed={9} seed={8} size={2} color="#cfccc4" />
@@ -678,6 +714,7 @@ export const Close: React.FC<P> = ({f, D}) => {
 				<Fog f={f} y={360} o={0.5} seed={20} />
 				<Brig x={1300} y={496} s={0.5} f={f} boat={false} torn={0.6} lamp={0.8} o={0.8} />
 				<Sea f={f} y={500} dark rows={6} speed={0.5} />
+				<HullShadow x={1300} y={500} w={360} f={f} />
 				<g transform="translate(0 220)">
 					<Deck y={560} shade={0.6} />
 				</g>
