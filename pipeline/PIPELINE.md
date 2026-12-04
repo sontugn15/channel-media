@@ -77,7 +77,8 @@ a "why?" in the title + a payoff with evidence ("solved", "finally", "scans reve
 7b. TikTok (account @themarginnotes0 "The Margin Notes"; Metricool brand label is "designzeos"): cut 2 vertical clips
    of **20-45 s** (shorter keeps more viewers to the end), each telling ONE strange detail, with
    `python3 pipeline/make_vertical.py videos/<slug>/final.mp4 <start_s> <end_s> "<hook line>" <slug>-clipN.mp4 1600`
-   (crop width 1600 keeps the burned-in subtitles). Start/end on scene or sentence boundaries; the first
+   (crop width 1600 keeps the burned-in subtitles). Before uploading, check each clip has sound:
+   `ffmpeg -i clip.mp4 -af ebur128 -vn -f null - 2>&1 | grep -A1 Integrated` must show about -15 to -18 LUFS, not -24 or lower. Start/end on scene or sentence boundaries; the first
    spoken sentence must already be the hook (never start on "But..." / "Then..."). Hook line = concrete
    detail + why/how. Push to repo root, then createScheduledPost with providers [tiktok],
    tiktokData {privacyOption PUBLIC_TO_EVERYONE, title = hook, isAigc true}, short caption + 4-5 hashtags,
