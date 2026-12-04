@@ -25,4 +25,4 @@ fc = (f"[0:v]crop={CW}:1080:{(1920 - CW) // 2 if CW > 1080 else 100}:0,scale=108
       f"[bg][a]overlay=0:{TOP}[m];[m][1:v]overlay=0:0,format=yuv420p[v]")
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", ss, "-to", to, "-i", src, "-loop", "1", "-i", "/tmp/vert_overlay.png",
                 "-filter_complex", fc, "-map", "[v]", "-map", "0:a", "-shortest", "-c:v", "libx264", "-crf", "24", "-preset", "veryfast",
-                "-maxrate", "4000k", "-bufsize", "8000k", "-c:a", "aac", "-b:a", "128k", "-af", "afade=t=out:st=0:d=0", out], check=True)
+                "-maxrate", "4000k", "-bufsize", "8000k", "-c:a", "aac", "-b:a", "128k", "-af", f"afade=t=in:st=0:d=0.15,afade=t=out:st={max(0.0, float(to) - float(ss) - 0.4):.2f}:d=0.4", out], check=True)
