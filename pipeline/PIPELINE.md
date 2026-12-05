@@ -86,6 +86,13 @@ a "why?" in the title + a payoff with evidence ("solved", "finally", "scans reve
    NEVER put a URL in a TikTok caption (the only clip with a link got 1 view).
    Post clip 1 the same evening as the YouTube video, clip 2 two days later.
    TikTok is a funnel to YouTube (Creator Rewards does not pay in Vietnam).
+7c. YouTube Shorts (Tung's decision 2026-12-05): post the SAME two vertical clips as Shorts on the YouTube channel.
+   createScheduledPost with providers [youtube], media = the clip's raw URL, youtubeData {title = hook line + " #shorts",
+   type "short", privacy "public", category EDUCATION, madeForKids false, isAiGeneratedContent true, tags as the long video}.
+   Description: 1–2 sentences + "Full story: " + the long video's title + AI-voice disclosure + 3 hashtags (no URL needed;
+   once the long video is live YouTube lets Tung link it as the Short's related video in Studio).
+   Times: Short 1 the day after the long video at 19:00 Asia/Saigon, Short 2 three days after at 19:00
+   (not at the same minute as a TikTok post). Shorts must be ≤ 3 min and 9:16 — make_vertical.py output already is.
 8. After Metricool confirms (it copies the media), delete the root `<slug>.mp4` and clip mp4s
    from the repo to keep it small (keep the jpg). Commit + push.
 9. Append one line to `log.md`: date | slug | title | thesis.
