@@ -70,8 +70,8 @@ a "why?" in the title + a payoff with evidence ("solved", "finally", "scans reve
    `https://raw.githubusercontent.com/sontugn15/channel-media/main/<slug>.mp4`
 7. Metricool (blogId 8436277): createScheduledPost, YouTube only, type video,
    public, category EDUCATION, madeForKids false, isAiGeneratedContent true,
-   media = raw URL. Add videoThumbnailUrl = raw jpg URL only once the channel is phone-verified
-   (until then YouTube rejects custom thumbnails; check whether the last post's status warned about it). Time: next day 21:00 Asia/Saigon.
+   media = raw URL. ALWAYS add videoThumbnailUrl = raw jpg URL (channel phone-verified by Tung on 2026-12-05).
+   If Metricool rejects it (VIDEO_THUMBNAIL_NOT_APPLICABLE), schedule without it and tell Tung. Time: next day 21:00 Asia/Saigon.
    Description: 2-sentence hook, chapter timestamps computed from the real scene
    durations, source line, AI-voice disclosure, 3 hashtags.
 7b. TikTok (account @themarginnotes0 "The Margin Notes"; Metricool brand label is "designzeos"): cut 2 vertical clips
