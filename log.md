@@ -15,3 +15,4 @@
 2026-12-05 | NOTE | Tung phone-verified the YouTube channel: custom thumbnails from now on (PIPELINE step 7). Already-published videos need their thumbnail uploaded in Studio (no Metricool edit for published posts).
 2026-12-05 | NOTE | vidIQ now connected to the channel (UCHzdrPDWvOf-CK45rSYNrDA). Custom thumbnails set on all 6 published videos via vidiq_update_video_thumbnail; 3 old off-niche 'WOW' cat/duck Shorts set to private (Tung OK'd). Views so far: 2-5 per long video (week 1).
 2026-12-06 | NOTE | Tung OK'd tone shift: 'eerie, then explained' (creepy atmosphere + evidence payoff, no gore/shock/creepypasta). Eerie classics (Poe, M.R. James, Bierce...) for the classics slot; topic backlog extended. No second channel for now.
+2026-12-06 | NOTE | First YouTube Shorts: Mary Celeste Short 1 (12-06 20:30) and Short 2 (12-07 20:30), same clips as TikTok, with sound.
