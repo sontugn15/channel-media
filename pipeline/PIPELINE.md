@@ -10,11 +10,22 @@ a "why?" in the title + a payoff with evidence ("solved", "finally", "scans reve
 - About 2 of every 3 videos: **strange true history / unsolved-or-solved mysteries** with an
   evidence-based answer (Dyatlov, Darwin's nose style).
 - About 1 of 3: **a public-domain classic, told as a mystery** (a hidden clue in the book,
-  a question the book answers).
+  a question the book answers). Prefer eerie classics: Edgar Allan Poe, M.R. James, Ambrose Bierce,
+  Le Fanu, W.W. Jacobs, Lovecraft (only works first published before 1929).
+- **Tone (Tung's decision 2026-12-06): "eerie, then explained".** Lean into the creepy atmosphere the ink/Gorey
+  style already has (fog, empty rooms, lights at night, silence), then answer it with evidence. The payoff is the
+  explanation, never the scare. Never: gore or detailed descriptions of death or injury, jump-scare
+  shock, invented "true stories", copyrighted creepypasta, AI-read horror story compilations,
+  or content made to distress viewers for views (YouTube demonetizes "off-putting" and template content).
+  Eerie architecture with a structural answer also fits (a "haunted" house explained by its
+  construction, why a building groans or seems to move).
 - Topic backlog (pick from here unless something better comes up; remove when done):
   Roman dodecahedron (trending; glove-knitting theory) · Roanoke & "CROATOAN" ·
   Franklin expedition 1845 (wrecks found 2014/2016, lead) · Strasbourg dancing plague 1518 ·
   Flannan Isles lighthouse 1900 · Princes in the Tower (1674 bones) · Kaspar Hauser 1828 (DNA).
+  Eerie additions: Poe's "The Tell-Tale Heart" or "The Fall of the House of Usher" (what the house really is) ·
+  M.R. James "Oh, Whistle, and I'll Come to You, My Lad" · the Winchester Mystery House (built nonstop, why) ·
+  the Bell Witch legend vs the records · the Hinterkaifeck farm is OUT (unsolved murders, too graphic).
 - Stay with events before ~1950 whose people are long dead; no recent crimes, no victims' families.
 - Title pattern: concrete detail + why/how ("Why Did 9 Hikers Cut Their Way Out of Their Own Tent?").
 
