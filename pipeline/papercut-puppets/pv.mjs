@@ -1,0 +1,6 @@
+import {chromium} from 'playwright-core';import http from 'http';import fs from 'fs';
+const js=fs.readFileSync('bundle.js');const port=8200+Math.floor(Math.random()*600);http.createServer((q,r)=>{if(q.url.startsWith('/bundle.js')){r.writeHead(200,{'content-type':'text/javascript'});return r.end(js)}r.writeHead(200,{'content-type':'text/html'});r.end('<!doctype html><meta charset=utf-8><style>body{margin:0;overflow:hidden}</style><body><script src=/bundle.js></script>')}).listen(port);
+const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
+const pg=await b.newPage({viewport:{width:1280,height:720}});pg.on('console',m=>{const t=m.text();if(!/GL Driver|readback/.test(t))console.log(t.slice(0,300))});pg.on('pageerror',e=>console.log('ERR',e.stack.slice(0,600)));
+await pg.goto(`http://localhost:${port}/?capture&size=1280x720`,{timeout:300000});await pg.waitForFunction(()=>window.__film,null,{timeout:60000});await pg.evaluate(()=>__papercraft.restart());let cur=0,i=0;
+for(const t of process.argv[2].split(',').map(Number)){await pg.evaluate(d=>__papercraft.step(d,20),t-cur);cur=t;await pg.screenshot({path:`st/${i++}.png`})}process.exit()
