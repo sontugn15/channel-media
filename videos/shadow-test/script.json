@@ -1,0 +1,44 @@
+{
+ "slug": "shadow-test",
+ "title": "test",
+ "voice": "bf_emma",
+ "speed": 0.86,
+ "lang": "en-gb",
+ "scenes": [
+  {
+   "id": "beg",
+   "comp": "beg",
+   "text": "About a hundred years before Christ, the most powerful man in China begged to see a dead woman."
+  },
+  {
+   "id": "li",
+   "comp": "li",
+   "text": "Her name was Lady Li. She had been a dancer, and the Emperor Wu could not stop thinking about her."
+  },
+  {
+   "id": "mage",
+   "comp": "mage",
+   "text": "Then a magician came to court. He could bring her back, he said. For one night."
+  },
+  {
+   "id": "rule",
+   "comp": "rule",
+   "text": "He hung a curtain. He lit the lamps, and laid out wine and meat. And he gave the emperor one rule. Watch from a distance. Never come close."
+  },
+  {
+   "id": "ghost",
+   "comp": "ghost",
+   "text": "And then, in the lamplight, she was there. She sat down. She rose. She walked."
+  },
+  {
+   "id": "ask",
+   "comp": "ask",
+   "text": "The emperor was not allowed to touch her. Afterwards, he wrote a poem. Is it her? Or is it not?"
+  },
+  {
+   "id": "reveal",
+   "comp": "reveal",
+   "text": "A thousand years later, a scholar read that story, and noticed the rule. Why could nobody come close? Perhaps because it was only this. A lamp. A screen. And somebody's hands."
+  }
+ ]
+}
