@@ -27,7 +27,17 @@ a "why?" in the title + a payoff with evidence ("solved", "finally", "scans reve
   M.R. James "Oh, Whistle, and I'll Come to You, My Lad" · the Winchester Mystery House (built nonstop, why) ·
   the Bell Witch legend vs the records · the Hinterkaifeck farm is OUT (unsolved murders, too graphic).
 - Stay with events before ~1950 whose people are long dead; no recent crimes, no victims' families.
-- Title pattern: concrete detail + why/how ("Why Did 9 Hikers Cut Their Way Out of Their Own Tent?").
+- Title pattern (Tung, 2026-12-08, after "Why did 10 people abandon a ship that wasn't sinking?" got 499 Shorts views
+  and the most TikTok likes): EVERY title — long video, both Shorts, both TikTok hooks, the thumbnail words — is
+  ONE question built on a paradox with a concrete number or object:
+  "Why did [number] [people] [do something that makes no sense] [when the obvious reason was false]?"
+  Good: "Why Did 10 People Abandon a Ship That Wasn't Sinking?" · "Why Did 9 Hikers Cut Their Way Out of Their Own Tent?" ·
+  "Why Did 115 Colonists Take Down Their Own Houses?" · "Why Has Nobody Opened a Tomb Found 50 Years Ago?"
+  Rules: a number or a concrete thing in the first 6 words; the contradiction inside the question itself; plain
+  words (no "shocking", "insane", no ALL CAPS); max ~60 characters before the " | Topic" part; it must be true and
+  the video must answer it (no clickbait the video does not pay off). Each Short/TikTok clip gets its OWN question
+  in this pattern about the detail that clip shows, and its first spoken sentence must already be that detail.
+  Write 5 candidates, score them with vidIQ score_title, keep the best.
 
 ## Posting calendar (Tung, 2026-12-07) — overrides the times written in steps 7, 7b and 7c
 Two long videos a week, in two fixed slots: **Monday 21:00** and **Thursday 21:00** (Asia/Saigon).
