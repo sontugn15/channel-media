@@ -1,0 +1,5 @@
+import {chromium} from 'playwright-core';import http from 'http';import fs from 'fs';
+const js=fs.readFileSync('bundle.js');http.createServer((q,r)=>{if(q.url.startsWith('/bundle.js')){r.writeHead(200,{'content-type':'text/javascript'});return r.end(js)}r.writeHead(200,{'content-type':'text/html'});r.end('<!doctype html><meta charset=utf-8><body><script src=/bundle.js></script>')}).listen(8125);
+const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
+const pg=await b.newPage({viewport:{width:320,height:180}});await pg.goto('http://localhost:8125/?capture&size=320x180',{timeout:300000});await pg.waitForFunction(()=>window.__film);
+const r=await pg.evaluate(async()=>{__papercraft.restart();__papercraft.step(__film.END-0.05,20);const a=await __papercraft.renderAudio(__film.END);return [a.flapCount,a.paperWavB64]});console.log('flaps',r[0]);fs.writeFileSync('paper.wav',Buffer.from(r[1],'base64'));process.exit()

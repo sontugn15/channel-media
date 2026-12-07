@@ -1,0 +1,611 @@
+{
+ "fps": 30,
+ "total": 8582,
+ "scenes": [
+  {
+   "id": "night",
+   "comp": "night",
+   "chapter": "The singing",
+   "from": 0,
+   "dur": 702,
+   "start_s": 0.0,
+   "caps": [
+    {
+     "text": "August, 1590.",
+     "from": 14,
+     "to": 39
+    },
+    {
+     "text": "After dark, two small boats sit off an island on the American coast.",
+     "from": 39,
+     "to": 172
+    },
+    {
+     "text": "On board is a man who has come back, after three years, for his family.",
+     "from": 172,
+     "to": 311
+    },
+    {
+     "text": "He sees a fire among the trees.",
+     "from": 311,
+     "to": 372
+    },
+    {
+     "text": "So the sailors blow a trumpet, and then they sing.",
+     "from": 372,
+     "to": 470
+    },
+    {
+     "text": "English songs, across black water, to more than a hundred people who should know every word.",
+     "from": 470,
+     "to": 650
+    },
+    {
+     "text": "Nobody answers.",
+     "from": 650,
+     "to": 680
+    }
+   ]
+  },
+  {
+   "id": "morning",
+   "comp": "morning",
+   "chapter": null,
+   "from": 702,
+   "dur": 576,
+   "start_s": 23.41,
+   "caps": [
+    {
+     "text": "By daylight, it is his granddaughter's third birthday.",
+     "from": 716,
+     "to": 809
+    },
+    {
+     "text": "John White, governor of the colony of Roanoke, walks up the beach.",
+     "from": 809,
+     "to": 923
+    },
+    {
+     "text": "There are fresh footprints in the sand, but they are not English.",
+     "from": 923,
+     "to": 1036
+    },
+    {
+     "text": "The fire turns out to be dry grass and rotten trees, burning with no one near.",
+     "from": 1036,
+     "to": 1171
+    },
+    {
+     "text": "And where he left a village, there is no village.",
+     "from": 1171,
+     "to": 1255
+    }
+   ]
+  },
+  {
+   "id": "claim",
+   "comp": "claim",
+   "chapter": null,
+   "from": 1278,
+   "dur": 527,
+   "start_s": 42.59,
+   "caps": [
+    {
+     "text": "You may have heard how this ends.",
+     "from": 1291,
+     "to": 1350
+    },
+    {
+     "text": "One strange word on a post, and a hundred and fifteen people gone into thin air.",
+     "from": 1350,
+     "to": 1492
+    },
+    {
+     "text": "It is told as America's oldest ghost story.",
+     "from": 1492,
+     "to": 1569
+    },
+    {
+     "text": "But White wrote down what he found.",
+     "from": 1569,
+     "to": 1631
+    },
+    {
+     "text": "And read slowly, it doesn't sound like a haunting.",
+     "from": 1631,
+     "to": 1720
+    },
+    {
+     "text": "It sounds like a change of address.",
+     "from": 1720,
+     "to": 1782
+    }
+   ]
+  },
+  {
+   "id": "landing",
+   "comp": "landing",
+   "chapter": "1587",
+   "from": 1805,
+   "dur": 675,
+   "start_s": 60.15,
+   "caps": [
+    {
+     "text": "Go back three years, to the summer of 1587.",
+     "from": 1818,
+     "to": 1901
+    },
+    {
+     "text": "Men, women and children land on Roanoke Island.",
+     "from": 1901,
+     "to": 1991
+    },
+    {
+     "text": "It was never meant to be their home.",
+     "from": 1991,
+     "to": 2061
+    },
+    {
+     "text": "They were bound for Chesapeake Bay, farther north, and their pilot refused to take them on.",
+     "from": 2061,
+     "to": 2236
+    },
+    {
+     "text": "An earlier English garrison had already made enemies here.",
+     "from": 2236,
+     "to": 2347
+    },
+    {
+     "text": "Food was short, and it was too late in the year to plant.",
+     "from": 2347,
+     "to": 2457
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "comp": "plan",
+   "chapter": "The secret token",
+   "from": 2479,
+   "dur": 677,
+   "start_s": 82.65,
+   "caps": [
+    {
+     "text": "Within weeks, Virginia Dare is born, the first English child born in America.",
+     "from": 2493,
+     "to": 2626
+    },
+    {
+     "text": "Days later the colonists beg her grandfather, John White, to sail home for help.",
+     "from": 2626,
+     "to": 2765
+    },
+    {
+     "text": "He doesn't want to go.",
+     "from": 2765,
+     "to": 2803
+    },
+    {
+     "text": "So they make a plan.",
+     "from": 2803,
+     "to": 2837
+    },
+    {
+     "text": "They already expect to move.",
+     "from": 2837,
+     "to": 2886
+    },
+    {
+     "text": "When they do, they will carve the name of the place on a tree, or a doorpost.",
+     "from": 2886,
+     "to": 3019
+    },
+    {
+     "text": "And if they are leaving in danger, they will cut a cross above it.",
+     "from": 3019,
+     "to": 3134
+    }
+   ]
+  },
+  {
+   "id": "armada",
+   "comp": "armada",
+   "chapter": null,
+   "from": 3156,
+   "dur": 293,
+   "start_s": 105.2,
+   "caps": [
+    {
+     "text": "He meant to be gone for months.",
+     "from": 3169,
+     "to": 3225
+    },
+    {
+     "text": "Then Spain sent its Armada, and England held back every ship that could fight.",
+     "from": 3225,
+     "to": 3365
+    },
+    {
+     "text": "It took him three years to return.",
+     "from": 3365,
+     "to": 3426
+    }
+   ]
+  },
+  {
+   "id": "word",
+   "comp": "word",
+   "chapter": "Clue one: the word",
+   "from": 3449,
+   "dur": 535,
+   "start_s": 114.95,
+   "caps": [
+    {
+     "text": "Now stand in that gateway, where White stood.",
+     "from": 3462,
+     "to": 3544
+    },
+    {
+     "text": "The bark has been stripped from one of the great posts.",
+     "from": 3544,
+     "to": 3643
+    },
+    {
+     "text": "And five feet from the ground, in capital letters, is the word: Croatoan.",
+     "from": 3643,
+     "to": 3776
+    },
+    {
+     "text": "What the legend tends to leave out is the rest of his sentence.",
+     "from": 3776,
+     "to": 3890
+    },
+    {
+     "text": "Without any cross, or sign of distress.",
+     "from": 3890,
+     "to": 3961
+    }
+   ]
+  },
+  {
+   "id": "houses",
+   "comp": "houses",
+   "chapter": "Clue two: the houses",
+   "from": 3983,
+   "dur": 537,
+   "start_s": 132.77,
+   "caps": [
+    {
+     "text": "The second clue is something missing.",
+     "from": 3997,
+     "to": 4061
+    },
+    {
+     "text": "The houses.",
+     "from": 4061,
+     "to": 4080
+    },
+    {
+     "text": "White doesn't say they were burned.",
+     "from": 4080,
+     "to": 4141
+    },
+    {
+     "text": "He doesn't say they had fallen in.",
+     "from": 4141,
+     "to": 4200
+    },
+    {
+     "text": "He says they were taken down.",
+     "from": 4200,
+     "to": 4250
+    },
+    {
+     "text": "Think about that.",
+     "from": 4250,
+     "to": 4279
+    },
+    {
+     "text": "Nobody dismantles a house while running for their life.",
+     "from": 4279,
+     "to": 4375
+    },
+    {
+     "text": "You take a house apart, beam by beam, when you mean to put it up again.",
+     "from": 4375,
+     "to": 4498
+    }
+   ]
+  },
+  {
+   "id": "left",
+   "comp": "left",
+   "chapter": "Clue three: what stayed",
+   "from": 4520,
+   "dur": 615,
+   "start_s": 150.68,
+   "caps": [
+    {
+     "text": "The third clue is what stayed behind.",
+     "from": 4534,
+     "to": 4597
+    },
+    {
+     "text": "Bars of iron.",
+     "from": 4597,
+     "to": 4619
+    },
+    {
+     "text": "Lead.",
+     "from": 4619,
+     "to": 4627
+    },
+    {
+     "text": "Heavy shot, half lost in the weeds.",
+     "from": 4627,
+     "to": 4687
+    },
+    {
+     "text": "The boats were gone, and so were the light guns.",
+     "from": 4687,
+     "to": 4769
+    },
+    {
+     "text": "In other words, they took what they could carry, and left what they couldn't.",
+     "from": 4769,
+     "to": 4900
+    },
+    {
+     "text": "White's own chests had been buried with care.",
+     "from": 4900,
+     "to": 4976
+    },
+    {
+     "text": "Someone else dug them up later, tore his books, and left his armour to the rust.",
+     "from": 4976,
+     "to": 5112
+    }
+   ]
+  },
+  {
+   "id": "joy",
+   "comp": "joy",
+   "chapter": "Croatoan",
+   "from": 5135,
+   "dur": 583,
+   "start_s": 171.16,
+   "caps": [
+    {
+     "text": "So how did White react, the man who should be horrified?",
+     "from": 5148,
+     "to": 5247
+    },
+    {
+     "text": "He wrote that he greatly joyed.",
+     "from": 5247,
+     "to": 5301
+    },
+    {
+     "text": "Because he knew the word.",
+     "from": 5301,
+     "to": 5345
+    },
+    {
+     "text": "Croatoan was an island, about fifty miles to the south.",
+     "from": 5345,
+     "to": 5441
+    },
+    {
+     "text": "It was the birthplace of Manteo, a man who had sailed to England and back,",
+     "from": 5441,
+     "to": 5571
+    },
+    {
+     "text": "and whose people were the colony's friends.",
+     "from": 5571,
+     "to": 5646
+    },
+    {
+     "text": "The note made perfect sense.",
+     "from": 5646,
+     "to": 5696
+    }
+   ]
+  },
+  {
+   "id": "storm",
+   "comp": "storm",
+   "chapter": "The storm",
+   "from": 5718,
+   "dur": 532,
+   "start_s": 190.6,
+   "caps": [
+    {
+     "text": "Then why didn't he follow it?",
+     "from": 5732,
+     "to": 5782
+    },
+    {
+     "text": "He tried.",
+     "from": 5782,
+     "to": 5797
+    },
+    {
+     "text": "The captain agreed to sail for Croatoan in the morning.",
+     "from": 5797,
+     "to": 5892
+    },
+    {
+     "text": "But the weather turned.",
+     "from": 5892,
+     "to": 5931
+    },
+    {
+     "text": "A cable snapped.",
+     "from": 5931,
+     "to": 5959
+    },
+    {
+     "text": "They lost three anchors out of four, and fresh water was running low.",
+     "from": 5959,
+     "to": 6078
+    },
+    {
+     "text": "The ship gave up the coast, and ran for open sea.",
+     "from": 6078,
+     "to": 6162
+    },
+    {
+     "text": "John White never saw his family again.",
+     "from": 6162,
+     "to": 6228
+    }
+   ]
+  },
+  {
+   "id": "ground",
+   "comp": "ground",
+   "chapter": "What the ground says",
+   "from": 6250,
+   "dur": 780,
+   "start_s": 208.34,
+   "caps": [
+    {
+     "text": "Does the ground agree with the note?",
+     "from": 6264,
+     "to": 6328
+    },
+    {
+     "text": "Partly.",
+     "from": 6328,
+     "to": 6340
+    },
+    {
+     "text": "Tree rings show that the colony had landed in the worst drought in eight hundred years,",
+     "from": 6340,
+     "to": 6495
+    },
+    {
+     "text": "a very good reason to leave a hungry island.",
+     "from": 6495,
+     "to": 6573
+    },
+    {
+     "text": "And on Hatteras, as Croatoan is called today, archaeologists have dug up English things.",
+     "from": 6573,
+     "to": 6729
+    },
+    {
+     "text": "In 2025 they announced heaps of hammer scale: the tiny flakes that fly when a blacksmith works hot iron.",
+     "from": 6729,
+     "to": 6914
+    },
+    {
+     "text": "The Croatoan people are not known to have forged any.",
+     "from": 6914,
+     "to": 7008
+    }
+   ]
+  },
+  {
+   "id": "doubt",
+   "comp": "doubt",
+   "chapter": null,
+   "from": 7030,
+   "dur": 490,
+   "start_s": 234.35,
+   "caps": [
+    {
+     "text": "That is not proof.",
+     "from": 7044,
+     "to": 7076
+    },
+    {
+     "text": "When it was announced, the find had not been through peer review,",
+     "from": 7076,
+     "to": 7193
+    },
+    {
+     "text": "and critics still want to see the forge itself.",
+     "from": 7193,
+     "to": 7277
+    },
+    {
+     "text": "Another team found English pottery some fifty miles inland, so perhaps the colonists split up.",
+     "from": 7277,
+     "to": 7446
+    },
+    {
+     "text": "And no one has found a grave.",
+     "from": 7446,
+     "to": 7498
+    }
+   ]
+  },
+  {
+   "id": "lawson",
+   "comp": "lawson",
+   "chapter": null,
+   "from": 7521,
+   "dur": 439,
+   "start_s": 250.69,
+   "caps": [
+    {
+     "text": "But in 1709, the explorer John Lawson wrote about the people of Hatteras.",
+     "from": 7534,
+     "to": 7681
+    },
+    {
+     "text": "They said that several of their ancestors were white people, who could talk in a book.",
+     "from": 7681,
+     "to": 7853
+    },
+    {
+     "text": "And many of them, he wrote, had grey eyes.",
+     "from": 7853,
+     "to": 7937
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "comp": "end",
+   "chapter": "The note",
+   "from": 7959,
+   "dur": 592,
+   "start_s": 265.31,
+   "caps": [
+    {
+     "text": "So perhaps nobody vanished.",
+     "from": 7973,
+     "to": 8020
+    },
+    {
+     "text": "Perhaps more than a hundred people folded up their houses, packed what they could carry,",
+     "from": 8020,
+     "to": 8173
+    },
+    {
+     "text": "and wrote down where they were going.",
+     "from": 8173,
+     "to": 8237
+    },
+    {
+     "text": "The strangest thing about the Lost Colony is not that it disappeared without a word.",
+     "from": 8237,
+     "to": 8383
+    },
+    {
+     "text": "It left exactly one word.",
+     "from": 8383,
+     "to": 8426
+    },
+    {
+     "text": "And the one man who understood it was never able to follow.",
+     "from": 8426,
+     "to": 8529
+    }
+   ]
+  }
+ ]
+}

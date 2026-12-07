@@ -1,0 +1,8 @@
+import {chromium} from 'playwright-core';import http from 'http';import fs from 'fs';import {spawn} from 'child_process';
+const [a,d]=[+process.argv[2],+process.argv[3]];
+const js=fs.readFileSync('bundle.js');http.createServer((q,r)=>{if(q.url.startsWith('/bundle.js')){r.writeHead(200,{'content-type':'text/javascript'});return r.end(js)}r.writeHead(200,{'content-type':'text/html'});r.end('<!doctype html><meta charset=utf-8><style>body{margin:0;overflow:hidden}</style><body><script src=/bundle.js></script>')}).listen(8126);
+const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
+const pg=await b.newPage({viewport:{width:960,height:540}});await pg.goto('http://localhost:8126/?capture&size=960x540',{timeout:300000});await pg.waitForFunction(()=>window.__film);
+await pg.evaluate(t=>{__papercraft.restart();__papercraft.step(t,20)},a);
+const ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-framerate','24','-c:v','mjpeg','-i','-','-ss',String(a),'-t',String(d),'-i','/home/claude/channel-media/videos/roanoke-taken-down/out/mix.wav','-map','0:v','-map','1:a','-c:v','libx264','-crf','18','-pix_fmt','yuv420p','-c:a','aac','-shortest','preview_tmp.mp4']);
+const t=Date.now();for(let i=0;i<d*24;i++){await pg.evaluate(()=>__papercraft.step(1/24));ff.stdin.write(await pg.screenshot({type:'jpeg',quality:92}))}ff.stdin.end();await new Promise(r=>ff.on('close',r));fs.renameSync('preview_tmp.mp4','preview.mp4');console.log((Date.now()-t)/1000);process.exit()
