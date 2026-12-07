@@ -18,3 +18,4 @@
 2026-12-06 | NOTE | First YouTube Shorts: Mary Celeste Short 1 (12-06 20:30) and Short 2 (12-07 20:30), same clips as TikTok, with sound.
 2026-12-07 | NOTE | Style change (Tung): 'ink printed on cut paper' (papercraft look in 2D Remotion; the 3D papercraft/pixelcore engines need a GPU and cannot render in this cloud). Kit src/paper.tsx, example examples/paper/PaperTest.tsx, lens post tools/tiltshift.sh. ~0.2 s/frame.
 2026-12-07 | NOTE | Tung rejected the 2D paper-cut imitation: he wants the real 3D papercraft skill, to run on his own computer (GPU). Channel stays ink until then; 2D paper kit kept but unused.
+2026-12-07 | NOTE | Scheduled task paused (Tung: skip today's 14:13 run). Next video will be made with the real papercraft skill on Tung's own computer once set up; re-enable the task with 'Require this computer' and fix its prompt's style rule (still says 2D paper) at that point.
