@@ -32,7 +32,7 @@ a "why?" in the title + a payoff with evidence ("solved", "finally", "scans reve
   ONE question built on a paradox with a concrete number or object:
   "Why did [number] [people] [do something that makes no sense] [when the obvious reason was false]?"
   Good: "Why Did 10 People Abandon a Ship That Wasn't Sinking?" · "Why Did 9 Hikers Cut Their Way Out of Their Own Tent?" ·
-  "Why Did 115 Colonists Take Down Their Own Houses?" · "Why Has Nobody Opened a Tomb Found 50 Years Ago?"
+  "Why Did 115 Colonists Take Down Their Own Houses?" · "Why Has Nobody Opened a Tomb Guarded by 8,000 Soldiers?"
   Rules: a number or a concrete thing in the first 6 words; the contradiction inside the question itself; plain
   words (no "shocking", "insane", no ALL CAPS); max ~60 characters before the " | Topic" part; it must be true and
   the video must answer it (no clickbait the video does not pay off). Each Short/TikTok clip gets its OWN question
