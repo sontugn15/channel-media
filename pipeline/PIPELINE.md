@@ -22,6 +22,7 @@ a "why?" in the title + a payoff with evidence ("solved", "finally", "scans reve
 - Topic backlog (pick from here unless something better comes up; remove when done):
   Roman dodecahedron (trending; glove-knitting theory) ·   Franklin expedition 1845 (wrecks found 2014/2016, lead) · Strasbourg dancing plague 1518 ·
   Flannan Isles lighthouse 1900 · Princes in the Tower (1674 bones) · Kaspar Hauser 1828 (DNA).
+  Chinese stories (Tung 2026-12-07: colourful, suit papercraft): prefer these for the next videos.
   Eerie additions: Poe's "The Tell-Tale Heart" or "The Fall of the House of Usher" (what the house really is) ·
   M.R. James "Oh, Whistle, and I'll Come to You, My Lad" · the Winchester Mystery House (built nonstop, why) ·
   the Bell Witch legend vs the records · the Hinterkaifeck farm is OUT (unsolved murders, too graphic).

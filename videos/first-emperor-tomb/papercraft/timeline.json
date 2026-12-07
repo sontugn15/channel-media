@@ -1,0 +1,551 @@
+{
+ "fps": 30,
+ "total": 8354,
+ "scenes": [
+  {
+   "id": "face",
+   "comp": "face",
+   "chapter": "Four minutes",
+   "from": 0,
+   "dur": 721,
+   "start_s": 0.0,
+   "caps": [
+    {
+     "text": "A brush moves across a buried face.",
+     "from": 14,
+     "to": 82
+    },
+    {
+     "text": "The soil falls away, and the face is pink.",
+     "from": 82,
+     "to": 164
+    },
+    {
+     "text": "The lips are painted red.",
+     "from": 164,
+     "to": 213
+    },
+    {
+     "text": "For about fifteen seconds,",
+     "from": 213,
+     "to": 264
+    },
+    {
+     "text": "a soldier looks back exactly as he did two thousand two hundred years ago.",
+     "from": 264,
+     "to": 409
+    },
+    {
+     "text": "Then the lacquer under the paint begins to curl.",
+     "from": 409,
+     "to": 503
+    },
+    {
+     "text": "In four minutes, the colour can be gone.",
+     "from": 503,
+     "to": 581
+    },
+    {
+     "text": "What is left is grey clay, and that is the army we all know.",
+     "from": 581,
+     "to": 698
+    }
+   ]
+  },
+  {
+   "id": "claim",
+   "comp": "claim",
+   "chapter": null,
+   "from": 721,
+   "dur": 726,
+   "start_s": 24.03,
+   "caps": [
+    {
+     "text": "About a mile away, under a quiet green hill,",
+     "from": 734,
+     "to": 816
+    },
+    {
+     "text": "lies the man this army was built to guard: the First Emperor of China.",
+     "from": 816,
+     "to": 946
+    },
+    {
+     "text": "No archaeologist has ever opened his tomb.",
+     "from": 946,
+     "to": 1024
+    },
+    {
+     "text": "The usual story says they are afraid of it.",
+     "from": 1024,
+     "to": 1104
+    },
+    {
+     "text": "Poison rivers.",
+     "from": 1104,
+     "to": 1130
+    },
+    {
+     "text": "Hidden crossbows.",
+     "from": 1130,
+     "to": 1162
+    },
+    {
+     "text": "But the evidence points the other way.",
+     "from": 1162,
+     "to": 1233
+    },
+    {
+     "text": "They are not afraid of what the tomb will do to them.",
+     "from": 1233,
+     "to": 1331
+    },
+    {
+     "text": "They are afraid of what they would do to the tomb.",
+     "from": 1331,
+     "to": 1424
+    }
+   ]
+  },
+  {
+   "id": "emperor",
+   "comp": "emperor",
+   "chapter": "The man who would not die",
+   "from": 1447,
+   "dur": 753,
+   "start_s": 48.22,
+   "caps": [
+    {
+     "text": "In 221 B.C., the king of Qin finished conquering his rivals, and gave himself a new title.",
+     "from": 1460,
+     "to": 1643
+    },
+    {
+     "text": "He standardised the writing, the weights, even the width of the cart tracks.",
+     "from": 1643,
+     "to": 1798
+    },
+    {
+     "text": "He ruled everything, except time.",
+     "from": 1798,
+     "to": 1865
+    },
+    {
+     "text": "So he sent people out to search for a medicine that would let him live forever.",
+     "from": 1865,
+     "to": 2025
+    },
+    {
+     "text": "And, in case they failed, he went on building a second empire, underground.",
+     "from": 2025,
+     "to": 2178
+    }
+   ]
+  },
+  {
+   "id": "palace",
+   "comp": "palace",
+   "chapter": "The empire below",
+   "from": 2200,
+   "dur": 746,
+   "start_s": 73.34,
+   "caps": [
+    {
+     "text": "We know about it from one man.",
+     "from": 2214,
+     "to": 2273
+    },
+    {
+     "text": "A century later, the historian Sima Qian described what lay under the hill.",
+     "from": 2273,
+     "to": 2421
+    },
+    {
+     "text": "Palaces and towers.",
+     "from": 2421,
+     "to": 2459
+    },
+    {
+     "text": "A coffin set in bronze.",
+     "from": 2459,
+     "to": 2504
+    },
+    {
+     "text": "The stars of heaven on the ceiling, and on the floor, a map of the land,",
+     "from": 2504,
+     "to": 2647
+    },
+    {
+     "text": "with its rivers and its sea made of mercury, set flowing by machines.",
+     "from": 2647,
+     "to": 2783
+    },
+    {
+     "text": "Lamps were filled with oil that was meant to burn for a very long time.",
+     "from": 2783,
+     "to": 2923
+    }
+   ]
+  },
+  {
+   "id": "traps",
+   "comp": "traps",
+   "chapter": "The traps",
+   "from": 2946,
+   "dur": 648,
+   "start_s": 98.2,
+   "caps": [
+    {
+     "text": "Then the part that everyone remembers.",
+     "from": 2959,
+     "to": 3033
+    },
+    {
+     "text": "Craftsmen were ordered to set crossbows, so that anyone who broke in would be shot.",
+     "from": 3033,
+     "to": 3194
+    },
+    {
+     "text": "And when the burial was over, he says, the gates came down,",
+     "from": 3194,
+     "to": 3308
+    },
+    {
+     "text": "with the craftsmen still inside, because they knew too much.",
+     "from": 3308,
+     "to": 3425
+    },
+    {
+     "text": "Trees and grass were planted on top, so it would look like an ordinary hill.",
+     "from": 3425,
+     "to": 3572
+    }
+   ]
+  },
+  {
+   "id": "doubt",
+   "comp": "doubt",
+   "chapter": "Is it true?",
+   "from": 3594,
+   "dur": 562,
+   "start_s": 119.81,
+   "caps": [
+    {
+     "text": "It is a wonderful story, and there is a reason to be careful with it.",
+     "from": 3608,
+     "to": 3754
+    },
+    {
+     "text": "Sima Qian never saw the inside.",
+     "from": 3754,
+     "to": 3819
+    },
+    {
+     "text": "And in all that detail, he never once mentions the clay army.",
+     "from": 3819,
+     "to": 3948
+    },
+    {
+     "text": "Thousands of life-sized soldiers, and not a word.",
+     "from": 3948,
+     "to": 4052
+    },
+    {
+     "text": "So how much of the rest can we believe?",
+     "from": 4052,
+     "to": 4134
+    }
+   ]
+  },
+  {
+   "id": "mercury",
+   "comp": "mercury",
+   "chapter": "The laser",
+   "from": 4156,
+   "dur": 811,
+   "start_s": 138.55,
+   "caps": [
+    {
+     "text": "One part can be tested, without lifting a single stone.",
+     "from": 4170,
+     "to": 4274
+    },
+    {
+     "text": "Mercury evaporates.",
+     "from": 4274,
+     "to": 4311
+    },
+    {
+     "text": "Surveys of the soil on the mound found far more of it than they should have.",
+     "from": 4311,
+     "to": 4455
+    },
+    {
+     "text": "And in 2020,",
+     "from": 4455,
+     "to": 4478
+    },
+    {
+     "text": "scientists published the results of shining a laser through the air above the hill.",
+     "from": 4478,
+     "to": 4635
+    },
+    {
+     "text": "They measured mercury at up to twenty-seven nanograms per cubic metre,",
+     "from": 4635,
+     "to": 4768
+    },
+    {
+     "text": "when five to ten is normal there.",
+     "from": 4768,
+     "to": 4831
+    },
+    {
+     "text": "It may be seeping out, through cracks, one breath at a time.",
+     "from": 4831,
+     "to": 4945
+    }
+   ]
+  },
+  {
+   "id": "bows",
+   "comp": "bows",
+   "chapter": null,
+   "from": 4968,
+   "dur": 518,
+   "start_s": 165.58,
+   "caps": [
+    {
+     "text": "So the rivers may be real.",
+     "from": 4981,
+     "to": 5034
+    },
+    {
+     "text": "But poison can be handled, with masks and patience.",
+     "from": 5034,
+     "to": 5138
+    },
+    {
+     "text": "And the crossbows?",
+     "from": 5138,
+     "to": 5174
+    },
+    {
+     "text": "Wood rots.",
+     "from": 5174,
+     "to": 5195
+    },
+    {
+     "text": "Strings rot.",
+     "from": 5195,
+     "to": 5219
+    },
+    {
+     "text": "After twenty-two centuries, no one can promise that they are harmless,",
+     "from": 5219,
+     "to": 5361
+    },
+    {
+     "text": "but they are not the thing that stops the digging.",
+     "from": 5361,
+     "to": 5463
+    }
+   ]
+  },
+  {
+   "id": "colour",
+   "comp": "colour",
+   "chapter": "The painted army",
+   "from": 5485,
+   "dur": 810,
+   "start_s": 182.85,
+   "caps": [
+    {
+     "text": "What stops it happened in 1974.",
+     "from": 5499,
+     "to": 5561
+    },
+    {
+     "text": "Farmers digging a well struck the army by accident.",
+     "from": 5561,
+     "to": 5663
+    },
+    {
+     "text": "We think of it as solemn and grey.",
+     "from": 5663,
+     "to": 5730
+    },
+    {
+     "text": "It was nothing of the kind.",
+     "from": 5730,
+     "to": 5784
+    },
+    {
+     "text": "It was red, and green, and pink, and blue, and a strange artificial purple.",
+     "from": 5784,
+     "to": 5934
+    },
+    {
+     "text": "One archer even had a green face.",
+     "from": 5934,
+     "to": 6000
+    },
+    {
+     "text": "Fire and damp had ruined much of the paint already.",
+     "from": 6000,
+     "to": 6102
+    },
+    {
+     "text": "Then the dry air reached the rest.",
+     "from": 6102,
+     "to": 6170
+    },
+    {
+     "text": "And in the pits, the colours came away with the mud.",
+     "from": 6170,
+     "to": 6273
+    }
+   ]
+  },
+  {
+   "id": "silk",
+   "comp": "silk",
+   "chapter": "The silk",
+   "from": 6296,
+   "dur": 661,
+   "start_s": 209.86,
+   "caps": [
+    {
+     "text": "It had happened before.",
+     "from": 6309,
+     "to": 6361
+    },
+    {
+     "text": "In 1956, a team opened the tomb of a later emperor, Wanli, near Beijing.",
+     "from": 6361,
+     "to": 6523
+    },
+    {
+     "text": "Inside was silk, by the armful, still bright.",
+     "from": 6523,
+     "to": 6624
+    },
+    {
+     "text": "Nobody knew how to keep it.",
+     "from": 6624,
+     "to": 6685
+    },
+    {
+     "text": "Out in the air it faded, and stiffened, and fell apart.",
+     "from": 6685,
+     "to": 6809
+    },
+    {
+     "text": "Two tombs, and the same lesson.",
+     "from": 6809,
+     "to": 6878
+    },
+    {
+     "text": "The door only opens once.",
+     "from": 6878,
+     "to": 6935
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "comp": "cure",
+   "chapter": "Learning to wait",
+   "from": 6957,
+   "dur": 682,
+   "start_s": 231.9,
+   "caps": [
+    {
+     "text": "Since then, conservators have found a way to save some of the paint.",
+     "from": 6971,
+     "to": 7105
+    },
+    {
+     "text": "The moment a figure is uncovered,",
+     "from": 7105,
+     "to": 7171
+    },
+    {
+     "text": "they soak it in a liquid that takes the place of the water, before the lacquer can curl.",
+     "from": 7171,
+     "to": 7345
+    },
+    {
+     "text": "It works, on one soldier at a time.",
+     "from": 7345,
+     "to": 7414
+    },
+    {
+     "text": "Now imagine a whole palace.",
+     "from": 7414,
+     "to": 7468
+    },
+    {
+     "text": "Silk, wood, lacquer, perhaps books, all meeting the air in the same second.",
+     "from": 7468,
+     "to": 7616
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "comp": "end",
+   "chapter": "The real trap",
+   "from": 7639,
+   "dur": 685,
+   "start_s": 254.63,
+   "caps": [
+    {
+     "text": "So the hill stays shut.",
+     "from": 7652,
+     "to": 7696
+    },
+    {
+     "text": "Not out of fear.",
+     "from": 7696,
+     "to": 7726
+    },
+    {
+     "text": "Out of manners.",
+     "from": 7726,
+     "to": 7755
+    },
+    {
+     "text": "The emperor wanted to last forever, and hired seven hundred thousand people to protect him.",
+     "from": 7755,
+     "to": 7928
+    },
+    {
+     "text": "In the end,",
+     "from": 7928,
+     "to": 7948
+    },
+    {
+     "text": "what protects him best is something he never planned: people who could open the door,",
+     "from": 7948,
+     "to": 8110
+    },
+    {
+     "text": "and choose not to.",
+     "from": 8110,
+     "to": 8144
+    },
+    {
+     "text": "Because the deadliest trap in that tomb was never a crossbow.",
+     "from": 8144,
+     "to": 8260
+    },
+    {
+     "text": "It is the air outside.",
+     "from": 8260,
+     "to": 8301
+    }
+   ]
+  }
+ ]
+}

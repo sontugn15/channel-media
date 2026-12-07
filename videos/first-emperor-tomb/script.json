@@ -1,0 +1,79 @@
+{
+ "slug": "first-emperor-tomb",
+ "title": "Why Has Nobody Opened the First Emperor's Tomb? | Terracotta Army Explained",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "lang": "en-gb",
+ "scenes": [
+  {
+   "id": "face",
+   "comp": "face",
+   "chapter": "Four minutes",
+   "text": "A brush moves across a buried face. The soil falls away, and the face is pink. The lips are painted red. For about fifteen seconds, a soldier looks back exactly as he did two thousand two hundred years ago. Then the lacquer under the paint begins to curl. In four minutes, the colour can be gone. What is left is grey clay, and that is the army we all know."
+  },
+  {
+   "id": "claim",
+   "comp": "claim",
+   "text": "About a mile away, under a quiet green hill, lies the man this army was built to guard: the First Emperor of China. No archaeologist has ever opened his tomb. The usual story says they are afraid of it. Poison rivers. Hidden crossbows. But the evidence points the other way. They are not afraid of what the tomb will do to them. They are afraid of what they would do to the tomb."
+  },
+  {
+   "id": "emperor",
+   "comp": "emperor",
+   "chapter": "The man who would not die",
+   "text": "In 221 B.C., the king of Qin finished conquering his rivals, and gave himself a new title. He standardised the writing, the weights, even the width of the cart tracks. He ruled everything, except time. So he sent people out to search for a medicine that would let him live forever. And, in case they failed, he went on building a second empire, underground."
+  },
+  {
+   "id": "palace",
+   "comp": "palace",
+   "chapter": "The empire below",
+   "text": "We know about it from one man. A century later, the historian Sima Qian described what lay under the hill. Palaces and towers. A coffin set in bronze. The stars of heaven on the ceiling, and on the floor, a map of the land, with its rivers and its sea made of mercury, set flowing by machines. Lamps were filled with oil that was meant to burn for a very long time."
+  },
+  {
+   "id": "traps",
+   "comp": "traps",
+   "chapter": "The traps",
+   "text": "Then the part that everyone remembers. Craftsmen were ordered to set crossbows, so that anyone who broke in would be shot. And when the burial was over, he says, the gates came down, with the craftsmen still inside, because they knew too much. Trees and grass were planted on top, so it would look like an ordinary hill."
+  },
+  {
+   "id": "doubt",
+   "comp": "doubt",
+   "chapter": "Is it true?",
+   "text": "It is a wonderful story, and there is a reason to be careful with it. Sima Qian never saw the inside. And in all that detail, he never once mentions the clay army. Thousands of life-sized soldiers, and not a word. So how much of the rest can we believe?"
+  },
+  {
+   "id": "mercury",
+   "comp": "mercury",
+   "chapter": "The laser",
+   "text": "One part can be tested, without lifting a single stone. Mercury evaporates. Surveys of the soil on the mound found far more of it than they should have. And in 2020, scientists published the results of shining a laser through the air above the hill. They measured mercury at up to twenty-seven nanograms per cubic metre, when five to ten is normal there. It may be seeping out, through cracks, one breath at a time."
+  },
+  {
+   "id": "bows",
+   "comp": "bows",
+   "text": "So the rivers may be real. But poison can be handled, with masks and patience. And the crossbows? Wood rots. Strings rot. After twenty-two centuries, no one can promise that they are harmless, but they are not the thing that stops the digging."
+  },
+  {
+   "id": "colour",
+   "comp": "colour",
+   "chapter": "The painted army",
+   "text": "What stops it happened in 1974. Farmers digging a well struck the army by accident. We think of it as solemn and grey. It was nothing of the kind. It was red, and green, and pink, and blue, and a strange artificial purple. One archer even had a green face. Fire and damp had ruined much of the paint already. Then the dry air reached the rest. And in the pits, the colours came away with the mud."
+  },
+  {
+   "id": "silk",
+   "comp": "silk",
+   "chapter": "The silk",
+   "text": "It had happened before. In 1956, a team opened the tomb of a later emperor, Wanli, near Beijing. Inside was silk, by the armful, still bright. Nobody knew how to keep it. Out in the air it faded, and stiffened, and fell apart. Two tombs, and the same lesson. The door only opens once."
+  },
+  {
+   "id": "cure",
+   "comp": "cure",
+   "chapter": "Learning to wait",
+   "text": "Since then, conservators have found a way to save some of the paint. The moment a figure is uncovered, they soak it in a liquid that takes the place of the water, before the lacquer can curl. It works, on one soldier at a time. Now imagine a whole palace. Silk, wood, lacquer, perhaps books, all meeting the air in the same second."
+  },
+  {
+   "id": "end",
+   "comp": "end",
+   "chapter": "The real trap",
+   "text": "So the hill stays shut. Not out of fear. Out of manners. The emperor wanted to last forever, and hired seven hundred thousand people to protect him. In the end, what protects him best is something he never planned: people who could open the door, and choose not to. Because the deadliest trap in that tomb was never a crossbow. It is the air outside."
+  }
+ ]
+}
