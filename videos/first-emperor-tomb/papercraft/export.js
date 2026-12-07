@@ -10,9 +10,12 @@ const gl = document.querySelector('canvas').getContext('webgl2'), ext = gl.getEx
 say('Card đồ họa: ' + gpu + '. ' + (/swiftshader|basic render/i.test(gpu) ? 'Chrome đang chạy không có GPU nên sẽ rất chậm: bật "Use graphics acceleration" trong cài đặt Chrome rồi mở lại.' : 'Bấm nút, lưu file vào Documents\\channel-media và để tab này mở tới khi xong.'));
 __papercraft.step(0.0001);
 const yieldTo = () => new Promise((r) => { const c = new MessageChannel(); c.port1.onmessage = r; c.port2.postMessage(0); });
+let busy = false;
 async function run() {
+  if (busy) return; busy = true; $('go').disabled = true; $('go').style.opacity = 0.5;
+  const back = (t) => { busy = false; $('go').disabled = false; $('go').style.opacity = 1; say(t); };
   let target, file = null;
-  try { if (window.showSaveFilePicker && !Q.has('n')) { const h = await showSaveFilePicker({ suggestedName: 'tan-hinh.mp4', startIn: 'documents', types: [{ description: 'MP4', accept: { 'video/mp4': ['.mp4'] } }] }); file = await h.createWritable(); } } catch (e) { if (e.name === 'AbortError') return say('Chưa chọn chỗ lưu. Bấm lại nút để bắt đầu.'); }
+  try { if (window.showSaveFilePicker && !Q.has('n')) { const h = await showSaveFilePicker({ suggestedName: 'tan-hinh-2.mp4', startIn: 'documents', types: [{ description: 'MP4', accept: { 'video/mp4': ['.mp4'] } }] }); file = await h.createWritable(); } } catch (e) { return back('Chưa chọn chỗ lưu. Bấm lại nút để bắt đầu.'); }
   $('go').style.display = 'none'; $('bar').style.display = 'block';
   target = file ? new FileSystemWritableFileStreamTarget(file) : new ArrayBufferTarget();
   const muxer = new Muxer({ target, video: { codec: 'avc', width: W, height: HH, frameRate: FPS }, fastStart: file ? false : 'in-memory' });
@@ -25,7 +28,7 @@ async function run() {
   __papercraft.restart(); ui.style.background = 'transparent'; ui.style.alignItems = 'flex-end';
   const t0 = performance.now();
   for (let i = 0; i < total; i++) {
-    __papercraft.step(1 / FPS); if (err || lost) return say('Bị dừng giữa chừng: ' + (err ? err.message : 'card đồ họa bị ngắt') + '. Tải lại trang rồi thử lại.');
+    __papercraft.step(1 / FPS); if (Math.abs(__papercraft.time - (i + 1) / FPS) > 0.2) return say('Lỗi đồng hồ phim ở khung ' + i + '. Tải lại trang rồi bấm lại.'); if (err || lost) return say('Bị dừng giữa chừng: ' + (err ? err.message : 'card đồ họa bị ngắt') + '. Tải lại trang rồi thử lại.');
     const f = new VideoFrame(cv, { timestamp: Math.round(i * 1e6 / FPS), duration: Math.round(1e6 / FPS) }); enc.encode(f, { keyFrame: i % 60 === 0 }); f.close();
     while (enc.encodeQueueSize > 4) await new Promise((r) => { enc.addEventListener('dequeue', r, { once: true }); });
     await yieldTo();
