@@ -5,7 +5,7 @@ Tung wants channel videos in the real 3D pop-up papercraft look of the skill htt
 in a Claude session on Tung's own computer (Claude desktop app, working folder `Documents\channel-media`).
 These videos belong to this same project: same repo, same `log.md`, same content rules (`PIPELINE.md` "Content mix"
 and "Rules that keep the channel monetizable"), same Metricool brand and the same posting calendar (`PIPELINE.md`
-"Posting calendar"). Only the visuals and the render differ.
+"Posting calendar": Monday/Thursday 21:00 slots, papercraft first). Only the visuals and the render differ.
 
 ## One-time setup on the PC (Windows)
 - Node.js LTS, Python 3 (on PATH), Git, Google Chrome, ffmpeg (`winget install Gyan.FFmpeg`).

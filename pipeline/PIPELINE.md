@@ -30,14 +30,16 @@ a "why?" in the title + a payoff with evidence ("solved", "finally", "scans reve
 - Title pattern: concrete detail + why/how ("Why Did 9 Hikers Cut Their Way Out of Their Own Tent?").
 
 ## Posting calendar (Tung, 2026-12-07) — overrides the times written in steps 7, 7b and 7c
-Two long videos a week, from two lanes of this same project (times Asia/Saigon):
-| run | lane | long video | TikTok clip 1 | Short 1 | TikTok clip 2 | Short 2 |
-|---|---|---|---|---|---|---|
-| Monday | **papercraft**, on Tung's PC (`pipeline/PAPERCRAFT.md`) | Tue 21:00 | Tue 21:30 | Wed 19:00 | Thu 19:30 | Fri 19:00 |
-| Thursday | **ink**, cloud (this file, steps 1–10) | Fri 21:00 | Fri 21:30 | Sat 19:00 | Sun 19:30 | Mon 19:00 |
-- If the PC is off and the Monday papercraft video is not made, that slot stays empty; the Thursday run does not
-  make two videos. Never schedule two long videos on the same day.
-- Before scheduling, call getScheduledPosts for the next 7 days and keep at least 30 min between any two posts.
+Two long videos a week, in two fixed slots: **Monday 21:00** and **Thursday 21:00** (Asia/Saigon).
+- **Papercraft videos come first.** They are made on Tung's PC (may12, `pipeline/PAPERCRAFT.md`), often days ahead,
+  and booked straight into a free slot (e.g. Roanoke Mon 12-07, First Emperor Thu 12-10).
+- **Thursday row = the cloud ink run (Thursday 14:13) only fills a gap.** First call getScheduledPosts for the next
+  5 days. If today's Thursday 21:00 slot is free, make the ink video for it; else if next Monday 21:00 is free, make it
+  for that slot; if both already hold a long video, make NO video, log "skipped: slots full" and tell Tung in one line.
+- Each long video's satellites, relative to its publish day D: TikTok clip 1 D 21:30, YouTube Short 1 D+1 19:00,
+  TikTok clip 2 D+2 19:30, YouTube Short 2 D+3 19:00. Threads: one post per clip, 15 min after it.
+- Never two long videos on the same day; keep at least 30 min between any two posts (move a satellite by a day if
+  it would collide with another video's).
 
 ## Rules that keep the channel monetizable (YouTube "inauthentic content")
 - Every video needs ONE original thesis (a claim a viewer could disagree with),
