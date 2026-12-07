@@ -20,8 +20,7 @@ a "why?" in the title + a payoff with evidence ("solved", "finally", "scans reve
   Eerie architecture with a structural answer also fits (a "haunted" house explained by its
   construction, why a building groans or seems to move).
 - Topic backlog (pick from here unless something better comes up; remove when done):
-  Roman dodecahedron (trending; glove-knitting theory) · Roanoke & "CROATOAN" ·
-  Franklin expedition 1845 (wrecks found 2014/2016, lead) · Strasbourg dancing plague 1518 ·
+  Roman dodecahedron (trending; glove-knitting theory) ·   Franklin expedition 1845 (wrecks found 2014/2016, lead) · Strasbourg dancing plague 1518 ·
   Flannan Isles lighthouse 1900 · Princes in the Tower (1674 bones) · Kaspar Hauser 1828 (DNA).
   Eerie additions: Poe's "The Tell-Tale Heart" or "The Fall of the House of Usher" (what the house really is) ·
   M.R. James "Oh, Whistle, and I'll Come to You, My Lad" · the Winchester Mystery House (built nonstop, why) ·

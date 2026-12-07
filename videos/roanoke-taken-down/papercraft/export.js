@@ -16,8 +16,8 @@ async function run() {
   $('go').style.display = 'none'; $('bar').style.display = 'block';
   target = file ? new FileSystemWritableFileStreamTarget(file) : new ArrayBufferTarget();
   const muxer = new Muxer({ target, video: { codec: 'avc', width: W, height: HH, frameRate: FPS }, fastStart: file ? false : 'in-memory' });
-  let err = null, cfg = null; const base = { codec: 'avc1.640028', width: W, height: HH, bitrate: 9e6, framerate: FPS, latencyMode: 'quality' };
-  for (const hw of ['prefer-hardware', 'no-preference', 'prefer-software']) { const c = { ...base, hardwareAcceleration: hw }; if ((await VideoEncoder.isConfigSupported(c)).supported) { cfg = c; break; } }
+  let err = null, cfg = null; const base = { codec: 'avc1.640028', width: W, height: HH, bitrate: 11e6, framerate: FPS, latencyMode: 'quality' };
+  for (const hw of ['prefer-software', 'no-preference', 'prefer-hardware']) { const c = { ...base, hardwareAcceleration: hw }; if ((await VideoEncoder.isConfigSupported(c)).supported) { cfg = c; break; } }
   if (!cfg) return say('Trình duyệt này không ghi được MP4. Mở file bằng Chrome hoặc Edge mới nhất.');
   const enc = new VideoEncoder({ output: (c, m) => muxer.addVideoChunk(c, m), error: (e) => { err = e; } }); enc.configure(cfg);
   const cv = document.querySelector('canvas'); let lock = null; try { lock = await navigator.wakeLock?.request('screen'); } catch (e) {}
