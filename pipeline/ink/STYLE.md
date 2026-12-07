@@ -3,33 +3,10 @@
 Tung approved this look on the Dyatlov Pass video (https://www.youtube.com/watch?v=rQ0MGLUesKc)
 and asked for every new video to use it. Reference: `examples/dyatlov/` (scenes, opening, thumbnail).
 
-## CURRENT STYLE (Tung, 2026-12-07): ink printed on cut paper
-Tung asked for a papercraft look (reference: github.com/xikhar/papercraft). Its 3D three.js engine cannot render in this
-cloud (no GPU), so the channel uses a 2D paper-cut version in Remotion that keeps the ink identity:
-**every piece is a card of cut cardstock with ink printed on it.** Reference shot: `examples/paper/PaperTest.tsx`
-(the Mary Celeste at night). Kit: `src/paper.tsx` (`PaperDefs` is already in Video.tsx).
-- **Cards, not drawings.** Build every thing from `Card` (a silhouette path + a flat paper fill + ink `print` clipped
-  inside: hatching `url(#pHatch)` / `url(#pHatchFine)`, lines, windows, text). Each card gets the soft offset shadow,
-  the pale lip on its lit (upper-left) edges and the dark cut edge automatically. Layer cards back to front, 3–6 depth
-  layers per scene; volume comes from stacking (hills, waves, crowds = 3–5 strips stepped in value: `stripPath`,
-  clouds and bushes = `blobPath`).
-- **Palette `PC`** (warm cardstock): cream/card/stone for light pieces, dusk/umber/night/deep for the darks, ink
-  for printing, ONE red (`PC.red`) for the scene's key detail, amber only for light sources (lamp glow `url(#lampGlow)`).
-  No blue/teal/purple, no neon, no flat modern gradients; shadows are warm dark brown, never grey or black.
-- **Motion = paper motion.** Pieces stand up on hinges (`<Hinge base={y} k={pop(f, startFrame)}>`): fast rise,
-  ~10 % overshoot, settled within ~1 s, staggered 4–8 frames between pieces. Waves/strips bob a few px, sails and
-  trees sway 1–2 deg about their base, camera pushes slowly (5–8 % per scene). Nothing scales up from nothing, nothing fades in
-  except tissue fog (pale strips at ~0.13 opacity drifting sideways) and text.
-- **Figures** are cut-paper silhouettes (Gorey-thin, era costume) built from 2–4 cards; still no real likenesses.
-- **Text** (dates, labels, quotes) is printed on its own cream card that pops up; keep it in the sharp band
-  (y between ~330 and ~800 px) or top-left/top-right corners are blurred by the lens.
-- **Performance:** never use blur/turbulence filters on cards (the kit's shadow is three offset copies; 0.2 s/frame).
-- **Lens (post):** after the render and the flicker check, run `tools/tiltshift.sh out/video_silent.mp4 out/video_ts.mp4`
-  and mux from `video_ts.mp4`. It blurs the top of the frame like a macro photo of a paper model, keeps captions and
-  the chapter label sharp.
-- Thumbnail: the same paper cards, big Cardo words printed on a cream card, one word red.
-- Everything below about rendering (`--concurrency=1`, spikes.py), captions, quotes and the art-direction ratios still
-  applies; read "ink" below as "ink printed on paper cards".
+## Note (2026-12-07): paper-cut experiment NOT adopted
+Tung wants the real 3D papercraft look (github.com/xikhar/papercraft), which needs a GPU (his own computer).
+Until that is set up, keep the ink style below. `src/paper.tsx`, `examples/paper/` and `tools/tiltshift.sh` are an
+unused 2D experiment: do not use them for channel videos.
 
 ## Look
 - Black-and-white "ink etching" on aged paper: greys from #141414 to #efe9dc, no blues, no saturated colour.
