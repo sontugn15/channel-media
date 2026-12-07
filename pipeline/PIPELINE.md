@@ -29,6 +29,16 @@ a "why?" in the title + a payoff with evidence ("solved", "finally", "scans reve
 - Stay with events before ~1950 whose people are long dead; no recent crimes, no victims' families.
 - Title pattern: concrete detail + why/how ("Why Did 9 Hikers Cut Their Way Out of Their Own Tent?").
 
+## Posting calendar (Tung, 2026-12-07) — overrides the times written in steps 7, 7b and 7c
+Two long videos a week, from two lanes of this same project (times Asia/Saigon):
+| run | lane | long video | TikTok clip 1 | Short 1 | TikTok clip 2 | Short 2 |
+|---|---|---|---|---|---|---|
+| Monday | **papercraft**, on Tung's PC (`pipeline/PAPERCRAFT.md`) | Tue 21:00 | Tue 21:30 | Wed 19:00 | Thu 19:30 | Fri 19:00 |
+| Thursday | **ink**, cloud (this file, steps 1–10) | Fri 21:00 | Fri 21:30 | Sat 19:00 | Sun 19:30 | Mon 19:00 |
+- If the PC is off and the Monday papercraft video is not made, that slot stays empty; the Thursday run does not
+  make two videos. Never schedule two long videos on the same day.
+- Before scheduling, call getScheduledPosts for the next 7 days and keep at least 30 min between any two posts.
+
 ## Rules that keep the channel monetizable (YouTube "inauthentic content")
 - Every video needs ONE original thesis (a claim a viewer could disagree with),
   not a summary. Bad: "The Mary Celeste mystery". Good: "The Mary Celeste crew fled a danger that never came".

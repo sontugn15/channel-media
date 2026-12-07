@@ -3,7 +3,8 @@ import json, sys, os, soundfile as sf
 from kokoro_onnx import Kokoro
 vd = sys.argv[1]; os.makedirs(f'{vd}/out', exist_ok=True)
 d = json.load(open(f'{vd}/script.json'))
-k = Kokoro('/home/claude/tts/kokoro-v1.0.onnx', '/home/claude/tts/voices-v1.0.bin')
+TD = os.environ.get('TTS_DIR', '/home/claude/tts')  # folder with kokoro-v1.0.onnx + voices-v1.0.bin (set TTS_DIR on Windows)
+k = Kokoro(os.path.join(TD, 'kokoro-v1.0.onnx'), os.path.join(TD, 'voices-v1.0.bin'))
 out = []
 for i, s in enumerate(d['scenes']):
     a, sr = k.create(s['text'], voice=d.get('voice', 'bm_george'), speed=d.get('speed', 0.95), lang=d.get('lang', 'en-gb'))
