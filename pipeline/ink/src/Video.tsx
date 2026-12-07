@@ -3,6 +3,7 @@ import {AbsoluteFill, Sequence, Img, staticFile, useCurrentFrame} from 'remotion
 import tl from './timeline.json';
 import {W, H, Defs, SERIF, SANS, CREAM, RED, ip} from './kit';
 import {InkDefs} from './ink';
+import {PaperDefs} from './paper';
 import * as S from './scenes';
 
 // Each timeline scene has `comp` = name of a component exported from scenes.tsx
@@ -17,6 +18,7 @@ const SceneWrap: React.FC<{id: string; D: number}> = ({id, D}) => {
 			<svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
 				<InkDefs />
 				<Defs />
+				<PaperDefs />
 				<C f={f} D={D} />
 				<rect width={W} height={H} fill="#000" opacity={Math.min(1, fade)} />
 			</svg>
@@ -32,6 +34,7 @@ const Overlay: React.FC = () => {
 	return (
 		<AbsoluteFill style={{pointerEvents: 'none'}}>
 			<AbsoluteFill style={{background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 48%, rgba(0,0,0,0.7) 100%)'}} />
+			<Img src={staticFile('paper.png')} style={{position: 'absolute', width: W, height: H, opacity: 0.16, mixBlendMode: 'multiply', objectFit: 'cover'}} />
 			<Img src={staticFile('grain.png')} style={{position: 'absolute', width: W, height: H, opacity: 0.08, mixBlendMode: 'overlay'}} />
 			{chap && (
 				<div style={{position: 'absolute', top: 56, left: 72, opacity: ip(f - chap.from, [8, 22, 110, 135], [0, 1, 1, 0]), fontFamily: SANS, color: CREAM, letterSpacing: 6, fontSize: 22, textShadow: '0 2px 8px #000'}}>

@@ -56,7 +56,7 @@ a "why?" in the title + a payoff with evidence ("solved", "finally", "scans reve
    curl -sSL -o kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
    pip install -q kokoro-onnx soundfile --break-system-packages
    ```
-4. VISUALS = ink style (Tung's choice since 2026-12-02; build.py/build2.py are legacy, do not use).
+4. VISUALS = ink printed on cut paper (Tung's choice since 2026-12-07, see the top of STYLE.md; build.py/build2.py are legacy, do not use).
    Read `pipeline/ink/STYLE.md` first, then look at `pipeline/ink/examples/dyatlov/`.
    ```
    cd pipeline/ink && npm install --no-audit --no-fund && cd ../..
@@ -70,6 +70,8 @@ a "why?" in the title + a payoff with evidence ("solved", "finally", "scans reve
    Render (≈30–60 min, background + poll; ALWAYS --concurrency=1):
    `npx remotion render src/index.ts Video out/video_silent.mp4 --browser-executable=/usr/bin/google-chrome --gl=swangle --concurrency=1 --crf=20 --log=error`
    Check flicker: `python3 tools/spikes.py out/video_silent.mp4` (see STYLE.md).
+   Paper style lens (since 2026-12-07): `tools/tiltshift.sh out/video_silent.mp4 out/video_ts.mp4`, then mux from
+   `out/video_ts.mp4` instead of `out/video_silent.mp4` in the next command.
    Mux + compress (must be < 95 MB for GitHub):
    `ffmpeg -i out/video_silent.mp4 -i ../../videos/<slug>/out/final_audio.wav -map 0:v -map 1:a -c:v libx264 -crf 23 -preset veryfast -maxrate 2600k -bufsize 5200k -pix_fmt yuv420p -af loudnorm=I=-15:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 160k -shortest ../../videos/<slug>/final.mp4`
    Chapter times come from build_timeline.py.
