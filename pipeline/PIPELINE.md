@@ -27,17 +27,16 @@ a "why?" in the title + a payoff with evidence ("solved", "finally", "scans reve
   M.R. James "Oh, Whistle, and I'll Come to You, My Lad" · the Winchester Mystery House (built nonstop, why) ·
   the Bell Witch legend vs the records · the Hinterkaifeck farm is OUT (unsolved murders, too graphic).
 - Stay with events before ~1950 whose people are long dead; no recent crimes, no victims' families.
-- Title pattern (Tung, 2026-12-08, after "Why did 10 people abandon a ship that wasn't sinking?" got 499 Shorts views
-  and the most TikTok likes): EVERY title — long video, both Shorts, both TikTok hooks, the thumbnail words — is
-  ONE question built on a paradox with a concrete number or object:
-  "Why did [number] [people] [do something that makes no sense] [when the obvious reason was false]?"
-  Good: "Why Did 10 People Abandon a Ship That Wasn't Sinking?" · "Why Did 9 Hikers Cut Their Way Out of Their Own Tent?" ·
-  "Why Did 115 Colonists Take Down Their Own Houses?" · "Why Has Nobody Opened a Tomb Guarded by 8,000 Soldiers?"
-  Rules: a number or a concrete thing in the first 6 words; the contradiction inside the question itself; plain
-  words (no "shocking", "insane", no ALL CAPS); max ~60 characters before the " | Topic" part; it must be true and
-  the video must answer it (no clickbait the video does not pay off). Each Short/TikTok clip gets its OWN question
-  in this pattern about the detail that clip shows, and its first spoken sentence must already be that detail.
-  Write 5 candidates, score them with vidIQ score_title, keep the best.
+- Titles (Tung, 2026-12-08): the paradox question with a concrete number — "Why Did 10 People Abandon a Ship That
+  Wasn't Sinking?" (499 Shorts views, the most TikTok likes) — is a strong card, but **use it only now and then, not
+  on every video** (Tung: "lâu lâu thôi"). About 1 long video in 3, and only when the topic really has a number and a
+  contradiction. Check the last titles in log.md: never two in a row in this pattern. Other videos rotate formats:
+  a plain thesis ("Darwin Was Almost Rejected Because of His Nose"), "The [object] that [did something]", "What
+  [source] Really Says About [X]", a "How…" question. Shorts/TikTok hooks follow the same mix (one clip of a video may
+  use the paradox question, the other a plain strange detail).
+  For any title: a concrete detail in the first 6 words; plain words (no "shocking", "insane", no ALL CAPS); max ~60
+  characters before the " | Topic" part; true, and answered by the video. Write 5 candidates, score them with vidIQ
+  score_title, keep the best. Each clip's first spoken sentence must already be the detail its title promises.
 
 ## Posting calendar (Tung, 2026-12-07) — overrides the times written in steps 7, 7b and 7c
 Two long videos a week, in two fixed slots: **Monday 21:00** and **Thursday 21:00** (Asia/Saigon).
