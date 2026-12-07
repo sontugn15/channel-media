@@ -1,0 +1,1 @@
+ffmpeg -v error -y -framerate 15 -i fx/%04d.jpg -i ../mix/mix.wav -vf "ass=c.ass,fade=t=in:d=0.4,fade=t=out:st=29.2:d=0.6,fps=30,format=yuv420p" -c:v libx264 -crf 15 -preset medium -c:a aac -b:a 192k -shortest -movflags +faststart "Pixel xem thu.mp4"
