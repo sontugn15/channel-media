@@ -19,11 +19,11 @@ for ln in lines:
 fs = ImageFont.truetype(f"{FD}/opensans/OpenSans[wdth,wght].ttf", 40); fs.set_variation_by_axes([100, 600])
 cta = "Full video on YouTube: @themarginnotes0"
 # just under the video frame: lower down, YouTube Shorts and TikTok draw the title/caption over it (seen 2026-12-08)
-d.text(((W - d.textlength(cta, font=fs)) / 2, TOP + CH + 24), cta, font=fs, fill=(214, 182, 120))
+d.text(((W - d.textlength(cta, font=fs)) / 2, TOP + CH + 24), cta, font=fs, fill=(255, 222, 150))
 im.save("/tmp/vert_overlay.png")
 fc = (f"[0:v]crop={CW}:1080:{(1920 - CW) // 2 if CW > 1080 else 100}:0,scale=1080:{CH},split[a][b];"
-      "[b]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:2,eq=brightness=-0.25[bg];"
+      "[b]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:2,eq=brightness=-0.46[bg];"
       f"[bg][a]overlay=0:{TOP}[m];[m][1:v]overlay=0:0,format=yuv420p[v]")
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", ss, "-to", to, "-i", src, "-loop", "1", "-i", "/tmp/vert_overlay.png",
-                "-filter_complex", fc, "-map", "[v]", "-map", "0:a", "-shortest", "-c:v", "libx264", "-crf", "24", "-preset", "veryfast",
-                "-maxrate", "4000k", "-bufsize", "8000k", "-c:a", "aac", "-b:a", "128k", "-af", f"afade=t=in:st=0:d=0.15,afade=t=out:st={max(0.0, float(to) - float(ss) - 0.4):.2f}:d=0.4", out], check=True)
+                "-filter_complex", fc, "-map", "[v]", "-map", "0:a", "-shortest", "-c:v", "libx264", "-crf", "21", "-preset", "veryfast",
+                "-maxrate", "7000k", "-bufsize", "14000k", "-c:a", "aac", "-b:a", "128k", "-af", f"afade=t=in:st=0:d=0.15,afade=t=out:st={max(0.0, float(to) - float(ss) - 0.4):.2f}:d=0.4", out], check=True)
