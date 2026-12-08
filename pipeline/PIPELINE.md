@@ -50,6 +50,17 @@ Two long videos a week, in two fixed slots: **Monday 21:00** and **Thursday 21:0
 - Never two long videos on the same day; keep at least 30 min between any two posts (move a satellite by a day if
   it would collide with another video's).
 
+## Publishing service (2026-12-08): Buffer while Metricool is over its limit
+Metricool's free plan (20 published posts per calendar month) ran out on 12-08 and resets on 1 January 2027.
+Until then publish YouTube (long + Shorts) and TikTok through the **Buffer** connector (organization "My organization"
+6b18070ae1a6ee164fb1af7a; channels: YouTube "The Marginnote" 6b1808cb5ead0a865d5939a7, TikTok themarginnotes0
+6b1808fc5ead0a865d593b93). create_post with schedulingType automatic, mode customScheduled + dueAt (+07:00),
+the media as a public video URL; YouTube metadata {type: regularVideo for the long video / short, title, categoryId
+"27", privacy public, madeForKids false, isAiGenerated true}; TikTok metadata {title, isAiGenerated true}.
+Buffer's free plan holds at most **10 scheduled posts** at a time: check list_posts (status scheduled) first and
+schedule only what fits; never more than ~5 days ahead. Buffer cannot set a custom YouTube thumbnail: after the long
+video is live, set it with vidIQ (vidiq_update_video_thumbnail, raw GitHub jpg URL). Threads is not in Buffer yet.
+
 ## Rules that keep the channel monetizable (YouTube "inauthentic content")
 - Every video needs ONE original thesis (a claim a viewer could disagree with),
   not a summary. Bad: "The Mary Celeste mystery". Good: "The Mary Celeste crew fled a danger that never came".
