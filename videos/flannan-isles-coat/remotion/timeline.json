@@ -1,0 +1,661 @@
+{
+ "fps": 30,
+ "total": 9074,
+ "scenes": [
+  {
+   "id": "landing",
+   "comp": "Landing",
+   "chapter": "Boxing Day",
+   "from": 0,
+   "dur": 579,
+   "start_s": 0.0,
+   "caps": [
+    {
+     "text": "On Boxing Day, 1900,",
+     "from": 14,
+     "to": 48
+    },
+    {
+     "text": "a lighthouse tender called the Hesperus came round the cliffs of Eilean Mor,",
+     "from": 48,
+     "to": 181
+    },
+    {
+     "text": "a speck of rock in the Atlantic west of Scotland.",
+     "from": 181,
+     "to": 266
+    },
+    {
+     "text": "There should have been a flag up.",
+     "from": 266,
+     "to": 323
+    },
+    {
+     "text": "There should have been three keepers waiting at the landing.",
+     "from": 323,
+     "to": 428
+    },
+    {
+     "text": "There was nobody.",
+     "from": 428,
+     "to": 458
+    },
+    {
+     "text": "The relief keeper, Joseph Moore, climbed the steps alone.",
+     "from": 458,
+     "to": 557
+    }
+   ]
+  },
+  {
+   "id": "thesis",
+   "comp": "Thesis",
+   "chapter": null,
+   "from": 579,
+   "dur": 496,
+   "start_s": 19.31,
+   "caps": [
+    {
+     "text": "You have probably heard what he found.",
+     "from": 593,
+     "to": 657
+    },
+    {
+     "text": "A meal left on the table.",
+     "from": 657,
+     "to": 699
+    },
+    {
+     "text": "A chair knocked over.",
+     "from": 699,
+     "to": 734
+    },
+    {
+     "text": "A logbook full of fear and prayer.",
+     "from": 734,
+     "to": 792
+    },
+    {
+     "text": "Here is the strange part.",
+     "from": 792,
+     "to": 834
+    },
+    {
+     "text": "None of those things were there.",
+     "from": 834,
+     "to": 888
+    },
+    {
+     "text": "They were written in later.",
+     "from": 888,
+     "to": 933
+    },
+    {
+     "text": "And what Moore really found is less eerie, and it points to one answer.",
+     "from": 933,
+     "to": 1053
+    }
+   ]
+  },
+  {
+   "id": "rock",
+   "comp": "Rock",
+   "chapter": "The rock",
+   "from": 1076,
+   "dur": 670,
+   "start_s": 35.85,
+   "caps": [
+    {
+     "text": "The Flannan Isles lie about twenty miles west of the Isle of Lewis.",
+     "from": 1089,
+     "to": 1209
+    },
+    {
+     "text": "The light on the largest island had been burning for barely a year.",
+     "from": 1209,
+     "to": 1330
+    },
+    {
+     "text": "Three men kept it.",
+     "from": 1330,
+     "to": 1362
+    },
+    {
+     "text": "James Ducat, the principal keeper.",
+     "from": 1362,
+     "to": 1423
+    },
+    {
+     "text": "Thomas Marshall, his assistant.",
+     "from": 1423,
+     "to": 1479
+    },
+    {
+     "text": "And Donald McArthur, an occasional keeper, filling in for a man on sick leave.",
+     "from": 1479,
+     "to": 1619
+    },
+    {
+     "text": "A fourth keeper, Moore, rotated on and off from the shore.",
+     "from": 1619,
+     "to": 1723
+    }
+   ]
+  },
+  {
+   "id": "dark",
+   "comp": "Dark",
+   "chapter": null,
+   "from": 1745,
+   "dur": 469,
+   "start_s": 58.17,
+   "caps": [
+    {
+     "text": "Around midnight on the fifteenth of December,",
+     "from": 1759,
+     "to": 1836
+    },
+    {
+     "text": "a steamer passing the islands saw no light at all.",
+     "from": 1836,
+     "to": 1923
+    },
+    {
+     "text": "The report was never passed on to the lighthouse board.",
+     "from": 1923,
+     "to": 2018
+    },
+    {
+     "text": "Then the weather closed in, and the relief boat could not land for days.",
+     "from": 2018,
+     "to": 2142
+    },
+    {
+     "text": "For eleven days, nobody knew.",
+     "from": 2142,
+     "to": 2192
+    }
+   ]
+  },
+  {
+   "id": "house",
+   "comp": "House",
+   "chapter": "The empty house",
+   "from": 2214,
+   "dur": 461,
+   "start_s": 73.81,
+   "caps": [
+    {
+     "text": "Moore went in.",
+     "from": 2228,
+     "to": 2252
+    },
+    {
+     "text": "The clock had stopped.",
+     "from": 2252,
+     "to": 2291
+    },
+    {
+     "text": "In the kitchen, he wrote, quote,",
+     "from": 2291,
+     "to": 2347
+    },
+    {
+     "text": "I looked at the fireplace and saw that the fire was not lighted for some days.",
+     "from": 2347,
+     "to": 2483
+    },
+    {
+     "text": "The beds were empty.",
+     "from": 2483,
+     "to": 2518
+    },
+    {
+     "text": "The lamp upstairs was cleaned, trimmed, and ready for the night it never got.",
+     "from": 2518,
+     "to": 2653
+    }
+   ]
+  },
+  {
+   "id": "kitchen",
+   "comp": "Kitchen",
+   "chapter": null,
+   "from": 2675,
+   "dur": 378,
+   "start_s": 89.18,
+   "caps": [
+    {
+     "text": "And the kitchen was clean.",
+     "from": 2689,
+     "to": 2734
+    },
+    {
+     "text": "The pots and dishes had been washed.",
+     "from": 2734,
+     "to": 2797
+    },
+    {
+     "text": "That small, dull fact matters, because it tells us the men finished a meal, tidied up,",
+     "from": 2797,
+     "to": 2946
+    },
+    {
+     "text": "and went out.",
+     "from": 2946,
+     "to": 2969
+    },
+    {
+     "text": "Nobody left in the middle of dinner.",
+     "from": 2969,
+     "to": 3031
+    }
+   ]
+  },
+  {
+   "id": "poem",
+   "comp": "Poem",
+   "chapter": "The poem",
+   "from": 3054,
+   "dur": 643,
+   "start_s": 101.79,
+   "caps": [
+    {
+     "text": "So where does the abandoned dinner come from?",
+     "from": 3067,
+     "to": 3155
+    },
+    {
+     "text": "From a poem.",
+     "from": 3155,
+     "to": 3178
+    },
+    {
+     "text": "In June 1911, The Spectator printed Flannan Isle, by Wilfrid Wilson Gibson.",
+     "from": 3178,
+     "to": 3324
+    },
+    {
+     "text": "His searchers find a table spread for dinner, meat and cheese and bread, all untouched,",
+     "from": 3324,
+     "to": 3493
+    },
+    {
+     "text": "and at the table-head a chair, lay tumbled on the floor.",
+     "from": 3493,
+     "to": 3602
+    },
+    {
+     "text": "It is a fine poem.",
+     "from": 3602,
+     "to": 3637
+    },
+    {
+     "text": "It is not a report.",
+     "from": 3637,
+     "to": 3674
+    }
+   ]
+  },
+  {
+   "id": "log",
+   "comp": "Log",
+   "chapter": "The log",
+   "from": 3696,
+   "dur": 963,
+   "start_s": 123.22,
+   "caps": [
+    {
+     "text": "The logbook is worse.",
+     "from": 3710,
+     "to": 3754
+    },
+    {
+     "text": "In 1965, an American book on sea mysteries printed dramatic log entries.",
+     "from": 3754,
+     "to": 3903
+    },
+    {
+     "text": "A terrible storm.",
+     "from": 3903,
+     "to": 3938
+    },
+    {
+     "text": "McArthur weeping.",
+     "from": 3938,
+     "to": 3973
+    },
+    {
+     "text": "The keepers praying.",
+     "from": 3973,
+     "to": 4015
+    },
+    {
+     "text": "A last line about God watching over all.",
+     "from": 4015,
+     "to": 4098
+    },
+    {
+     "text": "The writer Mike Dash traced them to a 1929 magazine story signed by an author who,",
+     "from": 4098,
+     "to": 4268
+    },
+    {
+     "text": "it seems, never existed.",
+     "from": 4268,
+     "to": 4318
+    },
+    {
+     "text": "The real log stopped on the thirteenth of December,",
+     "from": 4318,
+     "to": 4424
+    },
+    {
+     "text": "with weather notes chalked on a slate until nine in the morning of the fifteenth.",
+     "from": 4424,
+     "to": 4592
+    },
+    {
+     "text": "Readings, not prayers.",
+     "from": 4592,
+     "to": 4637
+    }
+   ]
+  },
+  {
+   "id": "coat",
+   "comp": "CoatScene",
+   "chapter": "The coat",
+   "from": 4660,
+   "dur": 629,
+   "start_s": 155.32,
+   "caps": [
+    {
+     "text": "So strip the poem and the magazine away.",
+     "from": 4673,
+     "to": 4747
+    },
+    {
+     "text": "What is left?",
+     "from": 4747,
+     "to": 4770
+    },
+    {
+     "text": "Pegs by the door.",
+     "from": 4770,
+     "to": 4802
+    },
+    {
+     "text": "Two sets of oilskins were gone.",
+     "from": 4802,
+     "to": 4858
+    },
+    {
+     "text": "One coat was still hanging there.",
+     "from": 4858,
+     "to": 4919
+    },
+    {
+     "text": "Moore saw it at once.",
+     "from": 4919,
+     "to": 4958
+    },
+    {
+     "text": "Donald McArthur has his wearing coat left behind him, he wrote, which shows,",
+     "from": 4958,
+     "to": 5097
+    },
+    {
+     "text": "as far as I know, that he went out in shirt sleeves.",
+     "from": 5097,
+     "to": 5192
+    },
+    {
+     "text": "In a December gale, on an Atlantic rock.",
+     "from": 5192,
+     "to": 5266
+    }
+   ]
+  },
+  {
+   "id": "west",
+   "comp": "West",
+   "chapter": "The west landing",
+   "from": 5288,
+   "dur": 746,
+   "start_s": 176.28,
+   "caps": [
+    {
+     "text": "Superintendent Robert Muirhead reached the island three days later.",
+     "from": 5302,
+     "to": 5422
+    },
+    {
+     "text": "At the west landing he found iron railings twisted out of shape.",
+     "from": 5422,
+     "to": 5536
+    },
+    {
+     "text": "A large block of stone, weighing upwards of twenty hundredweight,",
+     "from": 5536,
+     "to": 5653
+    },
+    {
+     "text": "had been dislodged from its position higher up.",
+     "from": 5653,
+     "to": 5737
+    },
+    {
+     "text": "A life buoy had vanished.",
+     "from": 5737,
+     "to": 5781
+    },
+    {
+     "text": "And a box kept even at this great height, a hundred and ten feet above sea level,",
+     "from": 5781,
+     "to": 5926
+    },
+    {
+     "text": "had been broken open, its contents strewn about.",
+     "from": 5926,
+     "to": 6012
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "comp": "Time",
+   "chapter": null,
+   "from": 6035,
+   "dur": 444,
+   "start_s": 201.16,
+   "caps": [
+    {
+     "text": "From the slate, the clean kitchen and the lamp, Muirhead fixed the time.",
+     "from": 6048,
+     "to": 6167
+    },
+    {
+     "text": "He wrote that the men had been on duty up till dinner time on Saturday the fifteenth of December.",
+     "from": 6167,
+     "to": 6326
+    },
+    {
+     "text": "They vanished in the afternoon, in daylight, before the lamp was due to be lit.",
+     "from": 6326,
+     "to": 6456
+    }
+   ]
+  },
+  {
+   "id": "sea",
+   "comp": "Sea",
+   "chapter": "The answer",
+   "from": 6478,
+   "dur": 811,
+   "start_s": 215.95,
+   "caps": [
+    {
+     "text": "Now put the coats together with the landing.",
+     "from": 6492,
+     "to": 6568
+    },
+    {
+     "text": "Moore told Muirhead that the keepers wore oilskins only when they went down to the landings.",
+     "from": 6568,
+     "to": 6726
+    },
+    {
+     "text": "So Ducat and Marshall went down, dressed for spray,",
+     "from": 6726,
+     "to": 6814
+    },
+    {
+     "text": "most likely to check the storm damage or secure their equipment.",
+     "from": 6814,
+     "to": 6924
+    },
+    {
+     "text": "The west landing sits in a narrow cleft that ends in a cave.",
+     "from": 6924,
+     "to": 7028
+    },
+    {
+     "text": "In a heavy swell, the sea can rush up a cleft like that far higher than anyone expects.",
+     "from": 7028,
+     "to": 7177
+    },
+    {
+     "text": "Muirhead believed an extra large sea swept them off.",
+     "from": 7177,
+     "to": 7267
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "comp": "Run",
+   "chapter": null,
+   "from": 7289,
+   "dur": 581,
+   "start_s": 242.98,
+   "caps": [
+    {
+     "text": "And McArthur?",
+     "from": 7303,
+     "to": 7326
+    },
+    {
+     "text": "He stayed behind, then ran out without his coat.",
+     "from": 7326,
+     "to": 7411
+    },
+    {
+     "text": "Keepers were not allowed to leave the light unattended.",
+     "from": 7411,
+     "to": 7508
+    },
+    {
+     "text": "Something made him break that rule, fast.",
+     "from": 7508,
+     "to": 7581
+    },
+    {
+     "text": "The likeliest guess is that he saw a wave building, or saw his friends in trouble,",
+     "from": 7581,
+     "to": 7726
+    },
+    {
+     "text": "and ran down to help.",
+     "from": 7726,
+     "to": 7763
+    },
+    {
+     "text": "The coat on the peg is the trace of that moment.",
+     "from": 7763,
+     "to": 7848
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "comp": "Why",
+   "chapter": "Why the legend grew",
+   "from": 7870,
+   "dur": 545,
+   "start_s": 262.34,
+   "caps": [
+    {
+     "text": "Nobody can prove the last minutes.",
+     "from": 7884,
+     "to": 7944
+    },
+    {
+     "text": "The three men were never found.",
+     "from": 7944,
+     "to": 7999
+    },
+    {
+     "text": "But notice how the legend works.",
+     "from": 7999,
+     "to": 8055
+    },
+    {
+     "text": "An empty house is a blank page.",
+     "from": 8055,
+     "to": 8110
+    },
+    {
+     "text": "The poem filled it with an untouched dinner.",
+     "from": 8110,
+     "to": 8188
+    },
+    {
+     "text": "The magazine filled it with prayers.",
+     "from": 8188,
+     "to": 8251
+    },
+    {
+     "text": "The real clues were quieter, a clean plate, a stopped clock, one coat on a hook.",
+     "from": 8251,
+     "to": 8393
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "comp": "End",
+   "chapter": null,
+   "from": 8416,
+   "dur": 628,
+   "start_s": 280.52,
+   "caps": [
+    {
+     "text": "The Flannan light was made automatic in 1971, and no keeper has lived on the rock since.",
+     "from": 8429,
+     "to": 8593
+    },
+    {
+     "text": "If you go looking for ghosts there, you will find a poem.",
+     "from": 8593,
+     "to": 8699
+    },
+    {
+     "text": "If you go looking for evidence, you find a man who did not stop for his coat.",
+     "from": 8699,
+     "to": 8842
+    },
+    {
+     "text": "And if you want another crew that left a safe place in a hurry,",
+     "from": 8842,
+     "to": 8960
+    },
+    {
+     "text": "the Mary Celeste is waiting next.",
+     "from": 8960,
+     "to": 9021
+    }
+   ]
+  }
+ ]
+}

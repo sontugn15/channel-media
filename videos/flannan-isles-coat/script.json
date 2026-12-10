@@ -1,0 +1,93 @@
+{
+ "slug": "flannan-isles-coat",
+ "title": "He Ran Out Without His Coat | The Flannan Isles Lighthouse Mystery",
+ "voice": "bf_isabella",
+ "speed": 0.9,
+ "lang": "en-gb",
+ "scenes": [
+  {
+   "id": "landing",
+   "chapter": "Boxing Day",
+   "comp": "Landing",
+   "text": "On Boxing Day, 1900, a lighthouse tender called the Hesperus came round the cliffs of Eilean Mor, a speck of rock in the Atlantic west of Scotland. There should have been a flag up. There should have been three keepers waiting at the landing. There was nobody. The relief keeper, Joseph Moore, climbed the steps alone."
+  },
+  {
+   "id": "thesis",
+   "comp": "Thesis",
+   "text": "You have probably heard what he found. A meal left on the table. A chair knocked over. A logbook full of fear and prayer. Here is the strange part. None of those things were there. They were written in later. And what Moore really found is less eerie, and it points to one answer."
+  },
+  {
+   "id": "rock",
+   "chapter": "The rock",
+   "comp": "Rock",
+   "text": "The Flannan Isles lie about twenty miles west of the Isle of Lewis. The light on the largest island had been burning for barely a year. Three men kept it. James Ducat, the principal keeper. Thomas Marshall, his assistant. And Donald McArthur, an occasional keeper, filling in for a man on sick leave. A fourth keeper, Moore, rotated on and off from the shore."
+  },
+  {
+   "id": "dark",
+   "comp": "Dark",
+   "text": "Around midnight on the fifteenth of December, a steamer passing the islands saw no light at all. The report was never passed on to the lighthouse board. Then the weather closed in, and the relief boat could not land for days. For eleven days, nobody knew."
+  },
+  {
+   "id": "house",
+   "chapter": "The empty house",
+   "comp": "House",
+   "text": "Moore went in. The clock had stopped. In the kitchen, he wrote, quote, I looked at the fireplace and saw that the fire was not lighted for some days. The beds were empty. The lamp upstairs was cleaned, trimmed, and ready for the night it never got."
+  },
+  {
+   "id": "kitchen",
+   "comp": "Kitchen",
+   "text": "And the kitchen was clean. The pots and dishes had been washed. That small, dull fact matters, because it tells us the men finished a meal, tidied up, and went out. Nobody left in the middle of dinner."
+  },
+  {
+   "id": "poem",
+   "chapter": "The poem",
+   "comp": "Poem",
+   "text": "So where does the abandoned dinner come from? From a poem. In June 1911, The Spectator printed Flannan Isle, by Wilfrid Wilson Gibson. His searchers find a table spread for dinner, meat and cheese and bread, all untouched, and at the table-head a chair, lay tumbled on the floor. It is a fine poem. It is not a report."
+  },
+  {
+   "id": "log",
+   "chapter": "The log",
+   "comp": "Log",
+   "text": "The logbook is worse. In 1965, an American book on sea mysteries printed dramatic log entries. A terrible storm. McArthur weeping. The keepers praying. A last line about God watching over all. The writer Mike Dash traced them to a 1929 magazine story signed by an author who, it seems, never existed. The real log stopped on the thirteenth of December, with weather notes chalked on a slate until nine in the morning of the fifteenth. Readings, not prayers."
+  },
+  {
+   "id": "coat",
+   "chapter": "The coat",
+   "comp": "CoatScene",
+   "text": "So strip the poem and the magazine away. What is left? Pegs by the door. Two sets of oilskins were gone. One coat was still hanging there. Moore saw it at once. Donald McArthur has his wearing coat left behind him, he wrote, which shows, as far as I know, that he went out in shirt sleeves. In a December gale, on an Atlantic rock."
+  },
+  {
+   "id": "west",
+   "chapter": "The west landing",
+   "comp": "West",
+   "text": "Superintendent Robert Muirhead reached the island three days later. At the west landing he found iron railings twisted out of shape. A large block of stone, weighing upwards of twenty hundredweight, had been dislodged from its position higher up. A life buoy had vanished. And a box kept even at this great height, a hundred and ten feet above sea level, had been broken open, its contents strewn about."
+  },
+  {
+   "id": "time",
+   "comp": "Time",
+   "text": "From the slate, the clean kitchen and the lamp, Muirhead fixed the time. He wrote that the men had been on duty up till dinner time on Saturday the fifteenth of December. They vanished in the afternoon, in daylight, before the lamp was due to be lit."
+  },
+  {
+   "id": "sea",
+   "chapter": "The answer",
+   "comp": "Sea",
+   "text": "Now put the coats together with the landing. Moore told Muirhead that the keepers wore oilskins only when they went down to the landings. So Ducat and Marshall went down, dressed for spray, most likely to check the storm damage or secure their equipment. The west landing sits in a narrow cleft that ends in a cave. In a heavy swell, the sea can rush up a cleft like that far higher than anyone expects. Muirhead believed an extra large sea swept them off."
+  },
+  {
+   "id": "run",
+   "comp": "Run",
+   "text": "And McArthur? He stayed behind, then ran out without his coat. Keepers were not allowed to leave the light unattended. Something made him break that rule, fast. The likeliest guess is that he saw a wave building, or saw his friends in trouble, and ran down to help. The coat on the peg is the trace of that moment."
+  },
+  {
+   "id": "why",
+   "chapter": "Why the legend grew",
+   "comp": "Why",
+   "text": "Nobody can prove the last minutes. The three men were never found. But notice how the legend works. An empty house is a blank page. The poem filled it with an untouched dinner. The magazine filled it with prayers. The real clues were quieter, a clean plate, a stopped clock, one coat on a hook."
+  },
+  {
+   "id": "end",
+   "comp": "End",
+   "text": "The Flannan light was made automatic in 1971, and no keeper has lived on the rock since. If you go looking for ghosts there, you will find a poem. If you go looking for evidence, you find a man who did not stop for his coat. And if you want another crew that left a safe place in a hurry, the Mary Celeste is waiting next."
+  }
+ ]
+}
