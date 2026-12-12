@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VI,DejaVu Sans,44,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,3,0,8,100,100,1428,1
+Style: END,DejaVu Sans,48,&H0096DEFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,1640,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.07,0:00:03.63,VI,,0,0,0,,Năm 2019, viện công tố Nga mở lại vụ án,
+Dialogue: 0,0:00:03.63,0:00:07.37,VI,,0,0,0,,và năm 2020 họ kết luận nguyên nhân là tuyết lở.
+Dialogue: 0,0:00:07.37,0:00:08.87,VI,,0,0,0,,Nhiều người chế giễu.
+Dialogue: 0,0:00:08.87,0:00:14.43,VI,,0,0,0,,Sườn dốc thoai thoải, và đội tìm kiếm không thấy dấu vết tuyết lở rõ ràng.
+Dialogue: 0,0:00:14.43,0:00:21.03,VI,,0,0,0,,Rồi tháng Một năm 2021, hai nhà khoa học ở Thụy Sĩ, Johan Gaume và Alexander Puzrin,
+Dialogue: 0,0:00:21.03,0:00:25.20,VI,,0,0,0,,công bố một mô hình xem xét nghiêm túc những phản bác đó.
+Dialogue: 0,0:00:26.40,0:00:27.77,VI,,0,0,0,,Ý tưởng của họ rất đơn giản.
+Dialogue: 0,0:00:27.77,0:00:32.13,VI,,0,0,0,,Chỗ đào vào sườn núi để dựng lều đã làm yếu lớp tuyết phía trên.
+Dialogue: 0,0:00:32.13,0:00:37.87,VI,,0,0,0,,Suốt đêm, gió thổi thêm tuyết lên sườn dốc, sức nặng tăng dần từng chút.
+Dialogue: 0,0:00:37.87,0:00:43.00,VI,,0,0,0,,Ít nhất chín giờ sau, một mảng tuyết cứng, cỡ một chiếc ô tô lớn,
+Dialogue: 0,0:00:43.00,0:00:45.27,VI,,0,0,0,,bị bong ra và trượt xuống căn lều.
+Dialogue: 0,0:00:45.27,0:00:47.40,VI,,0,0,0,,Đủ nhỏ để để lại ít dấu vết.
+Dialogue: 0,0:00:47.40,0:00:48.80,VI,,0,0,0,,Đủ nặng để đè bẹp.
+Dialogue: 0,0:00:50.00,0:00:54.07,VI,,0,0,0,,Để thử xem một mảng tuyết như vậy có gây ra những vết thương đó không,
+Dialogue: 0,0:00:54.07,0:00:58.97,VI,,0,0,0,,Gaume mượn mã mô phỏng tuyết mà Disney viết cho phim Frozen (Nữ hoàng băng giá),
+Dialogue: 0,0:00:58.97,0:01:02.27,VI,,0,0,0,,rồi kết hợp với dữ liệu thử va chạm từ nhiều thập kỷ trước.
+Dialogue: 0,0:01:02.27,0:01:03.57,VI,,0,0,0,,Kết quả trùng khớp.
+Dialogue: 0,0:01:03.57,0:01:09.07,VI,,0,0,0,,Chấn thương nặng ở ngực và sọ, với người nằm trên nền cứng dưới sức nặng đó.
+Dialogue: 1,0:01:05.65,0:01:09.65,END,,0,0,0,,{\fad(250,0)}Was it really an avalanche? The doubts and the full story are on YouTube\N{\fs38\b0\c&H00FFFFFF&}Có thật là tuyết lở? Những nghi vấn và trọn câu chuyện ở bản đầy đủ trên YouTube

@@ -1,0 +1,52 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VI,DejaVu Sans,44,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,3,0,8,100,100,1428,1
+Style: END,DejaVu Sans,48,&H0096DEFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,1640,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.07,0:00:01.17,VI,,0,0,0,,Tháng Hai năm 1959.
+Dialogue: 0,0:00:01.17,0:00:04.50,VI,,0,0,0,,Trên một sườn núi trơ trọi ở phía bắc dãy Ural,
+Dialogue: 0,0:00:04.50,0:00:08.93,VI,,0,0,0,,chín người leo núi trẻ đã làm một việc mà người leo núi có kinh nghiệm không bao giờ làm.
+Dialogue: 0,0:00:08.93,0:00:13.93,VI,,0,0,0,,Giữa đêm, trong bão tuyết, họ rạch toang chính căn lều của mình từ bên trong,
+Dialogue: 0,0:00:13.93,0:00:17.17,VI,,0,0,0,,rồi bước ra tuyết chỉ với đôi tất.
+Dialogue: 0,0:00:18.37,0:00:24.77,VI,,0,0,0,,Phần lớn các câu chuyện về đèo Dyatlov coi vết rạch trên vải lều là bằng chứng của một điều gì đó quái dị.
+Dialogue: 0,0:00:24.77,0:00:26.53,VI,,0,0,0,,Tôi nghĩ điều ngược lại.
+Dialogue: 0,0:00:26.53,0:00:28.80,VI,,0,0,0,,Vết rạch đó là manh mối tốt nhất mà ta có.
+Dialogue: 0,0:00:28.80,0:00:32.73,VI,,0,0,0,,Và nó chỉ tới một điều bình thường hơn nhiều, và buồn hơn nhiều.
+Dialogue: 0,0:00:33.93,0:00:39.57,VI,,0,0,0,,Nhóm khởi hành ngày 23 tháng Một từ Sverdlovsk, nay là Yekaterinburg.
+Dialogue: 0,0:00:39.57,0:00:44.80,VI,,0,0,0,,Mười người, phần lớn là sinh viên và cựu sinh viên Học viện Bách khoa Ural,
+Dialogue: 0,0:00:44.80,0:00:50.03,VI,,0,0,0,,do Igor Dyatlov, sinh viên kỹ thuật vô tuyến 23 tuổi, dẫn đầu.
+Dialogue: 0,0:00:50.03,0:00:55.77,VI,,0,0,0,,Đích đến là núi Otorten, theo một cung đường được xếp hạng khó cao nhất.
+Dialogue: 0,0:00:56.97,0:01:02.10,VI,,0,0,0,,Ngày 28 tháng Một, một người trong nhóm, Yuri Yudin, quay về vì đau khớp.
+Dialogue: 0,0:01:02.10,0:01:06.10,VI,,0,0,0,,Anh là thành viên duy nhất của nhóm còn trở về nhà.
+Dialogue: 0,0:01:07.30,0:01:10.97,VI,,0,0,0,,Ngày 1 tháng Hai, thời tiết xấu đẩy chín người đi chệch hướng,
+Dialogue: 0,0:01:10.97,0:01:14.43,VI,,0,0,0,,lên sườn trống của ngọn núi tên Kholat Syakhl.
+Dialogue: 0,0:01:14.43,0:01:17.87,VI,,0,0,0,,Thay vì xuống bìa rừng để tránh gió,
+Dialogue: 0,0:01:17.87,0:01:22.03,VI,,0,0,0,,họ đào một nền phẳng vào sườn tuyết, dựng lều,
+Dialogue: 0,0:01:22.03,0:01:23.87,VI,,0,0,0,,và nghỉ lại qua đêm.
+Dialogue: 0,0:01:23.87,0:01:25.20,VI,,0,0,0,,Hãy nhớ chi tiết đó.
+Dialogue: 0,0:01:25.20,0:01:26.70,VI,,0,0,0,,Họ đã đào vào sườn núi.
+Dialogue: 0,0:01:27.90,0:01:31.77,VI,,0,0,0,,Dyatlov hẹn gửi điện tín muộn nhất ngày 12 tháng Hai.
+Dialogue: 0,0:01:31.77,0:01:32.70,VI,,0,0,0,,Không có tin gì.
+Dialogue: 0,0:01:32.70,0:01:39.33,VI,,0,0,0,,Trễ hẹn là chuyện thường, nên phải đến ngày 20 tháng Hai đội tìm kiếm đầu tiên mới lên đường.
+Dialogue: 0,0:01:40.53,0:01:43.97,VI,,0,0,0,,Ngày 26 tháng Hai, đội tìm kiếm thấy căn lều.
+Dialogue: 0,0:01:43.97,0:01:46.77,VI,,0,0,0,,Lều sập một nửa, vùi trong tuyết.
+Dialogue: 0,0:01:46.77,0:01:49.07,VI,,0,0,0,,Bên trong còn giày, áo khoác và thức ăn.
+Dialogue: 0,0:01:49.07,0:01:51.57,VI,,0,0,0,,Mọi thứ cần để sống sót.
+Dialogue: 0,0:01:51.57,0:01:54.63,VI,,0,0,0,,Và vải lều đã bị rạch từ bên trong.
+Dialogue: 0,0:01:55.83,0:01:58.73,VI,,0,0,0,,Chín dãy dấu chân dẫn xuống dốc.
+Dialogue: 0,0:01:58.73,0:02:02.20,VI,,0,0,0,,Có người đi tất, một người đi một chiếc giày, có người chân trần.
+Dialogue: 0,0:02:02.20,0:02:07.40,VI,,0,0,0,,Họ đi về phía bìa rừng, cách đó khoảng một cây số rưỡi.
+Dialogue: 0,0:02:08.60,0:02:13.83,VI,,0,0,0,,Dưới một cây thông lớn ở bìa rừng, đội tìm kiếm thấy tàn của một đống lửa nhỏ,
+Dialogue: 0,0:02:13.83,0:02:15.83,VI,,0,0,0,,và hai người đầu tiên trong nhóm.
+Dialogue: 0,0:02:15.83,0:02:19.50,VI,,0,0,0,,Ba người nữa nằm trên dốc, giữa cây thông và căn lều,
+Dialogue: 0,0:02:19.50,0:02:21.93,VI,,0,0,0,,như thể họ đang cố quay lại.
+Dialogue: 1,0:02:18.50,0:02:22.50,END,,0,0,0,,{\fad(250,0)}Part 2: what they found in May\N{\fs38\b0\c&H00FFFFFF&}Phần 2: điều người ta tìm thấy vào tháng Năm
