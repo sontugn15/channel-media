@@ -1,5 +1,7 @@
 # Papercraft lane — videos made on Tung's PC (Tung's decision 2026-12-07)
 
+> **Vietnamese subtitles (Tung, 2026-12-12):** every papercraft video too gets burned-in Vietnamese subtitles on YouTube and TikTok, and TikTok gets parts, not the full video. See PIPELINE.md "Vietnamese subtitles on every video" and "TikTok: parts instead of the full long video".
+
 Tung wants channel videos in the real 3D pop-up papercraft look of the skill https://github.com/xikhar/papercraft
 (three.js, soft shadows, tilt-shift lens). It needs a GPU, so it can NOT render in the cloud sessions; it runs only
 in a Claude session on Tung's own computer (Claude desktop app, working folder `Documents\channel-media`).

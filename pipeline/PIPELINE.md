@@ -61,6 +61,27 @@ Buffer's free plan holds at most **10 scheduled posts** at a time: check list_po
 schedule only what fits; never more than ~5 days ahead. Buffer cannot set a custom YouTube thumbnail: after the long
 video is live, set it with vidIQ (vidiq_update_video_thumbnail, raw GitHub jpg URL). Threads is not in Buffer yet.
 
+## Vietnamese subtitles on every video (Tung, 2026-12-12) — applies to all steps below
+Every new video carries burned-in **Vietnamese subtitles**, on TikTok AND YouTube (long video and Shorts). The spoken
+content and English captions stay as they are; the Vietnamese line is added. Translate each caption of
+`videos/<slug>/timeline.json` (keep names, dates and numbers exact; metres/km as in the narration).
+- Vertical clips/parts (TikTok + Shorts): libass line under the "Full video on YouTube" line — DejaVu Sans 44 bold, white,
+  black outline 3, top-aligned at y = TOP + CH + 104 (≈1428 with crop 1600). Ready-made: `pipeline/make_parts.py`
+  (parts) and `videos/flannan-isles-coat/hook-clip2-vi.ass` (single clip).
+- Long 16:9 videos: burn a second, Vietnamese caption line just under the English one (same timings, ~70 % of the
+  English size); check stills that it covers no on-screen labels. Buffer cannot upload a YouTube caption track,
+  so burning in is the route for now.
+- Check each file before uploading: one still per minute, Vietnamese diacritics render (no boxes), loudness as in 7b.
+
+## TikTok: parts instead of the full long video (Tung, 2026-12-12, test)
+Never upload a whole long video to TikTok. Test format: split it into 2-3 vertical parts of 1-3 min, each ending
+on a cliffhanger, with "PART n / N" + hook above the picture, Vietnamese subtitles, and an end card naming the next
+part (the last part sends viewers to the full video on YouTube, keeping the payoff/doubts for YouTube). Spec:
+`videos/<slug>/tiktok-parts.json` (start/end in source seconds, hook, end card EN/VI, Vietnamese lines), then
+`python3 pipeline/make_parts.py <video.mp4> videos/<slug>/tiktok-parts.json <fontdir with Gelasio.ttf + OpenSans.ttf> <outdir>`.
+Post the parts on consecutive days at 19:30. First test: Dyatlov Pass parts 1-3 (see log.md); compare views,
+average watch time and likes with the single 20-45 s clips before making this the default.
+
 ## Rules that keep the channel monetizable (YouTube "inauthentic content")
 - Every video needs ONE original thesis (a claim a viewer could disagree with),
   not a summary. Bad: "The Mary Celeste mystery". Good: "The Mary Celeste crew fled a danger that never came".
