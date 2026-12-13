@@ -1,3 +1,4 @@
+# Example (2026-12-13): extra 9:16 Shorts with Vietnamese subtitles from finished long videos. Edit jobs[] and the VI dictionary; run from a folder with fonts/ (Gelasio.ttf, OpenSans.ttf) and the source mp4s. Uses pipeline/hook_clip.py. Find cut points with speech_onset.py.
 import json, subprocess, sys
 FL=[c for s in json.load(open('/home/claude/channel-media/videos/flannan-isles-coat/remotion/timeline.json'))['scenes'] for c in s['caps']]
 YU=[c for s in json.load(open('/home/claude/channel-media/videos/yu-great-flood/papercut/timeline.json'))['scenes'] for c in s['caps']]

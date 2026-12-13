@@ -73,6 +73,14 @@ content and English captions stay as they are; the Vietnamese line is added. Tra
   so burning in is the route for now.
 - Check each file before uploading: one still per minute, Vietnamese diacritics render (no boxes), loudness as in 7b.
 
+## A YouTube Short every day (Tung, 2026-12-13)
+Long videos get almost no views on a new channel; Shorts get 280-850 each. So each long video now yields **4-5 Shorts**
+(not 2), posted one per day at 19:00 Asia/Saigon on days with no other Short, filling the week. Each Short tells ONE
+self-contained strange detail, 25-50 s, cut with `pipeline/hook_clip.py` (speech from frame 0, push-in) on a sentence start
+found with `pipeline/speech_onset.py`, plus Vietnamese subtitles (see above; example script `pipeline/extra_shorts.py`).
+Titles: the hook line + " #shorts"; description says "Full story: <long title>" and "Vietnamese subtitles included".
+Tung links each Short to its long video ("Related video") in Studio by hand; Buffer cannot.
+
 ## TikTok: parts instead of the full long video (Tung, 2026-12-12, test)
 Never upload a whole long video to TikTok. Test format: split it into 2-3 vertical parts of 1-3 min, each ending
 on a cliffhanger, with "PART n / N" + hook above the picture, Vietnamese subtitles, and an end card naming the next
