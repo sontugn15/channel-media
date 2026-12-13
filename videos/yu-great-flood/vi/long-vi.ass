@@ -1,0 +1,97 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VI,DejaVu Sans,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,3,0,2,260,260,182,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.47,0:00:04.46,VI,,0,0,168,,Bốn nghìn năm trước, một người phụ nữ quỳ trên nền nhà,
+Dialogue: 0,0:00:04.47,0:00:06.96,VI,,0,0,112,,và vòng tay ôm lấy một đứa trẻ.
+Dialogue: 0,0:00:07.20,0:00:09.03,VI,,0,0,112,,Rồi mái nhà sập xuống.
+Dialogue: 0,0:00:09.10,0:00:11.33,VI,,0,0,112,,Các nhà khảo cổ tìm thấy họ đúng như thế.
+Dialogue: 0,0:00:11.33,0:00:13.03,VI,,0,0,111,,Vẫn ôm chặt nhau.
+Dialogue: 0,0:00:14.10,0:00:18.10,VI,,0,0,168,,Chưa đầy một năm sau, một bức tường nước có thể đã đổ xuống thung lũng ấy.
+Dialogue: 0,0:00:18.23,0:00:21.60,VI,,0,0,112,,Và Trung Quốc có một câu chuyện rất cổ về một trận lụt.
+Dialogue: 0,0:00:21.83,0:00:28.66,VI,,0,0,168,,Có kho báu bị đánh cắp, một vị thần bị giết, người con được mổ ra từ xác cha, và một con rồng.
+Dialogue: 0,0:00:28.87,0:00:32.80,VI,,0,0,168,,Suốt nhiều thế kỷ, người ta tranh cãi liệu chuyện ấy có thật không.
+Dialogue: 0,0:00:32.90,0:00:34.90,VI,,0,0,112,,Rồi có người tìm thấy con đập.
+Dialogue: 0,0:00:35.97,0:00:38.16,VI,,0,0,171,,Câu chuyện bắt đầu bằng nước.
+Dialogue: 0,0:00:38.40,0:00:43.50,VI,,0,0,168,,Thời vua Nghiêu, nước lũ dâng cao tới tận trời.
+Dialogue: 0,0:00:43.77,0:00:49.56,VI,,0,0,168,,Nước nuốt ruộng đồng, leo lên đồi, và người ta phải sống trong tổ như chim.
+Dialogue: 0,0:00:50.63,0:00:53.20,VI,,0,0,112,,Một vị thần tên là Cổn thương xót họ.
+Dialogue: 0,0:00:53.27,0:00:55.50,VI,,0,0,112,,Ông biết trời giữ một bí mật.
+Dialogue: 0,0:00:55.67,0:00:59.36,VI,,0,0,112,,Một nắm đất sống, không bao giờ ngừng lớn.
+Dialogue: 0,0:00:59.50,0:01:03.16,VI,,0,0,112,,Ném xuống một nắm, nó phình ra thành một bức tường.
+Dialogue: 0,0:01:03.20,0:01:04.53,VI,,0,0,111,,Thế là ông lấy trộm nó.
+Dialogue: 0,0:01:05.60,0:01:06.70,VI,,0,0,111,,Và nó có tác dụng.
+Dialogue: 0,0:01:06.67,0:01:09.66,VI,,0,0,112,,Nước dâng, bức tường cũng dâng theo.
+Dialogue: 0,0:01:09.80,0:01:11.56,VI,,0,0,112,,Nước lại dâng.
+Dialogue: 0,0:01:11.50,0:01:13.00,VI,,0,0,111,,Bức tường cũng vậy.
+Dialogue: 0,0:01:14.07,0:01:16.06,VI,,0,0,112,,Nhưng trời đếm kỹ kho báu của mình.
+Dialogue: 0,0:01:16.20,0:01:21.90,VI,,0,0,168,,Thượng Đế sai thần lửa tới núi Vũ Sơn, và giết kẻ trộm ở đó.
+Dialogue: 0,0:01:22.03,0:01:23.66,VI,,0,0,112,,Những bức tường sụp đổ.
+Dialogue: 0,0:01:23.70,0:01:25.43,VI,,0,0,112,,Và nước lũ quay trở lại.
+Dialogue: 0,0:01:26.50,0:01:28.70,VI,,0,0,112,,Rồi đến phần kỳ lạ nhất.
+Dialogue: 0,0:01:28.83,0:01:33.96,VI,,0,0,168,,Vị thần chết nằm trên núi ba năm, mà thân thể không hề thối rữa.
+Dialogue: 0,0:01:34.07,0:01:36.26,VI,,0,0,112,,Có thứ gì đó đang lớn lên bên trong.
+Dialogue: 0,0:01:36.27,0:01:38.53,VI,,0,0,112,,Người ta lấy kiếm mổ ông ra.
+Dialogue: 0,0:01:38.63,0:01:41.70,VI,,0,0,112,,Và từ người cha đã chết, một người con sống ra đời.
+Dialogue: 0,0:01:41.77,0:01:43.50,VI,,0,0,112,,Tên người ấy là Vũ.
+Dialogue: 0,0:01:44.57,0:01:48.40,VI,,0,0,168,,Vũ nhìn những bức tường đổ của cha, và làm điều ngược lại.
+Dialogue: 0,0:01:48.53,0:01:50.20,VI,,0,0,112,,Ông không chặn nước.
+Dialogue: 0,0:01:50.27,0:01:52.16,VI,,0,0,112,,Ông cho nước một lối đi.
+Dialogue: 0,0:01:52.33,0:01:58.36,VI,,0,0,168,,Một con rồng vàng kéo đuôi qua mặt đất, đuôi rồng đi tới đâu, ông đào sông tới đó.
+Dialogue: 0,0:01:58.57,0:02:02.93,VI,,0,0,168,,Theo sau ông là một con rùa đen, cõng bùn trên lưng.
+Dialogue: 0,0:02:04.00,0:02:05.76,VI,,0,0,112,,Mất mười ba năm.
+Dialogue: 0,0:02:05.83,0:02:09.16,VI,,0,0,112,,Ba lần ông đi ngang qua cửa nhà mình.
+Dialogue: 0,0:02:09.30,0:02:12.33,VI,,0,0,112,,Có lần, ông nghe tiếng con nhỏ khóc trong nhà.
+Dialogue: 0,0:02:12.37,0:02:13.66,VI,,0,0,112,,Ông chưa bao giờ bước vào.
+Dialogue: 0,0:02:14.73,0:02:17.06,VI,,0,0,112,,Và nước chảy về biển.
+Dialogue: 0,0:02:17.23,0:02:22.63,VI,,0,0,168,,Dân chúng tôn Vũ làm vua, và dòng họ ông trở thành triều đại đầu tiên của Trung Quốc.
+Dialogue: 0,0:02:22.83,0:02:24.30,VI,,0,0,112,,Một câu chuyện hay.
+Dialogue: 0,0:02:24.47,0:02:30.06,VI,,0,0,168,,Vấn đề là chưa ai tìm thấy một chữ nào do người thời ấy viết ra.
+Dialogue: 0,0:02:31.13,0:02:33.30,VI,,0,0,111,,Rồi năm 2007,
+Dialogue: 0,0:02:33.33,0:02:39.23,VI,,0,0,168,,nhà địa chất Ngô Khánh Long (Wu Qinglong) thấy một điều lạ trong một hẻm núi ở thượng nguồn Hoàng Hà.
+Dialogue: 0,0:02:39.47,0:02:43.46,VI,,0,0,112,,Lớp bùn nhạt màu trên sườn núi, cao hơn hẳn mặt nước.
+Dialogue: 0,0:02:43.67,0:02:45.36,VI,,0,0,112,,Đó là đáy của một cái hồ.
+Dialogue: 0,0:02:45.47,0:02:47.73,VI,,0,0,111,,Một cái hồ lẽ ra không thể có ở đó.
+Dialogue: 0,0:02:48.80,0:02:50.66,VI,,0,0,112,,Nhóm của ông ghép các mảnh lại với nhau.
+Dialogue: 0,0:02:50.87,0:02:56.20,VI,,0,0,168,,Khoảng năm 1920 trước Công nguyên, một trận động đất làm sườn núi đổ xuống sông.
+Dialogue: 0,0:02:56.33,0:02:59.30,VI,,0,0,112,,Nó tạo thành một con đập cao khoảng 200 mét.
+Dialogue: 0,0:02:59.50,0:03:05.50,VI,,0,0,168,,Trong sáu đến chín tháng, Hoàng Hà bị chặn lại, và sau bức tường, một cái hồ lớn dần,
+Dialogue: 0,0:03:05.37,0:03:06.30,VI,,0,0,111,,lớn dần.
+Dialogue: 0,0:03:07.37,0:03:08.76,VI,,0,0,112,,Rồi bức tường vỡ.
+Dialogue: 0,0:03:08.90,0:03:13.40,VI,,0,0,168,,Họ ước tính tới nửa triệu tấn nước mỗi giây.
+Dialogue: 0,0:03:13.63,0:03:17.83,VI,,0,0,168,,Một trong những trận lụt lớn nhất Trái Đất trong mười nghìn năm.
+Dialogue: 0,0:03:18.90,0:03:22.90,VI,,0,0,168,,Cách đó mười sáu dặm về hạ lưu là ngôi làng có người phụ nữ và đứa trẻ.
+Dialogue: 0,0:03:23.03,0:03:25.26,VI,,0,0,112,,Trận động đất đã phá hủy làng trước đó.
+Dialogue: 0,0:03:25.43,0:03:31.20,VI,,0,0,168,,Nước lũ đổ cát đen vào các khe nứt, trước khi mùa mưa sau kịp rửa trôi chúng.
+Dialogue: 0,0:03:31.33,0:03:33.03,VI,,0,0,112,,Và còn một điều nữa.
+Dialogue: 0,0:03:33.03,0:03:35.46,VI,,0,0,112,,Ai cũng gọi họ là mẹ con.
+Dialogue: 0,0:03:35.63,0:03:41.06,VI,,0,0,168,,Nhưng khi các nhà khoa học xét nghiệm một cặp trong những ngôi nhà ấy, ADN nói không.
+Dialogue: 0,0:03:41.13,0:03:42.56,VI,,0,0,112,,Bà không phải mẹ của đứa trẻ.
+Dialogue: 0,0:03:42.63,0:03:44.13,VI,,0,0,112,,Bà vẫn ôm chặt nó.
+Dialogue: 0,0:03:45.20,0:03:47.03,VI,,0,0,112,,Vậy đây có phải trận lụt của Vũ?
+Dialogue: 0,0:03:47.00,0:03:47.90,VI,,0,0,110,,Cẩn thận.
+Dialogue: 0,0:03:48.00,0:03:54.36,VI,,0,0,168,,Các nhà khoa học khác nói cái hồ nhỏ hơn, niên đại chưa chắc, và trận lụt yếu hơn nhiều.
+Dialogue: 0,0:03:54.60,0:03:59.23,VI,,0,0,168,,Một nhà sử học cho rằng đó chưa bao giờ là lịch sử, mà là một thần thoại sáng thế,
+Dialogue: 0,0:03:59.30,0:04:02.13,VI,,0,0,112,,được các vua đời sau khoác áo quá khứ.
+Dialogue: 0,0:04:02.23,0:04:04.43,VI,,0,0,112,,Và chưa ai từng tìm thấy Vũ.
+Dialogue: 0,0:04:05.50,0:04:08.26,VI,,0,0,112,,Nhưng hãy đặt hai câu chuyện cạnh nhau.
+Dialogue: 0,0:04:08.43,0:04:11.76,VI,,0,0,112,,Trong đá, một bức tường mọc lên chắn ngang dòng nước.
+Dialogue: 0,0:04:11.83,0:04:13.60,VI,,0,0,112,,Nó đứng vững được một mùa.
+Dialogue: 0,0:04:13.63,0:04:14.83,VI,,0,0,111,,Rồi nó vỡ.
+Dialogue: 0,0:04:15.00,0:04:18.30,VI,,0,0,112,,Trong thần thoại, một bức tường mọc lên chắn ngang dòng nước.
+Dialogue: 0,0:04:18.30,0:04:19.96,VI,,0,0,112,,Nó đứng vững được một thời gian.
+Dialogue: 0,0:04:19.97,0:04:21.16,VI,,0,0,111,,Rồi nó vỡ.
+Dialogue: 0,0:04:22.23,0:04:23.93,VI,,0,0,112,,Có thể đó chỉ là trùng hợp.
+Dialogue: 0,0:04:23.97,0:04:29.33,VI,,0,0,168,,Hoặc có thể ai đó đã đứng trên một ngọn đồi, bốn nghìn năm trước, và chứng kiến điều ấy.
+Dialogue: 0,0:04:29.43,0:04:32.56,VI,,0,0,168,,Rồi kể cho con cháu điều duy nhất quan trọng.
+Dialogue: 0,0:04:32.73,0:04:34.30,VI,,0,0,112,,Đừng tin vào bức tường.
+Dialogue: 0,0:04:34.37,0:04:36.50,VI,,0,0,112,,Hãy cho nước một lối đi.
