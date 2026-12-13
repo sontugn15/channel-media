@@ -73,6 +73,13 @@ content and English captions stay as they are; the Vietnamese line is added. Tra
   so burning in is the route for now.
 - Check each file before uploading: one still per minute, Vietnamese diacritics render (no boxes), loudness as in 7b.
 
+## Making TikTok parts easy to find (Tung, 2026-12-13)
+Every multi-part series gets a unique series hashtag `#Marginnote<Topic>` (e.g. #MarginnoteDyatlov) as the FIRST hashtag of
+every part, and the caption says "Part n of N. Parts x and y are on my profile (playlist: <Topic>)." The on-video
+"PART n / N" label and end card naming the next part stay. Tung by hand in the TikTok app: add all parts to a profile
+playlist named <Topic> (if his account has playlists), pin Part 1 to the profile, and pin a comment on each part pointing
+to the next. On YouTube: a playlist per topic with the long video and its Shorts, and "Related video" on every Short.
+
 ## A YouTube Short every day (Tung, 2026-12-13)
 Long videos get almost no views on a new channel; Shorts get 280-850 each. So each long video now yields **4-5 Shorts**
 (not 2), posted one per day at 19:00 Asia/Saigon on days with no other Short, filling the week. Each Short tells ONE
