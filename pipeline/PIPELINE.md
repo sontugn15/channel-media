@@ -73,6 +73,13 @@ content and English captions stay as they are; the Vietnamese line is added. Tra
   so burning in is the route for now.
 - Check each file before uploading: one still per minute, Vietnamese diacritics render (no boxes), loudness as in 7b.
 
+## TikTok parts: 2 parts, each complete (Tung, 2026-12-14)
+The 3-part Dyatlov test felt short and cut off (part 2 was 58 s, part 3 held back the answer). From now on a long video
+goes to TikTok as **exactly 2 parts**, each **at least 2 minutes**, split near the middle at the END of a section
+(a full stop after a complete beat, found with `pipeline/speech_onset.py`), never mid-thought. **Part 2 runs to the end
+of the video and includes the answer**; nothing is held back for YouTube. Same VI subtitles, PART n/2 label, end card on
+part 1 only. Single 30-45 s hook clips stay for YouTube Shorts.
+
 ## Making TikTok parts easy to find (Tung, 2026-12-13)
 Every multi-part series gets a unique series hashtag `#Marginnote<Topic>` (e.g. #MarginnoteDyatlov) as the FIRST hashtag of
 every part, and the caption says "Part n of N. Parts x and y are on my profile (playlist: <Topic>)." The on-video
