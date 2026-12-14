@@ -95,26 +95,35 @@ found with `pipeline/speech_onset.py`, plus Vietnamese subtitles (see above; exa
 Titles: the hook line + " #shorts"; description says "Full story: <long title>" and "Vietnamese subtitles included".
 Tung links each Short to its long video ("Related video") in Studio by hand; Buffer cannot.
 
-## TikTok: parts instead of the full long video (Tung, 2026-12-12, test)
-Never upload a whole long video to TikTok. Test format: split it into 2-3 vertical parts of 1-3 min, each ending
-on a cliffhanger, with "PART n / N" + hook above the picture, Vietnamese subtitles, and an end card naming the next
-part (the last part sends viewers to the full video on YouTube, keeping the payoff/doubts for YouTube). Spec:
-`videos/<slug>/tiktok-parts.json` (start/end in source seconds, hook, end card EN/VI, Vietnamese lines), then
+## TikTok: parts instead of the full long video (Tung, 2026-12-12; replaced 2026-12-14)
+Never upload a whole long video to TikTok. Split it as in 'TikTok parts: 2 parts, each complete' above (2 parts,
+each >= 2 min, part 2 ends with the answer). Spec: `videos/<slug>/tiktok-parts.json` (start/end in source seconds,
+hook, end card EN/VI, Vietnamese lines), then
 `python3 pipeline/make_parts.py <video.mp4> videos/<slug>/tiktok-parts.json <fontdir with Gelasio.ttf + OpenSans.ttf> <outdir>`.
-Post the parts on consecutive days at 19:30. First test: Dyatlov Pass parts 1-3 (see log.md); compare views,
-average watch time and likes with the single 20-45 s clips before making this the default.
+Post the 2 parts on consecutive days at 19:30.
 
 ## Rules that keep the channel monetizable (YouTube "inauthentic content")
 - Every video needs ONE original thesis (a claim a viewer could disagree with),
   not a summary. Bad: "The Mary Celeste mystery". Good: "The Mary Celeste crew fled a danger that never came".
-- Vary structure between videos (scene count 10-20, different openings). Never reuse a previous script's sentences.
+- Vary structure between videos (scene count 25-40, different openings). Never reuse a previous script's sentences.
 - Quotes: only from texts first published before 1929 (public domain). Quote them exactly;
   check each quote against a full-text source with WebFetch (gutenberg.org blocks this cloud; use
   other full-text copies, e.g. university or monadnock/darwin-online pages). Max ~6 quotes per video.
 - Facts and modern research: check each against a primary or reputable source (paper abstract,
   university/journal press release) and list sources in the description.
 - No finance, health, legal or political advice. No real-person likenesses (silhouettes only).
-- Narration ~750-1000 words (5-7 min). Calm, clear, no clickbait lies.
+- Narration ~1600-2200 words (10-14 min). Calm, clear, no clickbait lies. (Tung 2026-12-14: 4-5 min videos felt
+  short and cut off, the viewer left unsatisfied.) The story needs room, not padding. Every video has these beats:
+  1. Cold open (30-45 s): the strangest moment, then the thesis.
+  2. The people and the place: who they were, what they wanted, so the viewer cares (1.5-2 min).
+  3. The night itself, step by step, with times and small concrete details (2-3 min).
+  4. The discovery and each eerie clue, one at a time, each given space (2-3 min).
+  5. The popular explanations, each taken seriously, then tested against the evidence (2-3 min).
+  6. The answer, built step by step from the clues (2 min).
+  7. What still doesn't fit: honest doubts (45-60 s).
+  8. A real ending (45-60 s): back to the opening image, what it means for the people, one quiet last line.
+     Never stop right after the answer.
+  At 8+ minutes YouTube also allows mid-roll ads.
 - Always declare AI narration in the description and set isAiGeneratedContent=true.
 
 ## Steps
@@ -123,7 +132,7 @@ average watch time and likes with the single 20-45 s clips before making this th
 2. Write `videos/<slug>/script.json` with the same shape as `pipeline/ink/examples/dyatlov/script.json`:
    title, voice (Kokoro voice id, e.g. bm_george / bf_emma / am_michael — vary it), speed, and
    scenes[] with id, comp (component name in scenes.tsx), optional chapter, text (narration for that scene).
-   10–20 scenes. The narration is what the viewer hears; visuals are built in step 4.
+   25-40 scenes (about one every 20-30 s). The narration is what the viewer hears; visuals are built in step 4.
 3. Voice model (free, from GitHub):
    ```
    mkdir -p /home/claude/tts && cd /home/claude/tts
