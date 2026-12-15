@@ -1,0 +1,1416 @@
+{
+ "fps": 30,
+ "total": 21689,
+ "scenes": [
+  {
+   "id": "house",
+   "comp": "house",
+   "chapter": "The house",
+   "from": 0,
+   "dur": 463,
+   "start_s": 0.0,
+   "caps": [
+    {
+     "text": "Four thousand years ago, on the bank of the Yellow River,",
+     "from": 14,
+     "to": 130
+    },
+    {
+     "text": "a woman knelt on the floor of her house, and threw her arms around a child.",
+     "from": 130,
+     "to": 283
+    },
+    {
+     "text": "Then the roof came down.",
+     "from": 283,
+     "to": 332
+    },
+    {
+     "text": "Archaeologists found them like that.",
+     "from": 332,
+     "to": 406
+    },
+    {
+     "text": "Still holding on.",
+     "from": 406,
+     "to": 440
+    }
+   ]
+  },
+  {
+   "id": "claim",
+   "comp": "claim",
+   "chapter": null,
+   "from": 463,
+   "dur": 800,
+   "start_s": 15.43,
+   "caps": [
+    {
+     "text": "Within a year or so, a wall of water may have come down that same valley.",
+     "from": 476,
+     "to": 610
+    },
+    {
+     "text": "And China has a very old story about a flood.",
+     "from": 610,
+     "to": 693
+    },
+    {
+     "text": "It has a stolen treasure, a murdered god, a son cut out of his father's corpse, and a dragon.",
+     "from": 693,
+     "to": 864
+    },
+    {
+     "text": "For two thousand years, people argued about whether any of it happened.",
+     "from": 864,
+     "to": 994
+    },
+    {
+     "text": "Then somebody found the dam.",
+     "from": 994,
+     "to": 1045
+    },
+    {
+     "text": "Tonight we follow both stories, the myth and the rock, all the way down,",
+     "from": 1045,
+     "to": 1177
+    },
+    {
+     "text": "and see how far they really match.",
+     "from": 1177,
+     "to": 1240
+    }
+   ]
+  },
+  {
+   "id": "valley",
+   "comp": "valley",
+   "chapter": "The village",
+   "from": 1262,
+   "dur": 595,
+   "start_s": 42.08,
+   "caps": [
+    {
+     "text": "Start with the place.",
+     "from": 1276,
+     "to": 1316
+    },
+    {
+     "text": "Far up the Yellow River, where it leaves the Tibetan mountains, there is a small green basin.",
+     "from": 1316,
+     "to": 1495
+    },
+    {
+     "text": "Around four thousand years ago, farmers lived there in a village we now call Lah-jyah.",
+     "from": 1495,
+     "to": 1660
+    },
+    {
+     "text": "Their houses were dug half into the yellow earth, with a hearth in the middle of the floor.",
+     "from": 1660,
+     "to": 1835
+    }
+   ]
+  },
+  {
+   "id": "life",
+   "comp": "life",
+   "chapter": null,
+   "from": 1858,
+   "dur": 753,
+   "start_s": 61.93,
+   "caps": [
+    {
+     "text": "They grew millet.",
+     "from": 1871,
+     "to": 1904
+    },
+    {
+     "text": "They kept pigs and dogs.",
+     "from": 1904,
+     "to": 1951
+    },
+    {
+     "text": "They made fine red pottery, and they carved rings and discs out of jade.",
+     "from": 1951,
+     "to": 2092
+    },
+    {
+     "text": "And they cooked.",
+     "from": 2092,
+     "to": 2123
+    },
+    {
+     "text": "In two thousand and five, archaeologists lifted an upturned bowl out of the mud at this site.",
+     "from": 2123,
+     "to": 2304
+    },
+    {
+     "text": "Under it, sealed for four thousand years, was a little heap of long, thin, yellow noodles.",
+     "from": 2304,
+     "to": 2480
+    },
+    {
+     "text": "Made of millet.",
+     "from": 2480,
+     "to": 2509
+    },
+    {
+     "text": "The oldest noodles anyone has ever found.",
+     "from": 2509,
+     "to": 2589
+    }
+   ]
+  },
+  {
+   "id": "ordinary",
+   "comp": "ordinary",
+   "chapter": null,
+   "from": 2611,
+   "dur": 304,
+   "start_s": 87.04,
+   "caps": [
+    {
+     "text": "Remember that bowl.",
+     "from": 2625,
+     "to": 2662
+    },
+    {
+     "text": "These were not kings or heroes.",
+     "from": 2662,
+     "to": 2724
+    },
+    {
+     "text": "They were people making dinner.",
+     "from": 2724,
+     "to": 2786
+    },
+    {
+     "text": "Which is why what happened next is so hard to look at.",
+     "from": 2786,
+     "to": 2893
+    }
+   ]
+  },
+  {
+   "id": "quake",
+   "comp": "quake",
+   "chapter": null,
+   "from": 2915,
+   "dur": 645,
+   "start_s": 97.18,
+   "caps": [
+    {
+     "text": "One day the ground began to shake.",
+     "from": 2929,
+     "to": 2995
+    },
+    {
+     "text": "A great earthquake rolled through the valley.",
+     "from": 2995,
+     "to": 3083
+    },
+    {
+     "text": "The houses were holes in the earth, and the earth closed over them.",
+     "from": 3083,
+     "to": 3213
+    },
+    {
+     "text": "In one house, the archaeologists found adults curled around children.",
+     "from": 3213,
+     "to": 3347
+    },
+    {
+     "text": "One woman sat against the wall, her arms around a small child,",
+     "from": 3347,
+     "to": 3468
+    },
+    {
+     "text": "her head turned up towards the roof.",
+     "from": 3468,
+     "to": 3538
+    }
+   ]
+  },
+  {
+   "id": "sand",
+   "comp": "sand",
+   "chapter": null,
+   "from": 3561,
+   "dur": 787,
+   "start_s": 118.69,
+   "caps": [
+    {
+     "text": "But the earthquake is not the end of the strange part.",
+     "from": 3574,
+     "to": 3671
+    },
+    {
+     "text": "When the diggers cleaned the floors,",
+     "from": 3671,
+     "to": 3736
+    },
+    {
+     "text": "they found the cracks in the ground were packed with a fine black sand,",
+     "from": 3736,
+     "to": 3864
+    },
+    {
+     "text": "unlike anything around the village.",
+     "from": 3864,
+     "to": 3927
+    },
+    {
+     "text": "River sand, from upstream.",
+     "from": 3927,
+     "to": 3974
+    },
+    {
+     "text": "Something carried by water had come through this village, after the earthquake,",
+     "from": 3974,
+     "to": 4116
+    },
+    {
+     "text": "and filled the broken ground.",
+     "from": 4116,
+     "to": 4168
+    },
+    {
+     "text": "Where did that water come from?",
+     "from": 4168,
+     "to": 4224
+    },
+    {
+     "text": "To answer that, we need the oldest flood story in China.",
+     "from": 4224,
+     "to": 4325
+    }
+   ]
+  },
+  {
+   "id": "flood",
+   "comp": "flood",
+   "chapter": "The flood",
+   "from": 4347,
+   "dur": 777,
+   "start_s": 144.91,
+   "caps": [
+    {
+     "text": "The story begins with water.",
+     "from": 4361,
+     "to": 4415
+    },
+    {
+     "text": "In the time of the wise Emperor Yow, the old books say,",
+     "from": 4415,
+     "to": 4520
+    },
+    {
+     "text": "the floods rose until they seemed to reach the sky.",
+     "from": 4520,
+     "to": 4618
+    },
+    {
+     "text": "They covered the fields and climbed the hills.",
+     "from": 4618,
+     "to": 4706
+    },
+    {
+     "text": "The philosopher Mencius, writing more than two thousand years ago, put it this way.",
+     "from": 4706,
+     "to": 4866
+    },
+    {
+     "text": "In the low grounds they made nests for themselves on the trees or raised platforms,",
+     "from": 4866,
+     "to": 5025
+    },
+    {
+     "text": "and in the high grounds they made caves.",
+     "from": 5025,
+     "to": 5102
+    }
+   ]
+  },
+  {
+   "id": "council",
+   "comp": "council",
+   "chapter": null,
+   "from": 5124,
+   "dur": 603,
+   "start_s": 170.82,
+   "caps": [
+    {
+     "text": "So the emperor called his council.",
+     "from": 5138,
+     "to": 5206
+    },
+    {
+     "text": "Who can control the water?",
+     "from": 5206,
+     "to": 5259
+    },
+    {
+     "text": "They named a lord called Goon.",
+     "from": 5259,
+     "to": 5319
+    },
+    {
+     "text": "The emperor did not like him.",
+     "from": 5319,
+     "to": 5377
+    },
+    {
+     "text": "He thought Goon was stubborn, and proud.",
+     "from": 5377,
+     "to": 5458
+    },
+    {
+     "text": "But nobody else came forward.",
+     "from": 5458,
+     "to": 5516
+    },
+    {
+     "text": "So Goon was sent.",
+     "from": 5516,
+     "to": 5550
+    },
+    {
+     "text": "And according to the Book of Documents, he worked for nine years, and failed.",
+     "from": 5550,
+     "to": 5705
+    }
+   ]
+  },
+  {
+   "id": "gun",
+   "comp": "gun",
+   "chapter": "The thief",
+   "from": 5728,
+   "dur": 746,
+   "start_s": 190.92,
+   "caps": [
+    {
+     "text": "There is an older, wilder version of what Goon did.",
+     "from": 5741,
+     "to": 5843
+    },
+    {
+     "text": "It comes from a strange book called the Classic of Mountains and Seas.",
+     "from": 5843,
+     "to": 5983
+    },
+    {
+     "text": "In it, Goon is no ordinary lord.",
+     "from": 5983,
+     "to": 6047
+    },
+    {
+     "text": "He is a god, and he took pity on the people below.",
+     "from": 6047,
+     "to": 6147
+    },
+    {
+     "text": "He knew that heaven kept a secret treasure.",
+     "from": 6147,
+     "to": 6233
+    },
+    {
+     "text": "Shee-rahng.",
+     "from": 6233,
+     "to": 6255
+    },
+    {
+     "text": "A lump of living soil, that never stops growing.",
+     "from": 6255,
+     "to": 6351
+    },
+    {
+     "text": "Throw down one handful, and it swells into a wall.",
+     "from": 6351,
+     "to": 6451
+    }
+   ]
+  },
+  {
+   "id": "steal",
+   "comp": "steal",
+   "chapter": null,
+   "from": 6473,
+   "dur": 593,
+   "start_s": 215.78,
+   "caps": [
+    {
+     "text": "So he stole it.",
+     "from": 6487,
+     "to": 6519
+    },
+    {
+     "text": "The book says it in a single, flat line.",
+     "from": 6519,
+     "to": 6605
+    },
+    {
+     "text": "Goon stole the swelling soil of the Lord on High, to dam the flood,",
+     "from": 6605,
+     "to": 6750
+    },
+    {
+     "text": "without waiting for the Lord's command.",
+     "from": 6750,
+     "to": 6834
+    },
+    {
+     "text": "My translation.",
+     "from": 6834,
+     "to": 6867
+    },
+    {
+     "text": "Notice what it does not say.",
+     "from": 6867,
+     "to": 6927
+    },
+    {
+     "text": "It does not say he was wicked.",
+     "from": 6927,
+     "to": 6992
+    },
+    {
+     "text": "It says he did not wait.",
+     "from": 6992,
+     "to": 7044
+    }
+   ]
+  },
+  {
+   "id": "wall",
+   "comp": "wall",
+   "chapter": null,
+   "from": 7066,
+   "dur": 546,
+   "start_s": 235.54,
+   "caps": [
+    {
+     "text": "And at first, it worked.",
+     "from": 7080,
+     "to": 7132
+    },
+    {
+     "text": "He threw the soil, and a wall rose across the water.",
+     "from": 7132,
+     "to": 7246
+    },
+    {
+     "text": "The water rose.",
+     "from": 7246,
+     "to": 7279
+    },
+    {
+     "text": "The wall rose with it.",
+     "from": 7279,
+     "to": 7327
+    },
+    {
+     "text": "The water rose again.",
+     "from": 7327,
+     "to": 7373
+    },
+    {
+     "text": "So did the wall.",
+     "from": 7373,
+     "to": 7408
+    },
+    {
+     "text": "Village after village was saved, for a while, behind walls that grew by themselves.",
+     "from": 7408,
+     "to": 7590
+    }
+   ]
+  },
+  {
+   "id": "death",
+   "comp": "death",
+   "chapter": "The murdered god",
+   "from": 7612,
+   "dur": 536,
+   "start_s": 253.74,
+   "caps": [
+    {
+     "text": "But heaven counts its treasures.",
+     "from": 7626,
+     "to": 7690
+    },
+    {
+     "text": "The Lord on High sent Joo-rong, the god of fire, down to the edge of Feather Mountain.",
+     "from": 7690,
+     "to": 7863
+    },
+    {
+     "text": "There he killed the thief.",
+     "from": 7863,
+     "to": 7915
+    },
+    {
+     "text": "And with the god dead, the walls stopped growing.",
+     "from": 7915,
+     "to": 8014
+    },
+    {
+     "text": "They cracked.",
+     "from": 8014,
+     "to": 8040
+    },
+    {
+     "text": "And the flood came back, worse than before.",
+     "from": 8040,
+     "to": 8126
+    }
+   ]
+  },
+  {
+   "id": "corpse",
+   "comp": "corpse",
+   "chapter": null,
+   "from": 8149,
+   "dur": 652,
+   "start_s": 271.62,
+   "caps": [
+    {
+     "text": "Then comes the strangest part of the whole story.",
+     "from": 8162,
+     "to": 8260
+    },
+    {
+     "text": "The dead god lay on that mountain for three years, and his body did not rot.",
+     "from": 8260,
+     "to": 8411
+    },
+    {
+     "text": "Something was growing inside it.",
+     "from": 8411,
+     "to": 8475
+    },
+    {
+     "text": "So they cut him open with a sword.",
+     "from": 8475,
+     "to": 8543
+    },
+    {
+     "text": "And out of the dead father came a living son.",
+     "from": 8543,
+     "to": 8633
+    },
+    {
+     "text": "The old book needs only four words for it.",
+     "from": 8633,
+     "to": 8717
+    },
+    {
+     "text": "Goon in turn gave birth to Yoo.",
+     "from": 8717,
+     "to": 8778
+    }
+   ]
+  },
+  {
+   "id": "yu",
+   "comp": "yu",
+   "chapter": "The son",
+   "from": 8801,
+   "dur": 623,
+   "start_s": 293.37,
+   "caps": [
+    {
+     "text": "Yoo grew up in the ruins of his father's work.",
+     "from": 8814,
+     "to": 8904
+    },
+    {
+     "text": "He walked along the broken walls, and he saw why they had failed.",
+     "from": 8904,
+     "to": 9031
+    },
+    {
+     "text": "Every wall you build makes the water behind it higher.",
+     "from": 9031,
+     "to": 9136
+    },
+    {
+     "text": "Every year you hold it, the fall gets worse.",
+     "from": 9136,
+     "to": 9222
+    },
+    {
+     "text": "So Yoo did the opposite of his father.",
+     "from": 9222,
+     "to": 9296
+    },
+    {
+     "text": "He did not block the water.",
+     "from": 9296,
+     "to": 9349
+    },
+    {
+     "text": "He gave it somewhere to go.",
+     "from": 9349,
+     "to": 9401
+    }
+   ]
+  },
+  {
+   "id": "dragon",
+   "comp": "dragon",
+   "chapter": null,
+   "from": 9424,
+   "dur": 604,
+   "start_s": 314.13,
+   "caps": [
+    {
+     "text": "The stories say he had help.",
+     "from": 9437,
+     "to": 9494
+    },
+    {
+     "text": "A yellow dragon dragged its tail across the land, and where the tail went, Yoo dug a river.",
+     "from": 9494,
+     "to": 9679
+    },
+    {
+     "text": "Behind him came a great black turtle, carrying the mud on its back.",
+     "from": 9679,
+     "to": 9814
+    },
+    {
+     "text": "Yoo cut through hills, and deepened channels, and led the rivers, one by one, down to the sea.",
+     "from": 9814,
+     "to": 10005
+    }
+   ]
+  },
+  {
+   "id": "door",
+   "comp": "door",
+   "chapter": null,
+   "from": 10028,
+   "dur": 758,
+   "start_s": 334.25,
+   "caps": [
+    {
+     "text": "It cost him almost everything.",
+     "from": 10041,
+     "to": 10102
+    },
+    {
+     "text": "He was married only days before he left.",
+     "from": 10102,
+     "to": 10183
+    },
+    {
+     "text": "Later writers said he worked until the hair wore off his legs.",
+     "from": 10183,
+     "to": 10308
+    },
+    {
+     "text": "Mencius says he was away for eight years.",
+     "from": 10308,
+     "to": 10391
+    },
+    {
+     "text": "The historian Suh-mah Chyen says thirteen.",
+     "from": 10391,
+     "to": 10476
+    },
+    {
+     "text": "Both agree on one thing.",
+     "from": 10476,
+     "to": 10524
+    },
+    {
+     "text": "Three times, Yoo passed his own front door.",
+     "from": 10524,
+     "to": 10611
+    },
+    {
+     "text": "Once, the story goes, he heard his baby son crying inside.",
+     "from": 10611,
+     "to": 10729
+    },
+    {
+     "text": "He never went in.",
+     "from": 10729,
+     "to": 10763
+    }
+   ]
+  },
+  {
+   "id": "jishi",
+   "comp": "jishi",
+   "chapter": null,
+   "from": 10785,
+   "dur": 538,
+   "start_s": 359.51,
+   "caps": [
+    {
+     "text": "And here is a detail that will matter later.",
+     "from": 10799,
+     "to": 10893
+    },
+    {
+     "text": "The oldest map in China, a chapter of the Book of Documents called the Tribute of Yoo,",
+     "from": 10893,
+     "to": 11076
+    },
+    {
+     "text": "describes where he began his work on the Yellow River.",
+     "from": 11076,
+     "to": 11191
+    },
+    {
+     "text": "A place called Jee-shur.",
+     "from": 11191,
+     "to": 11242
+    },
+    {
+     "text": "The name means Piled Stones.",
+     "from": 11242,
+     "to": 11301
+    }
+   ]
+  },
+  {
+   "id": "sea",
+   "comp": "sea",
+   "chapter": null,
+   "from": 11324,
+   "dur": 704,
+   "start_s": 377.46,
+   "caps": [
+    {
+     "text": "When the water finally ran down to the sea, the people made Yoo their king.",
+     "from": 11337,
+     "to": 11483
+    },
+    {
+     "text": "His son followed him, and the family became the first dynasty of China, the Shah.",
+     "from": 11483,
+     "to": 11640
+    },
+    {
+     "text": "That is the story.",
+     "from": 11640,
+     "to": 11675
+    },
+    {
+     "text": "It's a good story.",
+     "from": 11675,
+     "to": 11710
+    },
+    {
+     "text": "The trouble is, nobody has ever found one word written by anyone who was there.",
+     "from": 11710,
+     "to": 11863
+    },
+    {
+     "text": "The earliest pieces of it were set down more than a thousand years later.",
+     "from": 11863,
+     "to": 12005
+    }
+   ]
+  },
+  {
+   "id": "slips",
+   "comp": "slips",
+   "chapter": null,
+   "from": 12027,
+   "dur": 602,
+   "start_s": 400.91,
+   "caps": [
+    {
+     "text": "So for most of the last century, many historians filed Yoo under myth.",
+     "from": 12041,
+     "to": 12196
+    },
+    {
+     "text": "A god made of soil, a dragon, a son born from a corpse.",
+     "from": 12196,
+     "to": 12319
+    },
+    {
+     "text": "And maybe the flood was just a story told to explain why kings have the right to rule.",
+     "from": 12319,
+     "to": 12510
+    },
+    {
+     "text": "Then a geologist went for a walk up a gorge.",
+     "from": 12510,
+     "to": 12607
+    }
+   ]
+  },
+  {
+   "id": "gorge",
+   "comp": "gorge",
+   "chapter": "The gorge",
+   "from": 12630,
+   "dur": 792,
+   "start_s": 420.99,
+   "caps": [
+    {
+     "text": "In two thousand and seven,",
+     "from": 12643,
+     "to": 12695
+    },
+    {
+     "text": "a geologist called Woo Ching-long was working on the upper Yellow River,",
+     "from": 12695,
+     "to": 12837
+    },
+    {
+     "text": "in a narrow canyon just upstream from Lah-jyah.",
+     "from": 12837,
+     "to": 12930
+    },
+    {
+     "text": "The canyon is called the Jishi Gorge.",
+     "from": 12930,
+     "to": 13004
+    },
+    {
+     "text": "Piled Stones.",
+     "from": 13004,
+     "to": 13029
+    },
+    {
+     "text": "And high on its walls, far above today's water, he found something odd.",
+     "from": 13029,
+     "to": 13170
+    },
+    {
+     "text": "Bands of pale, fine mud, laid down in still water.",
+     "from": 13170,
+     "to": 13269
+    },
+    {
+     "text": "It was the floor of a lake.",
+     "from": 13269,
+     "to": 13323
+    },
+    {
+     "text": "A lake that should not have been there.",
+     "from": 13323,
+     "to": 13400
+    }
+   ]
+  },
+  {
+   "id": "survey",
+   "comp": "survey",
+   "chapter": null,
+   "from": 13422,
+   "dur": 586,
+   "start_s": 447.41,
+   "caps": [
+    {
+     "text": "Over the next years his team pieced it together.",
+     "from": 13436,
+     "to": 13532
+    },
+    {
+     "text": "They found the remains of a huge landslide, a mountainside that had fallen into the gorge.",
+     "from": 13532,
+     "to": 13714
+    },
+    {
+     "text": "They found the lake mud behind it, and the flood boulders below it.",
+     "from": 13714,
+     "to": 13849
+    },
+    {
+     "text": "And they dated tiny bits of charcoal and bone, caught in the layers.",
+     "from": 13849,
+     "to": 13985
+    }
+   ]
+  },
+  {
+   "id": "dam",
+   "comp": "dam",
+   "chapter": "The dam",
+   "from": 14008,
+   "dur": 619,
+   "start_s": 466.93,
+   "caps": [
+    {
+     "text": "Here is what they think happened.",
+     "from": 14021,
+     "to": 14089
+    },
+    {
+     "text": "Around nineteen twenty B C, an earthquake shook part of a mountain loose into the river.",
+     "from": 14089,
+     "to": 14267
+    },
+    {
+     "text": "It made a dam of rock and earth, standing roughly two hundred metres above the riverbed.",
+     "from": 14267,
+     "to": 14446
+    },
+    {
+     "text": "The whole Yellow River was blocked.",
+     "from": 14446,
+     "to": 14517
+    },
+    {
+     "text": "And behind the wall, a lake grew, and grew.",
+     "from": 14517,
+     "to": 14605
+    }
+   ]
+  },
+  {
+   "id": "hold",
+   "comp": "hold",
+   "chapter": null,
+   "from": 14627,
+   "dur": 261,
+   "start_s": 487.57,
+   "caps": [
+    {
+     "text": "For six to nine months, downstream, the great river almost disappeared.",
+     "from": 14641,
+     "to": 14783
+    },
+    {
+     "text": "Then the lake reached the top of the dam.",
+     "from": 14783,
+     "to": 14865
+    }
+   ]
+  },
+  {
+   "id": "burst",
+   "comp": "burst",
+   "chapter": null,
+   "from": 14888,
+   "dur": 728,
+   "start_s": 496.26,
+   "caps": [
+    {
+     "text": "The wall broke.",
+     "from": 14901,
+     "to": 14931
+    },
+    {
+     "text": "The team estimates up to twelve to sixteen cubic kilometres of water ran out,",
+     "from": 14931,
+     "to": 15084
+    },
+    {
+     "text": "at a peak of nearly half a million cubic metres every second.",
+     "from": 15084,
+     "to": 15206
+    },
+    {
+     "text": "Hundreds of times the river's normal flow.",
+     "from": 15206,
+     "to": 15289
+    },
+    {
+     "text": "If they are right,",
+     "from": 15289,
+     "to": 15325
+    },
+    {
+     "text": "it was one of the biggest floods on Earth in the last ten thousand years,",
+     "from": 15325,
+     "to": 15470
+    },
+    {
+     "text": "and it may have run on for two thousand kilometres downstream.",
+     "from": 15470,
+     "to": 15594
+    }
+   ]
+  },
+  {
+   "id": "lajia",
+   "comp": "lajia",
+   "chapter": "The village again",
+   "from": 15616,
+   "dur": 753,
+   "start_s": 520.54,
+   "caps": [
+    {
+     "text": "Twenty five kilometres downstream was Lah-jyah.",
+     "from": 15630,
+     "to": 15719
+    },
+    {
+     "text": "In the team's account, the earthquake that made the dam had already shattered the village.",
+     "from": 15719,
+     "to": 15889
+    },
+    {
+     "text": "Then the flood arrived, and poured that black sand into the cracks,",
+     "from": 15889,
+     "to": 16016
+    },
+    {
+     "text": "before the next rainy season could wash them shut.",
+     "from": 16016,
+     "to": 16110
+    },
+    {
+     "text": "The same earthquake, the same sand.",
+     "from": 16110,
+     "to": 16177
+    },
+    {
+     "text": "The woman and the child may have been the first victims of the flood that became a legend.",
+     "from": 16177,
+     "to": 16347
+    }
+   ]
+  },
+  {
+   "id": "dna",
+   "comp": "dna",
+   "chapter": null,
+   "from": 16370,
+   "dur": 495,
+   "start_s": 545.65,
+   "caps": [
+    {
+     "text": "And there is one more thing about them.",
+     "from": 16383,
+     "to": 16463
+    },
+    {
+     "text": "For years everyone called them mother and child.",
+     "from": 16463,
+     "to": 16561
+    },
+    {
+     "text": "But when scientists tested a pair from one of those houses, the D N A said no.",
+     "from": 16561,
+     "to": 16721
+    },
+    {
+     "text": "She was not his mother.",
+     "from": 16721,
+     "to": 16768
+    },
+    {
+     "text": "Whoever she was, she held on anyway.",
+     "from": 16768,
+     "to": 16842
+    }
+   ]
+  },
+  {
+   "id": "xia",
+   "comp": "xia",
+   "chapter": null,
+   "from": 16864,
+   "dur": 753,
+   "start_s": 562.15,
+   "caps": [
+    {
+     "text": "The team went further.",
+     "from": 16878,
+     "to": 16923
+    },
+    {
+     "text": "They noticed that their date, nineteen twenty B C,",
+     "from": 16923,
+     "to": 17024
+    },
+    {
+     "text": "sits close to the start of a great Bronze Age culture in the middle of the Yellow River valley,",
+     "from": 17024,
+     "to": 17217
+    },
+    {
+     "text": "called Erlitou.",
+     "from": 17217,
+     "to": 17248
+    },
+    {
+     "text": "Many Chinese archaeologists believe Erlitou was the capital of the Shah.",
+     "from": 17248,
+     "to": 17394
+    },
+    {
+     "text": "So maybe Yoo's flood was real, and the Shah dynasty began right after it,",
+     "from": 17394,
+     "to": 17542
+    },
+    {
+     "text": "just as the old books say.",
+     "from": 17542,
+     "to": 17595
+    }
+   ]
+  },
+  {
+   "id": "doubt",
+   "comp": "doubt",
+   "chapter": "The doubts",
+   "from": 17617,
+   "dur": 818,
+   "start_s": 587.24,
+   "caps": [
+    {
+     "text": "So, was this Yoo's flood?",
+     "from": 17631,
+     "to": 17676
+    },
+    {
+     "text": "Careful.",
+     "from": 17676,
+     "to": 17690
+    },
+    {
+     "text": "The paper came out in the journal Science in two thousand and sixteen,",
+     "from": 17690,
+     "to": 17817
+    },
+    {
+     "text": "and within a year other scientists answered it in the same journal.",
+     "from": 17817,
+     "to": 17938
+    },
+    {
+     "text": "Some said the lake was smaller and the flood far weaker.",
+     "from": 17938,
+     "to": 18039
+    },
+    {
+     "text": "One team argued that the dates do not line up at all.",
+     "from": 18039,
+     "to": 18135
+    },
+    {
+     "text": "Later work at Lah-jyah suggests the village may have been buried by local flash floods,",
+     "from": 18135,
+     "to": 18292
+    },
+    {
+     "text": "and mudflows from the hills, not by a wall of water from the gorge.",
+     "from": 18292,
+     "to": 18413
+    }
+   ]
+  },
+  {
+   "id": "doubt2",
+   "comp": "doubt2",
+   "chapter": null,
+   "from": 18435,
+   "dur": 792,
+   "start_s": 614.51,
+   "caps": [
+    {
+     "text": "The link to the Shah is weaker still.",
+     "from": 18449,
+     "to": 18523
+    },
+    {
+     "text": "Other dating puts the start of Erlitou closer to seventeen fifty B C,",
+     "from": 18523,
+     "to": 18662
+    },
+    {
+     "text": "almost two centuries after the flood.",
+     "from": 18662,
+     "to": 18736
+    },
+    {
+     "text": "And the historian Sarah Allan thinks the whole flood story was never history at all,",
+     "from": 18736,
+     "to": 18905
+    },
+    {
+     "text": "but an old creation myth about the world being made out of water,",
+     "from": 18905,
+     "to": 19036
+    },
+    {
+     "text": "that later kings rewrote as their own past.",
+     "from": 19036,
+     "to": 19122
+    },
+    {
+     "text": "And nobody, anywhere, has ever found Yoo.",
+     "from": 19122,
+     "to": 19205
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "comp": "verdict",
+   "chapter": null,
+   "from": 19227,
+   "dur": 581,
+   "start_s": 640.91,
+   "caps": [
+    {
+     "text": "So here is the honest answer.",
+     "from": 19241,
+     "to": 19303
+    },
+    {
+     "text": "The flood in the gorge was almost certainly real.",
+     "from": 19303,
+     "to": 19408
+    },
+    {
+     "text": "Whether it was the flood, and whether it killed the people of Lah-jyah,",
+     "from": 19408,
+     "to": 19561
+    },
+    {
+     "text": "is still an open question, argued by serious people on both sides.",
+     "from": 19561,
+     "to": 19702
+    },
+    {
+     "text": "What nobody can take away is the shape.",
+     "from": 19702,
+     "to": 19786
+    }
+   ]
+  },
+  {
+   "id": "mirror",
+   "comp": "mirror",
+   "chapter": "Two walls",
+   "from": 19808,
+   "dur": 629,
+   "start_s": 660.28,
+   "caps": [
+    {
+     "text": "Put the two stories side by side.",
+     "from": 19822,
+     "to": 19898
+    },
+    {
+     "text": "In the rock, a wall rises across the water.",
+     "from": 19898,
+     "to": 19997
+    },
+    {
+     "text": "It holds for a season.",
+     "from": 19997,
+     "to": 20047
+    },
+    {
+     "text": "And it breaks.",
+     "from": 20047,
+     "to": 20079
+    },
+    {
+     "text": "In the myth, a wall rises across the water.",
+     "from": 20079,
+     "to": 20178
+    },
+    {
+     "text": "It holds for a while.",
+     "from": 20178,
+     "to": 20226
+    },
+    {
+     "text": "And it breaks.",
+     "from": 20226,
+     "to": 20258
+    },
+    {
+     "text": "And the second story even names the place.",
+     "from": 20258,
+     "to": 20355
+    },
+    {
+     "text": "Yoo began at Piled Stones.",
+     "from": 20355,
+     "to": 20415
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "comp": "end",
+   "chapter": null,
+   "from": 20437,
+   "dur": 471,
+   "start_s": 681.24,
+   "caps": [
+    {
+     "text": "Maybe that is chance.",
+     "from": 20451,
+     "to": 20492
+    },
+    {
+     "text": "Or maybe, four thousand years ago, somebody stood on a hill above the gorge,",
+     "from": 20492,
+     "to": 20641
+    },
+    {
+     "text": "and watched the river vanish, and the lake rise, and the wall give way.",
+     "from": 20641,
+     "to": 20781
+    },
+    {
+     "text": "And told their children the only thing that mattered.",
+     "from": 20781,
+     "to": 20885
+    }
+   ]
+  },
+  {
+   "id": "coda",
+   "comp": "coda",
+   "chapter": null,
+   "from": 20908,
+   "dur": 752,
+   "start_s": 696.92,
+   "caps": [
+    {
+     "text": "Down in Lah-jyah, a bowl of noodles stayed upside down under the mud for four thousand years.",
+     "from": 20921,
+     "to": 21099
+    },
+    {
+     "text": "A woman stayed kneeling, with her arms around a child that was not hers.",
+     "from": 21099,
+     "to": 21236
+    },
+    {
+     "text": "And up in the gorge, the pale line of the old lake is still there on the rocks,",
+     "from": 21236,
+     "to": 21387
+    },
+    {
+     "text": "if you know where to look.",
+     "from": 21387,
+     "to": 21436
+    },
+    {
+     "text": "The lesson of the story is the same in both versions.",
+     "from": 21436,
+     "to": 21537
+    },
+    {
+     "text": "Don't trust the wall.",
+     "from": 21537,
+     "to": 21578
+    },
+    {
+     "text": "Give the water somewhere to go.",
+     "from": 21578,
+     "to": 21637
+    }
+   ]
+  }
+ ]
+}
