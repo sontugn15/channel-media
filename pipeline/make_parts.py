@@ -58,7 +58,7 @@ Style: END,DejaVu Sans,48,&H0096DEFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,10
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """ + "\n".join(ev) + "\n")
     x0 = (1920 - CW) // 2
-    fc = (f"[0:v]crop={CW}:1080:{x0}:0,scale={CW*2}:2160,"
+    fc = (f"[0:v]fps=30,crop={CW}:1080:{x0}:0,scale={CW*2}:2160,"
           f"zoompan=z='if(lt(on,30),1.12-0.12*on/30,1)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x{CH}:fps=30,split[a][b];"
           "[b]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:2,eq=brightness=-0.46[bg];"
           f"[bg][a]overlay=0:{TOP}[m];[m][1:v]overlay=0:0,ass={ass},format=yuv420p[v]")
