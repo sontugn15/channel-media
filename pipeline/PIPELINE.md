@@ -73,6 +73,14 @@ content and English captions stay as they are; the Vietnamese line is added. Tra
   so burning in is the route for now.
 - Check each file before uploading: one still per minute, Vietnamese diacritics render (no boxes), loudness as in 7b.
 
+## TikTok every day (Tung, 2026-12-16)
+One TikTok post EVERY day at 19:30 Asia/Saigon (30 min after the daily YouTube Short). Each new long video gives
+2 parts (below) on D and D+1. The other days are filled from the back catalogue: older long videos not yet cut into
+parts (order: Flannan Isles, First Emperor, Roanoke, Mary Celeste, Darwin face-reading, then the classics), each cut into
+2 parts with Vietnamese subtitles (`pipeline/make_parts.py`; for Buffer's 100 MB limit use crf 26 and maxrate 1700k).
+Every run that publishes checks Buffer's TikTok queue for the next 7 days and fills any empty day. Buffer free plan
+holds at most 10 scheduled posts in total (YouTube + TikTok): never queue more than that.
+
 ## TikTok parts: 2 parts, each complete (Tung, 2026-12-14)
 The 3-part Dyatlov test felt short and cut off (part 2 was 58 s, part 3 held back the answer). From now on a long video
 goes to TikTok as **exactly 2 parts**, each **at least 2 minutes**, split near the middle at the END of a section
