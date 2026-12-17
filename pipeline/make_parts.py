@@ -9,7 +9,8 @@ import sys, json, os, subprocess
 from PIL import Image, ImageDraw, ImageFont
 src, spec, FD, outdir = sys.argv[1:5]; CW = int(sys.argv[5]) if len(sys.argv) > 5 else 1600
 S = json.load(open(spec)); N = len(S["parts"]); os.makedirs(outdir, exist_ok=True)
-CH = round(1080 * 1080 / CW); CH -= CH % 2; TOP = 420 + (1080 - CH) // 2
+CROPH = int(os.environ.get('CROP_H', '1080'))  # <1080 drops a burned-in VI line at the bottom of the 16:9 source
+CH = round(1080 * CROPH / CW); CH -= CH % 2; TOP = 420 + (1080 - CH) // 2
 W, H = 1080, 1920
 
 def ts(t):
@@ -58,13 +59,13 @@ Style: END,DejaVu Sans,48,&H0096DEFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,10
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """ + "\n".join(ev) + "\n")
     x0 = (1920 - CW) // 2
-    fc = (f"[0:v]fps=30,crop={CW}:1080:{x0}:0,scale={CW*2}:2160,"
+    fc = (f"[0:v]fps=30,crop={CW}:{CROPH}:{x0}:0,scale={CW*2}:{CROPH*2},"
           f"zoompan=z='if(lt(on,30),1.12-0.12*on/30,1)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x{CH}:fps=30,split[a][b];"
           "[b]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:2,eq=brightness=-0.46[bg];"
           f"[bg][a]overlay=0:{TOP}[m];[m][1:v]overlay=0:0,ass={ass},format=yuv420p[v]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ss}", "-to", f"{to}", "-i", src, "-loop", "1", "-i", ov,
-                    "-filter_complex", fc, "-map", "[v]", "-map", "0:a", "-shortest", "-c:v", "libx264", "-crf", "22", "-preset", "veryfast",
-                    "-maxrate", "6000k", "-bufsize", "12000k", "-c:a", "aac", "-b:a", "128k", "-ar", "48000",
+                    "-filter_complex", fc, "-map", "[v]", "-map", "0:a", "-shortest", "-c:v", "libx264", "-crf", os.environ.get("CRF", "22"), "-preset", "veryfast",
+                    "-maxrate", os.environ.get("MAXRATE", "6000k"), "-bufsize", "12000k", "-c:a", "aac", "-b:a", "128k", "-ar", "48000",
                     "-af", f"afade=t=in:st=0:d=0.05,afade=t=out:st={max(0.0, dur - 0.5):.2f}:d=0.5", "-movflags", "+faststart",
                     base + ".mp4"], check=True)
     print("done", base + ".mp4", round(dur, 1), "s")

@@ -1,49 +1,50 @@
 {
  "fps": 30,
- "total": 9074,
+ "total": 18385,
  "scenes": [
   {
-   "id": "landing",
-   "comp": "Landing",
-   "chapter": "Boxing Day",
+   "id": "flight",
+   "comp": "Flight",
+   "chapter": "The last night",
    "from": 0,
-   "dur": 579,
+   "dur": 531,
    "start_s": 0.0,
    "caps": [
     {
-     "text": "On Boxing Day, 1900,",
+     "text": "A man runs across a stone causeway in a storm.",
      "from": 14,
-     "to": 48
+     "to": 90,
+     "vi": "Một người đàn ông chạy qua con đường đá giữa cơn bão."
     },
     {
-     "text": "a lighthouse tender called the Hesperus came round the cliffs of Eilean Mor,",
-     "from": 48,
-     "to": 181
+     "text": "Behind him stands a great grey house, and in its front wall there is a crack.",
+     "from": 90,
+     "to": 218,
+     "vi": "Sau lưng anh là một ngôi nhà xám lớn, trên tường trước có một vết nứt."
     },
     {
-     "text": "a speck of rock in the Atlantic west of Scotland.",
-     "from": 181,
-     "to": 266
+     "text": "As he turns, a red moon shines straight through it.",
+     "from": 218,
+     "to": 303,
+     "vi": "Khi anh quay lại, một vầng trăng đỏ chiếu xuyên qua vết nứt."
     },
     {
-     "text": "There should have been a flag up.",
-     "from": 266,
-     "to": 323
+     "text": "The crack widens.",
+     "from": 303,
+     "to": 331,
+     "vi": "Vết nứt toác rộng ra."
     },
     {
-     "text": "There should have been three keepers waiting at the landing.",
-     "from": 323,
-     "to": 428
+     "text": "The walls rush apart.",
+     "from": 331,
+     "to": 366,
+     "vi": "Những bức tường đổ tách ra."
     },
     {
-     "text": "There was nobody.",
-     "from": 428,
-     "to": 458
-    },
-    {
-     "text": "The relief keeper, Joseph Moore, climbed the steps alone.",
-     "from": 458,
-     "to": 557
+     "text": "And the black lake at his feet closes over everything, as if the house had never been.",
+     "from": 366,
+     "to": 509,
+     "vi": "Và hồ nước đen dưới chân anh khép lại trên tất cả, như thể ngôi nhà chưa từng tồn tại."
     }
    ]
   },
@@ -51,609 +52,1495 @@
    "id": "thesis",
    "comp": "Thesis",
    "chapter": null,
-   "from": 579,
-   "dur": 496,
-   "start_s": 19.31,
+   "from": 531,
+   "dur": 602,
+   "start_s": 17.71,
    "caps": [
     {
-     "text": "You have probably heard what he found.",
-     "from": 593,
-     "to": 657
+     "text": "That is how Edgar Allan Poe ends The Fall of the House of Usher,",
+     "from": 545,
+     "to": 651,
+     "vi": "Edgar Allan Poe kết thúc truyện Sự sụp đổ của dòng họ Usher như thế,"
     },
     {
-     "text": "A meal left on the table.",
-     "from": 657,
-     "to": 699
+     "text": "and most readers leave it as a curse, or a ghost story, or a dream.",
+     "from": 651,
+     "to": 761,
+     "vi": "và đa số độc giả coi đó là một lời nguyền, một truyện ma, hay một giấc mơ."
     },
     {
-     "text": "A chair knocked over.",
-     "from": 699,
-     "to": 734
+     "text": "But Poe left the answer in plain sight, on the second page.",
+     "from": 761,
+     "to": 859,
+     "vi": "Nhưng Poe đã để lời giải ngay trước mắt, ở trang thứ hai."
     },
     {
-     "text": "A logbook full of fear and prayer.",
-     "from": 734,
-     "to": 792
+     "text": "The house did not fall because of anything supernatural.",
+     "from": 859,
+     "to": 951,
+     "vi": "Ngôi nhà không sụp vì điều gì siêu nhiên."
     },
     {
-     "text": "Here is the strange part.",
-     "from": 792,
-     "to": 834
+     "text": "It fell the way real houses fall.",
+     "from": 951,
+     "to": 1006,
+     "vi": "Nó sụp đúng như nhà thật vẫn sụp."
     },
     {
-     "text": "None of those things were there.",
-     "from": 834,
-     "to": 888
-    },
-    {
-     "text": "They were written in later.",
-     "from": 888,
-     "to": 933
-    },
-    {
-     "text": "And what Moore really found is less eerie, and it points to one answer.",
-     "from": 933,
-     "to": 1053
+     "text": "And the woman who came back from the tomb had never died at all.",
+     "from": 1006,
+     "to": 1111,
+     "vi": "Và người phụ nữ trở về từ hầm mộ chưa hề chết."
     }
    ]
   },
   {
-   "id": "rock",
-   "comp": "Rock",
-   "chapter": "The rock",
-   "from": 1076,
-   "dur": 670,
-   "start_s": 35.85,
+   "id": "poe",
+   "comp": "Desk1839",
+   "chapter": "The writer",
+   "from": 1134,
+   "dur": 587,
+   "start_s": 37.79,
    "caps": [
     {
-     "text": "The Flannan Isles lie about twenty miles west of the Isle of Lewis.",
-     "from": 1089,
-     "to": 1209
+     "text": "Poe published the story in September 1839,",
+     "from": 1147,
+     "to": 1226,
+     "vi": "Poe đăng truyện này vào tháng 9 năm 1839,"
     },
     {
-     "text": "The light on the largest island had been burning for barely a year.",
-     "from": 1209,
-     "to": 1330
+     "text": "in Burton's Gentleman's Magazine in Philadelphia, where he was working as an editor.",
+     "from": 1226,
+     "to": 1384,
+     "vi": "trên tạp chí Burton's Gentleman's Magazine ở Philadelphia, nơi ông làm biên tập."
     },
     {
-     "text": "Three men kept it.",
-     "from": 1330,
-     "to": 1362
+     "text": "He was thirty.",
+     "from": 1384,
+     "to": 1411,
+     "vi": "Khi ấy ông ba mươi tuổi."
     },
     {
-     "text": "James Ducat, the principal keeper.",
-     "from": 1362,
-     "to": 1423
+     "text": "He was poor,",
+     "from": 1411,
+     "to": 1433,
+     "vi": "Ông nghèo,"
     },
     {
-     "text": "Thomas Marshall, his assistant.",
-     "from": 1423,
-     "to": 1479
+     "text": "and he was fascinated by two things that fill this story: the way a mind can break,",
+     "from": 1433,
+     "to": 1589,
+     "vi": "và ông bị cuốn hút bởi hai điều có khắp truyện này: tâm trí có thể vỡ vụn ra sao,"
     },
     {
-     "text": "And Donald McArthur, an occasional keeper, filling in for a man on sick leave.",
-     "from": 1479,
-     "to": 1619
-    },
-    {
-     "text": "A fourth keeper, Moore, rotated on and off from the shore.",
-     "from": 1619,
-     "to": 1723
+     "text": "and the way the body can fool the people standing over it.",
+     "from": 1589,
+     "to": 1698,
+     "vi": "và cơ thể có thể đánh lừa những người đứng bên nó thế nào."
     }
    ]
   },
   {
-   "id": "dark",
-   "comp": "Dark",
+   "id": "ride",
+   "comp": "Ride",
+   "chapter": "The house",
+   "from": 1721,
+   "dur": 529,
+   "start_s": 57.36,
+   "caps": [
+    {
+     "text": "The story is told by a man we never learn the name of.",
+     "from": 1734,
+     "to": 1825,
+     "vi": "Người kể chuyện là một người đàn ông không bao giờ được nêu tên."
+    },
+    {
+     "text": "He rides alone through a strangely dreary country on a dull autumn day, the clouds hanging low.",
+     "from": 1825,
+     "to": 1985,
+     "vi": "Ông cưỡi ngựa một mình qua vùng đất ảm đạm lạ lùng, vào một ngày thu u ám, mây sà thấp."
+    },
+    {
+     "text": "He has had a letter from a boyhood friend, Roderick Usher, begging him to come.",
+     "from": 1985,
+     "to": 2118,
+     "vi": "Ông nhận thư của một người bạn thời thơ ấu, Roderick Usher, khẩn khoản mời ông đến."
+    },
+    {
+     "text": "The letter speaks of illness, and of a mind that is coming apart.",
+     "from": 2118,
+     "to": 2227,
+     "vi": "Lá thư nói về bệnh tật, và về một tâm trí đang rã rời."
+    }
+   ]
+  },
+  {
+   "id": "first",
+   "comp": "FirstSight",
    "chapter": null,
-   "from": 1745,
-   "dur": 469,
-   "start_s": 58.17,
+   "from": 2250,
+   "dur": 586,
+   "start_s": 74.99,
    "caps": [
     {
-     "text": "Around midnight on the fifteenth of December,",
-     "from": 1759,
-     "to": 1836
+     "text": "At dusk he sees the house.",
+     "from": 2263,
+     "to": 2308,
+     "vi": "Lúc chạng vạng, ông nhìn thấy ngôi nhà."
     },
     {
-     "text": "a steamer passing the islands saw no light at all.",
-     "from": 1836,
-     "to": 1923
+     "text": "Bleak walls.",
+     "from": 2308,
+     "to": 2329,
+     "vi": "Tường trơ trụi."
     },
     {
-     "text": "The report was never passed on to the lighthouse board.",
-     "from": 1923,
-     "to": 2018
+     "text": "Windows like empty eyes.",
+     "from": 2329,
+     "to": 2371,
+     "vi": "Cửa sổ như những hốc mắt trống."
     },
     {
-     "text": "Then the weather closed in, and the relief boat could not land for days.",
-     "from": 2018,
-     "to": 2142
+     "text": "A few rank reeds, and the white trunks of dead trees.",
+     "from": 2371,
+     "to": 2463,
+     "vi": "Vài bụi lau sậy, và những thân cây chết trắng bệch."
     },
     {
-     "text": "For eleven days, nobody knew.",
-     "from": 2142,
-     "to": 2192
+     "text": "He feels a gloom he cannot explain.",
+     "from": 2463,
+     "to": 2524,
+     "vi": "Ông thấy một nỗi u buồn không giải thích được."
+    },
+    {
+     "text": "So he tries an experiment.",
+     "from": 2524,
+     "to": 2569,
+     "vi": "Nên ông thử một việc."
+    },
+    {
+     "text": "He rides to the edge of the lake beside the house and looks down at its reflection,",
+     "from": 2569,
+     "to": 2713,
+     "vi": "Ông cưỡi ngựa ra mép hồ cạnh nhà và nhìn xuống bóng phản chiếu,"
+    },
+    {
+     "text": "hoping a different view will feel less sad.",
+     "from": 2713,
+     "to": 2787,
+     "vi": "mong một góc nhìn khác sẽ bớt buồn hơn."
+    },
+    {
+     "text": "It feels worse.",
+     "from": 2787,
+     "to": 2814,
+     "vi": "Nhưng còn tệ hơn."
     }
    ]
   },
   {
-   "id": "house",
-   "comp": "House",
-   "chapter": "The empty house",
-   "from": 2214,
-   "dur": 461,
-   "start_s": 73.81,
-   "caps": [
-    {
-     "text": "Moore went in.",
-     "from": 2228,
-     "to": 2252
-    },
-    {
-     "text": "The clock had stopped.",
-     "from": 2252,
-     "to": 2291
-    },
-    {
-     "text": "In the kitchen, he wrote, quote,",
-     "from": 2291,
-     "to": 2347
-    },
-    {
-     "text": "I looked at the fireplace and saw that the fire was not lighted for some days.",
-     "from": 2347,
-     "to": 2483
-    },
-    {
-     "text": "The beds were empty.",
-     "from": 2483,
-     "to": 2518
-    },
-    {
-     "text": "The lamp upstairs was cleaned, trimmed, and ready for the night it never got.",
-     "from": 2518,
-     "to": 2653
-    }
-   ]
-  },
-  {
-   "id": "kitchen",
-   "comp": "Kitchen",
+   "id": "family",
+   "comp": "Family",
    "chapter": null,
-   "from": 2675,
-   "dur": 378,
-   "start_s": 89.18,
+   "from": 2836,
+   "dur": 540,
+   "start_s": 94.53,
    "caps": [
     {
-     "text": "And the kitchen was clean.",
-     "from": 2689,
-     "to": 2734
+     "text": "The narrator tells us that the local peasants call the place the House of Usher,",
+     "from": 2850,
+     "to": 2980,
+     "vi": "Người kể nói dân quanh vùng gọi nơi này là Nhà Usher,"
     },
     {
-     "text": "The pots and dishes had been washed.",
-     "from": 2734,
-     "to": 2797
+     "text": "a name that seemed to include, in their minds, quote,",
+     "from": 2980,
+     "to": 3067,
+     "vi": "một cái tên mà trong đầu họ dường như bao gồm, nguyên văn,"
     },
     {
-     "text": "That small, dull fact matters, because it tells us the men finished a meal, tidied up,",
-     "from": 2797,
-     "to": 2946
-    },
-    {
-     "text": "and went out.",
-     "from": 2946,
-     "to": 2969
-    },
-    {
-     "text": "Nobody left in the middle of dinner.",
-     "from": 2969,
-     "to": 3031
-    }
-   ]
-  },
-  {
-   "id": "poem",
-   "comp": "Poem",
-   "chapter": "The poem",
-   "from": 3054,
-   "dur": 643,
-   "start_s": 101.79,
-   "caps": [
-    {
-     "text": "So where does the abandoned dinner come from?",
+     "text": "both the family and the family mansion.",
      "from": 3067,
-     "to": 3155
+     "to": 3131,
+     "vi": "cả dòng họ lẫn dinh thự của dòng họ."
     },
     {
-     "text": "From a poem.",
-     "from": 3155,
-     "to": 3178
+     "text": "Remember that.",
+     "from": 3131,
+     "to": 3154,
+     "vi": "Hãy nhớ điều đó."
     },
     {
-     "text": "In June 1911, The Spectator printed Flannan Isle, by Wilfrid Wilson Gibson.",
-     "from": 3178,
-     "to": 3324
+     "text": "The whole story is built on that double meaning.",
+     "from": 3154,
+     "to": 3233,
+     "vi": "Cả câu chuyện dựng trên nghĩa kép ấy."
     },
     {
-     "text": "His searchers find a table spread for dinner, meat and cheese and bread, all untouched,",
-     "from": 3324,
-     "to": 3493
-    },
-    {
-     "text": "and at the table-head a chair, lay tumbled on the floor.",
-     "from": 3493,
-     "to": 3602
-    },
-    {
-     "text": "It is a fine poem.",
-     "from": 3602,
-     "to": 3637
-    },
-    {
-     "text": "It is not a report.",
-     "from": 3637,
-     "to": 3674
+     "text": "One house, one family, both very old, and both down to their last members.",
+     "from": 3233,
+     "to": 3354,
+     "vi": "Một ngôi nhà, một dòng họ, đều rất cổ, và đều chỉ còn những người cuối cùng."
     }
    ]
   },
   {
-   "id": "log",
-   "comp": "Log",
-   "chapter": "The log",
-   "from": 3696,
-   "dur": 963,
-   "start_s": 123.22,
+   "id": "inspect",
+   "comp": "Inspect",
+   "chapter": "The clue",
+   "from": 3376,
+   "dur": 453,
+   "start_s": 112.54,
    "caps": [
     {
-     "text": "The logbook is worse.",
-     "from": 3710,
-     "to": 3754
+     "text": "Now comes the part most readers skim.",
+     "from": 3390,
+     "to": 3454,
+     "vi": "Giờ đến đoạn mà đa số người đọc lướt qua."
     },
     {
-     "text": "In 1965, an American book on sea mysteries printed dramatic log entries.",
-     "from": 3754,
-     "to": 3903
+     "text": "Before he goes inside, the narrator looks at the building closely, almost like a surveyor.",
+     "from": 3454,
+     "to": 3611,
+     "vi": "Trước khi vào trong, người kể nhìn kỹ tòa nhà, gần như một người khảo sát công trình."
     },
     {
-     "text": "A terrible storm.",
-     "from": 3903,
-     "to": 3938
+     "text": "The stone is badly stained with age.",
+     "from": 3611,
+     "to": 3673,
+     "vi": "Đá bị ố bẩn nặng vì năm tháng."
     },
     {
-     "text": "McArthur weeping.",
-     "from": 3938,
-     "to": 3973
+     "text": "Tiny fungi hang from the eaves in a fine tangled web.",
+     "from": 3673,
+     "to": 3765,
+     "vi": "Những cây nấm nhỏ li ti rủ xuống từ mái hiên như một tấm mạng rối."
     },
     {
-     "text": "The keepers praying.",
-     "from": 3973,
-     "to": 4015
-    },
-    {
-     "text": "A last line about God watching over all.",
-     "from": 4015,
-     "to": 4098
-    },
-    {
-     "text": "The writer Mike Dash traced them to a 1929 magazine story signed by an author who,",
-     "from": 4098,
-     "to": 4268
-    },
-    {
-     "text": "it seems, never existed.",
-     "from": 4268,
-     "to": 4318
-    },
-    {
-     "text": "The real log stopped on the thirteenth of December,",
-     "from": 4318,
-     "to": 4424
-    },
-    {
-     "text": "with weather notes chalked on a slate until nine in the morning of the fifteenth.",
-     "from": 4424,
-     "to": 4592
-    },
-    {
-     "text": "Readings, not prayers.",
-     "from": 4592,
-     "to": 4637
+     "text": "And then he writes this.",
+     "from": 3765,
+     "to": 3807,
+     "vi": "Rồi ông viết thế này."
     }
    ]
   },
   {
-   "id": "coat",
-   "comp": "CoatScene",
-   "chapter": "The coat",
-   "from": 4660,
-   "dur": 629,
-   "start_s": 155.32,
-   "caps": [
-    {
-     "text": "So strip the poem and the magazine away.",
-     "from": 4673,
-     "to": 4747
-    },
-    {
-     "text": "What is left?",
-     "from": 4747,
-     "to": 4770
-    },
-    {
-     "text": "Pegs by the door.",
-     "from": 4770,
-     "to": 4802
-    },
-    {
-     "text": "Two sets of oilskins were gone.",
-     "from": 4802,
-     "to": 4858
-    },
-    {
-     "text": "One coat was still hanging there.",
-     "from": 4858,
-     "to": 4919
-    },
-    {
-     "text": "Moore saw it at once.",
-     "from": 4919,
-     "to": 4958
-    },
-    {
-     "text": "Donald McArthur has his wearing coat left behind him, he wrote, which shows,",
-     "from": 4958,
-     "to": 5097
-    },
-    {
-     "text": "as far as I know, that he went out in shirt sleeves.",
-     "from": 5097,
-     "to": 5192
-    },
-    {
-     "text": "In a December gale, on an Atlantic rock.",
-     "from": 5192,
-     "to": 5266
-    }
-   ]
-  },
-  {
-   "id": "west",
-   "comp": "West",
-   "chapter": "The west landing",
-   "from": 5288,
-   "dur": 746,
-   "start_s": 176.28,
-   "caps": [
-    {
-     "text": "Superintendent Robert Muirhead reached the island three days later.",
-     "from": 5302,
-     "to": 5422
-    },
-    {
-     "text": "At the west landing he found iron railings twisted out of shape.",
-     "from": 5422,
-     "to": 5536
-    },
-    {
-     "text": "A large block of stone, weighing upwards of twenty hundredweight,",
-     "from": 5536,
-     "to": 5653
-    },
-    {
-     "text": "had been dislodged from its position higher up.",
-     "from": 5653,
-     "to": 5737
-    },
-    {
-     "text": "A life buoy had vanished.",
-     "from": 5737,
-     "to": 5781
-    },
-    {
-     "text": "And a box kept even at this great height, a hundred and ten feet above sea level,",
-     "from": 5781,
-     "to": 5926
-    },
-    {
-     "text": "had been broken open, its contents strewn about.",
-     "from": 5926,
-     "to": 6012
-    }
-   ]
-  },
-  {
-   "id": "time",
-   "comp": "Time",
+   "id": "masonry",
+   "comp": "Masonry",
    "chapter": null,
-   "from": 6035,
-   "dur": 444,
-   "start_s": 201.16,
+   "from": 3830,
+   "dur": 506,
+   "start_s": 127.65,
    "caps": [
     {
-     "text": "From the slate, the clean kitchen and the lamp, Muirhead fixed the time.",
-     "from": 6048,
-     "to": 6167
+     "text": "No portion of the masonry had fallen; and there appeared to be a wild inconsistency between its still perfect adaptation of parts,",
+     "from": 3843,
+     "to": 4068,
+     "vi": "\"Không phần nào của khối xây bị đổ; nhưng có một sự mâu thuẫn kỳ lạ giữa các bộ phận vẫn khớp hoàn hảo,"
     },
     {
-     "text": "He wrote that the men had been on duty up till dinner time on Saturday the fifteenth of December.",
-     "from": 6167,
-     "to": 6326
+     "text": "and the crumbling condition of the individual stones.",
+     "from": 4068,
+     "to": 4159,
+     "vi": "và tình trạng mục rữa của từng viên đá.\""
     },
     {
-     "text": "They vanished in the afternoon, in daylight, before the lamp was due to be lit.",
-     "from": 6326,
-     "to": 6456
+     "text": "In other words, the shape of the house is still perfect.",
+     "from": 4159,
+     "to": 4256,
+     "vi": "Nói cách khác, hình khối ngôi nhà vẫn hoàn hảo."
+    },
+    {
+     "text": "But every stone in it is rotting.",
+     "from": 4256,
+     "to": 4313,
+     "vi": "Nhưng từng viên đá đều đang mục."
     }
    ]
   },
   {
-   "id": "sea",
-   "comp": "Sea",
+   "id": "fissure",
+   "comp": "Fissure",
+   "chapter": null,
+   "from": 4335,
+   "dur": 489,
+   "start_s": 144.51,
+   "caps": [
+    {
+     "text": "And one sentence later: a barely perceptible fissure, which,",
+     "from": 4349,
+     "to": 4453,
+     "vi": "Và ngay câu sau: \"một vết nứt khó nhận ra,"
+    },
+    {
+     "text": "extending from the roof of the building in front,",
+     "from": 4453,
+     "to": 4539,
+     "vi": "chạy từ mái của mặt tiền,"
+    },
+    {
+     "text": "made its way down the wall in a zigzag direction,",
+     "from": 4539,
+     "to": 4624,
+     "vi": "men xuống bức tường theo đường zíc zắc,"
+    },
+    {
+     "text": "until it became lost in the sullen waters of the tarn.",
+     "from": 4624,
+     "to": 4718,
+     "vi": "cho tới khi mất hút trong làn nước u ám của hồ.\""
+    },
+    {
+     "text": "A crack, from the roof to the water.",
+     "from": 4718,
+     "to": 4781,
+     "vi": "Một vết nứt, từ mái xuống tận mặt nước."
+    },
+    {
+     "text": "On page two.",
+     "from": 4781,
+     "to": 4802,
+     "vi": "Ngay ở trang hai."
+    }
+   ]
+  },
+  {
+   "id": "roderick",
+   "comp": "Roderick1",
+   "chapter": "The twins",
+   "from": 4824,
+   "dur": 576,
+   "start_s": 160.82,
+   "caps": [
+    {
+     "text": "Inside, the narrator barely recognises his friend.",
+     "from": 4838,
+     "to": 4929,
+     "vi": "Vào trong, người kể khó nhận ra bạn mình."
+    },
+    {
+     "text": "Roderick is pale as paper, with huge bright eyes.",
+     "from": 4929,
+     "to": 5018,
+     "vi": "Roderick trắng bệch như giấy, với đôi mắt to sáng rực."
+    },
+    {
+     "text": "He says his senses have become unbearably sharp.",
+     "from": 5018,
+     "to": 5106,
+     "vi": "Anh nói các giác quan của mình nhạy đến mức không chịu nổi."
+    },
+    {
+     "text": "He can only eat the blandest food.",
+     "from": 5106,
+     "to": 5168,
+     "vi": "Anh chỉ ăn được thức ăn nhạt nhất."
+    },
+    {
+     "text": "Most light hurts him.",
+     "from": 5168,
+     "to": 5206,
+     "vi": "Hầu hết ánh sáng làm anh đau."
+    },
+    {
+     "text": "Most sounds torment him.",
+     "from": 5206,
+     "to": 5250,
+     "vi": "Hầu hết âm thanh hành hạ anh."
+    },
+    {
+     "text": "He says he has no horror of danger itself, only of its effect: terror.",
+     "from": 5250,
+     "to": 5377,
+     "vi": "Anh nói mình không sợ hiểm nguy, chỉ sợ hậu quả của nó: nỗi kinh hoàng."
+    }
+   ]
+  },
+  {
+   "id": "madeline",
+   "comp": "Madeline1",
+   "chapter": null,
+   "from": 5400,
+   "dur": 567,
+   "start_s": 180.0,
+   "caps": [
+    {
+     "text": "Then a woman passes slowly through a far part of the room, without seeing them.",
+     "from": 5414,
+     "to": 5550,
+     "vi": "Rồi một người phụ nữ chậm rãi đi qua cuối phòng, không nhìn thấy họ."
+    },
+    {
+     "text": "It is Roderick's sister, the lady Madeline.",
+     "from": 5550,
+     "to": 5625,
+     "vi": "Đó là em gái Roderick, tiểu thư Madeline."
+    },
+    {
+     "text": "Her doctors are baffled.",
+     "from": 5625,
+     "to": 5667,
+     "vi": "Các bác sĩ của cô đều bó tay."
+    },
+    {
+     "text": "Poe gives her illness in exact words: a settled apathy, a gradual wasting away,",
+     "from": 5667,
+     "to": 5804,
+     "vi": "Poe mô tả bệnh của cô thật chính xác: thờ ơ triền miên, gầy mòn dần,"
+    },
+    {
+     "text": "and frequent although transient affections of a partially cataleptical character.",
+     "from": 5804,
+     "to": 5944,
+     "vi": "và những cơn thường xuyên nhưng ngắn, mang tính chất như chứng cứng người (catalepsy)."
+    }
+   ]
+  },
+  {
+   "id": "catalepsy",
+   "comp": "Catalepsy",
+   "chapter": null,
+   "from": 5967,
+   "dur": 600,
+   "start_s": 198.89,
+   "caps": [
+    {
+     "text": "Catalepsy was a real diagnosis in Poe's time.",
+     "from": 5980,
+     "to": 6058,
+     "vi": "Chứng cứng người là một chẩn đoán có thật thời Poe."
+    },
+    {
+     "text": "The body goes rigid and still.",
+     "from": 6058,
+     "to": 6110,
+     "vi": "Cơ thể cứng đờ và bất động."
+    },
+    {
+     "text": "The breathing can become so faint that a person seems to be dead.",
+     "from": 6110,
+     "to": 6222,
+     "vi": "Hơi thở có thể yếu đến mức người đó trông như đã chết."
+    },
+    {
+     "text": "Nineteenth century readers knew exactly what that word meant, and what it could lead to.",
+     "from": 6222,
+     "to": 6374,
+     "vi": "Độc giả thế kỷ 19 biết rõ từ đó nghĩa là gì, và nó có thể dẫn tới đâu."
+    },
+    {
+     "text": "That evening, Madeline takes to her bed.",
+     "from": 6374,
+     "to": 6444,
+     "vi": "Tối hôm ấy, Madeline nằm liệt giường."
+    },
+    {
+     "text": "The narrator does not see her alive again.",
+     "from": 6444,
+     "to": 6516,
+     "vi": "Người kể không còn thấy cô sống nữa."
+    },
+    {
+     "text": "Or so he thinks.",
+     "from": 6516,
+     "to": 6544,
+     "vi": "Hoặc ông tưởng vậy."
+    }
+   ]
+  },
+  {
+   "id": "weeks",
+   "comp": "Study",
+   "chapter": "The weeks",
+   "from": 6566,
+   "dur": 600,
+   "start_s": 218.88,
+   "caps": [
+    {
+     "text": "For days the two men paint, read and play music together.",
+     "from": 6580,
+     "to": 6676,
+     "vi": "Nhiều ngày liền hai người vẽ, đọc sách và chơi nhạc cùng nhau."
+    },
+    {
+     "text": "Roderick improvises wild songs on the guitar.",
+     "from": 6676,
+     "to": 6752,
+     "vi": "Roderick ứng tác những bài hát kỳ lạ trên cây đàn guitar."
+    },
+    {
+     "text": "One of them is a poem called The Haunted Palace, about a bright palace in a green valley,",
+     "from": 6752,
+     "to": 6902,
+     "vi": "Một bài là bài thơ Cung điện bị ám, về một cung điện rực rỡ trong thung lũng xanh,"
+    },
+    {
+     "text": "where evil things come and the light goes out.",
+     "from": 6902,
+     "to": 6979,
+     "vi": "nơi những thứ tà ác kéo đến và ánh sáng tắt dần."
+    },
+    {
+     "text": "The narrator understands it at once.",
+     "from": 6979,
+     "to": 7040,
+     "vi": "Người kể hiểu ngay."
+    },
+    {
+     "text": "The palace is Roderick's own mind, and he knows it is falling.",
+     "from": 7040,
+     "to": 7144,
+     "vi": "Cung điện chính là tâm trí Roderick, và anh biết nó đang sụp đổ."
+    }
+   ]
+  },
+  {
+   "id": "stones",
+   "comp": "Stones",
+   "chapter": null,
+   "from": 7167,
+   "dur": 592,
+   "start_s": 238.9,
+   "caps": [
+    {
+     "text": "Roderick also has a theory.",
+     "from": 7180,
+     "to": 7224,
+     "vi": "Roderick còn có một giả thuyết."
+    },
+    {
+     "text": "He believes that the grey stones of the house are alive.",
+     "from": 7224,
+     "to": 7313,
+     "vi": "Anh tin những viên đá xám của ngôi nhà là vật sống."
+    },
+    {
+     "text": "Not by magic, but because of how they are arranged, the fungi growing over them,",
+     "from": 7313,
+     "to": 7441,
+     "vi": "Không phải nhờ phép thuật, mà vì cách chúng được xếp đặt, lớp nấm phủ trên chúng,"
+    },
+    {
+     "text": "the dead trees around them, and their reflection in the still water of the lake.",
+     "from": 7441,
+     "to": 7569,
+     "vi": "những cây chết quanh chúng, và bóng của chúng in trên mặt hồ tĩnh lặng."
+    },
+    {
+     "text": "He believes the house has made an atmosphere of its own,",
+     "from": 7569,
+     "to": 7659,
+     "vi": "Anh tin ngôi nhà đã tạo ra một bầu không khí riêng,"
+    },
+    {
+     "text": "and that it has shaped his family for centuries.",
+     "from": 7659,
+     "to": 7736,
+     "vi": "và nó đã nhào nặn dòng họ anh suốt nhiều thế kỷ."
+    }
+   ]
+  },
+  {
+   "id": "death",
+   "comp": "Death",
+   "chapter": "The vault",
+   "from": 7758,
+   "dur": 511,
+   "start_s": 258.61,
+   "caps": [
+    {
+     "text": "Then one evening Roderick says, abruptly, that Madeline is dead.",
+     "from": 7772,
+     "to": 7878,
+     "vi": "Rồi một tối, Roderick đột ngột báo rằng Madeline đã chết."
+    },
+    {
+     "text": "He will not bury her yet.",
+     "from": 7878,
+     "to": 7920,
+     "vi": "Anh chưa chôn cô ngay."
+    },
+    {
+     "text": "He wants to keep her body for two weeks in a vault inside the walls of the house.",
+     "from": 7920,
+     "to": 8054,
+     "vi": "Anh muốn giữ thi thể cô hai tuần trong một hầm ngay trong tường nhà."
+    },
+    {
+     "text": "His reason: her doctors were too curious about her strange illness,",
+     "from": 8054,
+     "to": 8165,
+     "vi": "Lý do: các bác sĩ quá tò mò về căn bệnh lạ của cô,"
+    },
+    {
+     "text": "and the family graveyard is far away and exposed.",
+     "from": 8165,
+     "to": 8247,
+     "vi": "và nghĩa trang dòng họ thì xa xôi, trống trải."
+    }
+   ]
+  },
+  {
+   "id": "vault",
+   "comp": "Vault",
+   "chapter": null,
+   "from": 8269,
+   "dur": 567,
+   "start_s": 275.64,
+   "caps": [
+    {
+     "text": "The two men carry the coffin down.",
+     "from": 8283,
+     "to": 8339,
+     "vi": "Hai người khiêng quan tài xuống."
+    },
+    {
+     "text": "The vault is small, damp and lightless, deep underground,",
+     "from": 8339,
+     "to": 8434,
+     "vi": "Căn hầm nhỏ, ẩm và tối om, nằm sâu dưới đất,"
+    },
+    {
+     "text": "right beneath the narrator's own bedroom.",
+     "from": 8434,
+     "to": 8503,
+     "vi": "ngay bên dưới phòng ngủ của người kể."
+    },
+    {
+     "text": "Long ago it was a dungeon.",
+     "from": 8503,
+     "to": 8546,
+     "vi": "Xưa kia nó là ngục tối."
+    },
+    {
+     "text": "Later it stored gunpowder,",
+     "from": 8546,
+     "to": 8589,
+     "vi": "Về sau nó chứa thuốc súng,"
+    },
+    {
+     "text": "so its floor and the long archway leading to it are sheathed with copper,",
+     "from": 8589,
+     "to": 8711,
+     "vi": "nên sàn và hành lang vòm dẫn tới đó được bọc đồng,"
+    },
+    {
+     "text": "and the door is massive iron.",
+     "from": 8711,
+     "to": 8759,
+     "vi": "còn cửa là sắt đặc."
+    },
+    {
+     "text": "When it moves, the hinges scream.",
+     "from": 8759,
+     "to": 8814,
+     "vi": "Mỗi khi cửa chuyển động, bản lề rít lên."
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "comp": "CoffinScene",
+   "chapter": null,
+   "from": 8836,
+   "dur": 493,
+   "start_s": 294.55,
+   "caps": [
+    {
+     "text": "Before they close the lid, they look at her face.",
+     "from": 8850,
+     "to": 8929,
+     "vi": "Trước khi đóng nắp, họ nhìn mặt cô."
+    },
+    {
+     "text": "Only now does the narrator learn that Madeline and Roderick were twins.",
+     "from": 8929,
+     "to": 9044,
+     "vi": "Đến lúc này người kể mới biết Madeline và Roderick là anh em sinh đôi."
+    },
+    {
+     "text": "And he notices something he does not understand.",
+     "from": 9044,
+     "to": 9121,
+     "vi": "Và ông thấy một điều ông không hiểu."
+    },
+    {
+     "text": "On her cheeks there is a faint blush.",
+     "from": 9121,
+     "to": 9181,
+     "vi": "Trên má cô có một chút ửng hồng."
+    },
+    {
+     "text": "On her lips, a lingering smile.",
+     "from": 9181,
+     "to": 9231,
+     "vi": "Trên môi, một nụ cười còn vương lại."
+    },
+    {
+     "text": "They screw the lid down and lock the iron door.",
+     "from": 9231,
+     "to": 9307,
+     "vi": "Họ vặn chặt nắp và khóa cánh cửa sắt."
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "comp": "Listen",
+   "chapter": "Seven days",
+   "from": 9329,
+   "dur": 510,
+   "start_s": 310.98,
+   "caps": [
+    {
+     "text": "Over the next days Roderick changes.",
+     "from": 9343,
+     "to": 9403,
+     "vi": "Những ngày sau, Roderick thay đổi."
+    },
+    {
+     "text": "He wanders from room to room.",
+     "from": 9403,
+     "to": 9452,
+     "vi": "Anh đi lang thang từ phòng này sang phòng khác."
+    },
+    {
+     "text": "His voice shakes.",
+     "from": 9452,
+     "to": 9480,
+     "vi": "Giọng anh run rẩy."
+    },
+    {
+     "text": "He stares into empty space for hours, as if he is listening for some sound.",
+     "from": 9480,
+     "to": 9606,
+     "vi": "Anh nhìn vào khoảng không hàng giờ, như đang nghe ngóng một âm thanh nào đó."
+    },
+    {
+     "text": "The narrator feels the fear creeping into himself.",
+     "from": 9606,
+     "to": 9690,
+     "vi": "Người kể thấy nỗi sợ len vào chính mình."
+    },
+    {
+     "text": "And on the seventh or eighth night after the burial, he cannot sleep at all.",
+     "from": 9690,
+     "to": 9817,
+     "vi": "Và vào đêm thứ bảy hay thứ tám sau khi đặt cô xuống hầm, ông không sao ngủ được."
+    }
+   ]
+  },
+  {
+   "id": "storm",
+   "comp": "Storm",
+   "chapter": null,
+   "from": 9840,
+   "dur": 528,
+   "start_s": 327.99,
+   "caps": [
+    {
+     "text": "A storm rises.",
+     "from": 9853,
+     "to": 9877,
+     "vi": "Một cơn bão nổi lên."
+    },
+    {
+     "text": "Roderick comes to his door with a lamp, strangely excited, and throws open the window.",
+     "from": 9877,
+     "to": 10021,
+     "vi": "Roderick cầm đèn đến cửa phòng ông, phấn khích lạ thường, rồi mở toang cửa sổ."
+    },
+    {
+     "text": "The clouds race and collide close above the house, but there is no moon and no lightning.",
+     "from": 10021,
+     "to": 10171,
+     "vi": "Mây cuộn và va vào nhau sát trên mái nhà, nhưng không có trăng, không có chớp."
+    },
+    {
+     "text": "Instead the clouds and the ground glow,",
+     "from": 10171,
+     "to": 10236,
+     "vi": "Thay vào đó, mây và mặt đất phát sáng,"
+    },
+    {
+     "text": "lit by a faint light that hangs around the mansion like a shroud.",
+     "from": 10236,
+     "to": 10345,
+     "vi": "dưới một thứ ánh sáng mờ bao quanh dinh thự như tấm vải liệm."
+    }
+   ]
+  },
+  {
+   "id": "miasma",
+   "comp": "Window",
+   "chapter": null,
+   "from": 10368,
+   "dur": 639,
+   "start_s": 345.59,
+   "caps": [
+    {
+     "text": "And here the narrator does something important.",
+     "from": 10381,
+     "to": 10463,
+     "vi": "Và ở đây người kể làm một việc quan trọng."
+    },
+    {
+     "text": "He explains it.",
+     "from": 10463,
+     "to": 10489,
+     "vi": "Ông giải thích nó."
+    },
+    {
+     "text": "He tells Roderick these appearances are merely electrical phenomena not uncommon,",
+     "from": 10489,
+     "to": 10630,
+     "vi": "Ông bảo Roderick những hiện tượng ấy \"chỉ là hiện tượng điện không hiếm gặp,"
+    },
+    {
+     "text": "or it may be that they have their ghastly origin in the rank miasma of the tarn.",
+     "from": 10630,
+     "to": 10769,
+     "vi": "hoặc có lẽ chúng bắt nguồn ghê rợn từ hơi độc hôi thối của hồ.\""
+    },
+    {
+     "text": "A glow over stagnant water.",
+     "from": 10769,
+     "to": 10816,
+     "vi": "Một quầng sáng trên mặt nước tù đọng."
+    },
+    {
+     "text": "People reported such lights over marshes for centuries,",
+     "from": 10816,
+     "to": 10911,
+     "vi": "Người ta kể về những ánh sáng như thế trên đầm lầy suốt nhiều thế kỷ,"
+    },
+    {
+     "text": "and gave them names like will o' the wisp.",
+     "from": 10911,
+     "to": 10984,
+     "vi": "và đặt cho chúng những cái tên như ma trơi."
+    }
+   ]
+  },
+  {
+   "id": "trist",
+   "comp": "Reading",
+   "chapter": "The sounds",
+   "from": 11007,
+   "dur": 622,
+   "start_s": 366.89,
+   "caps": [
+    {
+     "text": "To calm his friend, the narrator reads aloud from an old romance, the Mad Trist.",
+     "from": 11020,
+     "to": 11149,
+     "vi": "Để trấn an bạn, người kể đọc to một truyện cổ, Mad Trist."
+    },
+    {
+     "text": "In the story a knight breaks down a door.",
+     "from": 11149,
+     "to": 11215,
+     "vi": "Trong truyện, một hiệp sĩ phá cửa."
+    },
+    {
+     "text": "At that moment, from somewhere deep in the house, comes a cracking and ripping sound.",
+     "from": 11215,
+     "to": 11351,
+     "vi": "Đúng lúc ấy, từ đâu đó sâu trong nhà, vang lên tiếng nứt toác, xé rách."
+    },
+    {
+     "text": "The knight kills a dragon that shrieks.",
+     "from": 11351,
+     "to": 11414,
+     "vi": "Hiệp sĩ giết một con rồng đang rít lên."
+    },
+    {
+     "text": "Far away, something screams.",
+     "from": 11414,
+     "to": 11459,
+     "vi": "Ở xa, có gì đó thét lên."
+    },
+    {
+     "text": "The knight's shield falls ringing to the floor.",
+     "from": 11459,
+     "to": 11534,
+     "vi": "Tấm khiên của hiệp sĩ rơi xuống sàn kêu vang."
+    },
+    {
+     "text": "And from below comes a heavy, metallic clang.",
+     "from": 11534,
+     "to": 11606,
+     "vi": "Và từ bên dưới vọng lên một tiếng kim loại nặng nề."
+    }
+   ]
+  },
+  {
+   "id": "confession",
+   "comp": "Confession",
+   "chapter": null,
+   "from": 11629,
+   "dur": 623,
+   "start_s": 387.63,
+   "caps": [
+    {
+     "text": "Roderick is sitting very still, swaying gently, murmuring to himself.",
+     "from": 11642,
+     "to": 11749,
+     "vi": "Roderick ngồi im, lắc lư nhè nhẹ, lẩm bẩm một mình."
+    },
+    {
+     "text": "And then he says it.",
+     "from": 11749,
+     "to": 11780,
+     "vi": "Rồi anh nói ra."
+    },
+    {
+     "text": "We have put her living in the tomb!",
+     "from": 11780,
+     "to": 11833,
+     "vi": "\"Chúng ta đã đặt cô ấy vào mộ khi cô ấy còn sống!\""
+    },
+    {
+     "text": "He has heard her for days.",
+     "from": 11833,
+     "to": 11874,
+     "vi": "Anh đã nghe thấy cô nhiều ngày."
+    },
+    {
+     "text": "I heard them, many, many days ago, yet I dared not, I dared not speak!",
+     "from": 11874,
+     "to": 11981,
+     "vi": "\"Tôi đã nghe, nhiều, nhiều ngày trước, vậy mà tôi không dám, không dám nói!\""
+    },
+    {
+     "text": "The sounds were not the knight's story.",
+     "from": 11981,
+     "to": 12041,
+     "vi": "Những âm thanh ấy không phải từ truyện hiệp sĩ."
+    },
+    {
+     "text": "They were the coffin breaking, the iron hinges of the vault,",
+     "from": 12041,
+     "to": 12134,
+     "vi": "Đó là tiếng quan tài vỡ, tiếng bản lề sắt của căn hầm,"
+    },
+    {
+     "text": "and his sister fighting her way up through the copper archway.",
+     "from": 12134,
+     "to": 12229,
+     "vi": "và em gái anh đang vật lộn ngoi lên qua hành lang vòm bọc đồng."
+    }
+   ]
+  },
+  {
+   "id": "door",
+   "comp": "Door",
+   "chapter": null,
+   "from": 12252,
+   "dur": 426,
+   "start_s": 408.39,
+   "caps": [
+    {
+     "text": "The great door of the room swings open in the wind.",
+     "from": 12265,
+     "to": 12351,
+     "vi": "Cánh cửa lớn của căn phòng bật mở trong gió."
+    },
+    {
+     "text": "Madeline is standing there, in her white robes, with blood on them, swaying on the threshold.",
+     "from": 12351,
+     "to": 12507,
+     "vi": "Madeline đứng đó, trong bộ áo trắng vấy máu, chao đảo nơi ngưỡng cửa."
+    },
+    {
+     "text": "She falls onto her brother, and he dies of the terror he had predicted.",
+     "from": 12507,
+     "to": 12626,
+     "vi": "Cô ngã đổ lên người anh trai, và anh chết vì nỗi kinh hoàng mà anh đã đoán trước."
+    },
+    {
+     "text": "The narrator runs.",
+     "from": 12626,
+     "to": 12656,
+     "vi": "Người kể bỏ chạy."
+    }
+   ]
+  },
+  {
+   "id": "theories",
+   "comp": "Theories",
+   "chapter": "The theories",
+   "from": 12678,
+   "dur": 619,
+   "start_s": 422.61,
+   "caps": [
+    {
+     "text": "So what happened?",
+     "from": 12692,
+     "to": 12721,
+     "vi": "Vậy chuyện gì đã xảy ra?"
+    },
+    {
+     "text": "Readers have tried several answers.",
+     "from": 12721,
+     "to": 12781,
+     "vi": "Độc giả đã thử nhiều cách giải thích."
+    },
+    {
+     "text": "A curse on an old family.",
+     "from": 12781,
+     "to": 12824,
+     "vi": "Một lời nguyền trên dòng họ cổ."
+    },
+    {
+     "text": "Madeline as a vampire, or a ghost.",
+     "from": 12824,
+     "to": 12883,
+     "vi": "Madeline là ma cà rồng, hoặc hồn ma."
+    },
+    {
+     "text": "The narrator going mad and imagining it all.",
+     "from": 12883,
+     "to": 12958,
+     "vi": "Người kể phát điên và tưởng tượng ra tất cả."
+    },
+    {
+     "text": "Or the whole story as pure allegory: the house is a mind, and when the mind breaks,",
+     "from": 12958,
+     "to": 13101,
+     "vi": "Hoặc cả truyện chỉ là ẩn dụ: ngôi nhà là tâm trí, và khi tâm trí vỡ,"
+    },
+    {
+     "text": "the house falls.",
+     "from": 13101,
+     "to": 13129,
+     "vi": "ngôi nhà sụp."
+    },
+    {
+     "text": "Each of these explains something.",
+     "from": 13129,
+     "to": 13185,
+     "vi": "Mỗi cách giải thích được một phần."
+    },
+    {
+     "text": "None explains the details Poe was careful to put in.",
+     "from": 13185,
+     "to": 13275,
+     "vi": "Không cách nào giải thích các chi tiết mà Poe cẩn thận cài vào."
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "comp": "Test",
+   "chapter": null,
+   "from": 13297,
+   "dur": 588,
+   "start_s": 443.24,
+   "caps": [
+    {
+     "text": "A ghost does not need to tear open a coffin, or bleed, or push through a door.",
+     "from": 13311,
+     "to": 13437,
+     "vi": "Hồn ma đâu cần phá quan tài, chảy máu, hay đẩy cửa."
+    },
+    {
+     "text": "Madeline does all three.",
+     "from": 13437,
+     "to": 13476,
+     "vi": "Madeline làm cả ba."
+    },
+    {
+     "text": "A madman's dream does not need a crack described on page two and paid off on the last page.",
+     "from": 13476,
+     "to": 13623,
+     "vi": "Giấc mơ của kẻ điên đâu cần một vết nứt tả ở trang hai rồi trả lời ở trang cuối."
+    },
+    {
+     "text": "And an allegory does not need the copper floor, the iron door, or the seventh night.",
+     "from": 13623,
+     "to": 13759,
+     "vi": "Và ẩn dụ đâu cần sàn bọc đồng, cửa sắt, hay đêm thứ bảy."
+    },
+    {
+     "text": "Those are the details of a real place, where real things happen.",
+     "from": 13759,
+     "to": 13863,
+     "vi": "Đó là chi tiết của một nơi có thật, nơi những chuyện có thật xảy ra."
+    }
+   ]
+  },
+  {
+   "id": "answer1",
+   "comp": "Buried",
    "chapter": "The answer",
-   "from": 6478,
-   "dur": 811,
-   "start_s": 215.95,
+   "from": 13886,
+   "dur": 704,
+   "start_s": 462.85,
    "caps": [
     {
-     "text": "Now put the coats together with the landing.",
-     "from": 6492,
-     "to": 6568
+     "text": "Start with Madeline.",
+     "from": 13899,
+     "to": 13934,
+     "vi": "Bắt đầu với Madeline."
     },
     {
-     "text": "Moore told Muirhead that the keepers wore oilskins only when they went down to the landings.",
-     "from": 6568,
-     "to": 6726
+     "text": "She has a disease that makes the living look dead.",
+     "from": 13934,
+     "to": 14021,
+     "vi": "Cô mắc một căn bệnh khiến người sống trông như người chết."
     },
     {
-     "text": "So Ducat and Marshall went down, dressed for spray,",
-     "from": 6726,
-     "to": 6814
+     "text": "She is put in the coffin with colour still in her cheeks.",
+     "from": 14021,
+     "to": 14120,
+     "vi": "Cô được đặt vào quan tài khi má vẫn còn hồng."
     },
     {
-     "text": "most likely to check the storm damage or secure their equipment.",
-     "from": 6814,
-     "to": 6924
+     "text": "Her brother hears her moving, and says nothing.",
+     "from": 14120,
+     "to": 14202,
+     "vi": "Anh trai nghe thấy cô cử động, và im lặng."
     },
     {
-     "text": "The west landing sits in a narrow cleft that ends in a cave.",
-     "from": 6924,
-     "to": 7028
+     "text": "This is premature burial, the great fear of Poe's century.",
+     "from": 14202,
+     "to": 14302,
+     "vi": "Đó là chôn sống, nỗi sợ lớn của thế kỷ thời Poe."
     },
     {
-     "text": "In a heavy swell, the sea can rush up a cleft like that far higher than anyone expects.",
-     "from": 7028,
-     "to": 7177
+     "text": "In 1843, in Baltimore, a man named Christian Eisenbrandt patented a life preserving coffin,",
+     "from": 14302,
+     "to": 14461,
+     "vi": "Năm 1843, ở Baltimore, một người tên Christian Eisenbrandt đăng ký bằng sáng chế quan tài cứu sinh,"
     },
     {
-     "text": "Muirhead believed an extra large sea swept them off.",
-     "from": 7177,
-     "to": 7267
+     "text": "so that a person buried by mistake could open it from inside.",
+     "from": 14461,
+     "to": 14567,
+     "vi": "để người bị chôn nhầm có thể mở nó từ bên trong."
     }
    ]
   },
   {
-   "id": "run",
-   "comp": "Run",
+   "id": "answer2",
+   "comp": "Settle",
    "chapter": null,
-   "from": 7289,
+   "from": 14589,
+   "dur": 561,
+   "start_s": 486.3,
+   "caps": [
+    {
+     "text": "Now the house.",
+     "from": 14603,
+     "to": 14627,
+     "vi": "Giờ đến ngôi nhà."
+    },
+    {
+     "text": "It stands beside a lake, on wet ground.",
+     "from": 14627,
+     "to": 14694,
+     "vi": "Nó đứng cạnh hồ, trên nền đất ẩm."
+    },
+    {
+     "text": "Its stones are crumbling one by one, but they still fit together,",
+     "from": 14694,
+     "to": 14807,
+     "vi": "Đá của nó mục dần từng viên, nhưng vẫn khớp vào nhau,"
+    },
+    {
+     "text": "so the building still holds its shape.",
+     "from": 14807,
+     "to": 14872,
+     "vi": "nên tòa nhà vẫn giữ được hình dáng."
+    },
+    {
+     "text": "That is exactly how old masonry fails.",
+     "from": 14872,
+     "to": 14938,
+     "vi": "Đó chính là cách khối xây cũ hư hỏng."
+    },
+    {
+     "text": "Water is the great enemy of stone.",
+     "from": 14938,
+     "to": 14997,
+     "vi": "Nước là kẻ thù lớn nhất của đá."
+    },
+    {
+     "text": "The individual blocks decay, and the walls hold, until they suddenly do not.",
+     "from": 14997,
+     "to": 15128,
+     "vi": "Từng khối đá mục đi, tường vẫn đứng, cho đến khi bỗng nhiên không đứng nữa."
+    }
+   ]
+  },
+  {
+   "id": "answer3",
+   "comp": "Zigzag",
+   "chapter": null,
+   "from": 15151,
+   "dur": 597,
+   "start_s": 505.02,
+   "caps": [
+    {
+     "text": "And the crack.",
+     "from": 15164,
+     "to": 15187,
+     "vi": "Và vết nứt."
+    },
+    {
+     "text": "Modern guides to historic buildings say a crack in masonry is evidence that the material has moved,",
+     "from": 15187,
+     "to": 15349,
+     "vi": "Các tài liệu hướng dẫn về công trình cổ ngày nay nói vết nứt trên khối xây là bằng chứng vật liệu đã dịch chuyển,"
+    },
+    {
+     "text": "or is still moving.",
+     "from": 15349,
+     "to": 15380,
+     "vi": "hoặc vẫn đang dịch chuyển."
+    },
+    {
+     "text": "A zigzag crack, stepping down through the joints,",
+     "from": 15380,
+     "to": 15460,
+     "vi": "Một vết nứt zíc zắc, bậc thang theo các mạch vữa,"
+    },
+    {
+     "text": "is one of the classic signs of a wall whose foundation is moving.",
+     "from": 15460,
+     "to": 15566,
+     "vi": "là một dấu hiệu kinh điển của bức tường có móng đang lún."
+    },
+    {
+     "text": "Poe's crack runs from the roof straight down into the lake.",
+     "from": 15566,
+     "to": 15663,
+     "vi": "Vết nứt của Poe chạy từ mái thẳng xuống hồ."
+    },
+    {
+     "text": "The house is sinking toward the water.",
+     "from": 15663,
+     "to": 15725,
+     "vi": "Ngôi nhà đang lún dần về phía mặt nước."
+    }
+   ]
+  },
+  {
+   "id": "answer4",
+   "comp": "Collapse",
+   "chapter": null,
+   "from": 15747,
    "dur": 581,
-   "start_s": 242.98,
+   "start_s": 524.91,
    "caps": [
     {
-     "text": "And McArthur?",
-     "from": 7303,
-     "to": 7326
+     "text": "Then add the last night.",
+     "from": 15761,
+     "to": 15801,
+     "vi": "Rồi thêm đêm cuối cùng."
     },
     {
-     "text": "He stayed behind, then ran out without his coat.",
-     "from": 7326,
-     "to": 7411
+     "text": "A violent storm, wind tearing at a wall that has been cracked for years.",
+     "from": 15801,
+     "to": 15921,
+     "vi": "Một cơn bão dữ, gió giật vào bức tường đã nứt nhiều năm."
     },
     {
-     "text": "Keepers were not allowed to leave the light unattended.",
-     "from": 7411,
-     "to": 7508
+     "text": "The heavy iron door of the vault, forced open from inside.",
+     "from": 15921,
+     "to": 16017,
+     "vi": "Cánh cửa sắt nặng của căn hầm, bị phá từ bên trong."
     },
     {
-     "text": "Something made him break that rule, fast.",
-     "from": 7508,
-     "to": 7581
+     "text": "The narrator sees the fissure rapidly widen, a fierce breath of the whirlwind,",
+     "from": 16017,
+     "to": 16147,
+     "vi": "Người kể thấy vết nứt toác nhanh ra, một luồng gió lốc dữ dội,"
     },
     {
-     "text": "The likeliest guess is that he saw a wave building, or saw his friends in trouble,",
-     "from": 7581,
-     "to": 7726
+     "text": "and the walls rushing apart.",
+     "from": 16147,
+     "to": 16194,
+     "vi": "và những bức tường đổ tách ra."
     },
     {
-     "text": "and ran down to help.",
-     "from": 7726,
-     "to": 7763
-    },
-    {
-     "text": "The coat on the peg is the trace of that moment.",
-     "from": 7763,
-     "to": 7848
+     "text": "Every piece of that collapse was set up before he ever went inside.",
+     "from": 16194,
+     "to": 16305,
+     "vi": "Mọi mảnh của cuộc sụp đổ ấy đã được sắp đặt trước khi ông bước vào nhà."
     }
    ]
   },
   {
-   "id": "why",
-   "comp": "Why",
-   "chapter": "Why the legend grew",
-   "from": 7870,
-   "dur": 545,
-   "start_s": 262.34,
-   "caps": [
-    {
-     "text": "Nobody can prove the last minutes.",
-     "from": 7884,
-     "to": 7944
-    },
-    {
-     "text": "The three men were never found.",
-     "from": 7944,
-     "to": 7999
-    },
-    {
-     "text": "But notice how the legend works.",
-     "from": 7999,
-     "to": 8055
-    },
-    {
-     "text": "An empty house is a blank page.",
-     "from": 8055,
-     "to": 8110
-    },
-    {
-     "text": "The poem filled it with an untouched dinner.",
-     "from": 8110,
-     "to": 8188
-    },
-    {
-     "text": "The magazine filled it with prayers.",
-     "from": 8188,
-     "to": 8251
-    },
-    {
-     "text": "The real clues were quieter, a clean plate, a stopped clock, one coat on a hook.",
-     "from": 8251,
-     "to": 8393
-    }
-   ]
-  },
-  {
-   "id": "end",
-   "comp": "End",
+   "id": "double",
+   "comp": "Double",
    "chapter": null,
-   "from": 8416,
-   "dur": 628,
-   "start_s": 280.52,
+   "from": 16328,
+   "dur": 556,
+   "start_s": 544.26,
    "caps": [
     {
-     "text": "The Flannan light was made automatic in 1971, and no keeper has lived on the rock since.",
-     "from": 8429,
-     "to": 8593
+     "text": "So here is the answer.",
+     "from": 16341,
+     "to": 16376,
+     "vi": "Vậy đây là lời giải."
     },
     {
-     "text": "If you go looking for ghosts there, you will find a poem.",
-     "from": 8593,
-     "to": 8699
+     "text": "The House of Usher fell for the same reason as the family.",
+     "from": 16376,
+     "to": 16467,
+     "vi": "Nhà Usher sụp vì cùng một lý do với dòng họ."
     },
     {
-     "text": "If you go looking for evidence, you find a man who did not stop for his coat.",
-     "from": 8699,
-     "to": 8842
+     "text": "Both looked whole from a distance, and both were rotting stone by stone.",
+     "from": 16467,
+     "to": 16579,
+     "vi": "Cả hai nhìn từ xa vẫn nguyên vẹn, và cả hai đều mục rữa từng viên đá một."
     },
     {
-     "text": "And if you want another crew that left a safe place in a hurry,",
-     "from": 8842,
-     "to": 8960
+     "text": "Both had a flaw that someone could have seen, if they had looked closely.",
+     "from": 16579,
+     "to": 16694,
+     "vi": "Cả hai đều có một khiếm khuyết mà ai đó có thể thấy, nếu họ nhìn kỹ."
     },
     {
-     "text": "the Mary Celeste is waiting next.",
-     "from": 8960,
-     "to": 9021
+     "text": "Roderick heard his sister and dared not speak.",
+     "from": 16694,
+     "to": 16766,
+     "vi": "Roderick nghe thấy em gái mà không dám nói."
+    },
+    {
+     "text": "The house showed its crack for years, and nobody repaired it.",
+     "from": 16766,
+     "to": 16861,
+     "vi": "Ngôi nhà phô vết nứt nhiều năm, và không ai sửa nó."
+    }
+   ]
+  },
+  {
+   "id": "doubts",
+   "comp": "Doubts",
+   "chapter": "What doesn't fit",
+   "from": 16884,
+   "dur": 553,
+   "start_s": 562.78,
+   "caps": [
+    {
+     "text": "Some things still don't fit.",
+     "from": 16897,
+     "to": 16943,
+     "vi": "Vẫn có những điều chưa khớp."
+    },
+    {
+     "text": "Could anyone survive a week in a sealed coffin, without water, and then climb out of a vault?",
+     "from": 16943,
+     "to": 17097,
+     "vi": "Liệu ai có thể sống sót một tuần trong quan tài kín, không nước uống, rồi trèo ra khỏi hầm?"
+    },
+    {
+     "text": "Almost certainly not.",
+     "from": 17097,
+     "to": 17132,
+     "vi": "Gần như chắc chắn là không."
+    },
+    {
+     "text": "And a real house does not fall in the very minute its last owner dies.",
+     "from": 17132,
+     "to": 17247,
+     "vi": "Và nhà thật không sụp đúng phút người chủ cuối cùng qua đời."
+    },
+    {
+     "text": "That timing is Poe's, not nature's.",
+     "from": 17247,
+     "to": 17305,
+     "vi": "Thời điểm ấy là của Poe, không phải của tự nhiên."
+    },
+    {
+     "text": "He wanted both readings at once: the rational one, and the shiver.",
+     "from": 17305,
+     "to": 17414,
+     "vi": "Ông muốn cả hai cách đọc cùng lúc: cách lý giải, và cái rùng mình."
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "comp": "Ending",
+   "chapter": "The tarn",
+   "from": 17437,
+   "dur": 504,
+   "start_s": 581.22,
+   "caps": [
+    {
+     "text": "But go back to that first evening, the narrator on his horse,",
+     "from": 17450,
+     "to": 17547,
+     "vi": "Nhưng hãy quay lại buổi tối đầu tiên, người kể trên lưng ngựa,"
+    },
+    {
+     "text": "looking at the house reflected upside down in the black water.",
+     "from": 17547,
+     "to": 17646,
+     "vi": "nhìn bóng ngôi nhà lộn ngược trong làn nước đen."
+    },
+    {
+     "text": "Everything that would happen was already there in the picture: the stained stone,",
+     "from": 17646,
+     "to": 17775,
+     "vi": "Mọi điều sắp xảy ra đã nằm sẵn trong bức tranh ấy: đá ố bẩn,"
+    },
+    {
+     "text": "the stillness, and a thin line running down the wall into the lake.",
+     "from": 17775,
+     "to": 17882,
+     "vi": "sự tĩnh lặng, và một đường mảnh chạy dọc bức tường xuống hồ."
+    },
+    {
+     "text": "He saw it, and rode on.",
+     "from": 17882,
+     "to": 17919,
+     "vi": "Ông đã thấy nó, rồi vẫn cưỡi ngựa đi tiếp."
+    }
+   ]
+  },
+  {
+   "id": "last",
+   "comp": "Last",
+   "chapter": null,
+   "from": 17941,
+   "dur": 414,
+   "start_s": 598.04,
+   "caps": [
+    {
+     "text": "Houses rarely fall in a single night.",
+     "from": 17955,
+     "to": 18017,
+     "vi": "Nhà hiếm khi sụp trong một đêm."
+    },
+    {
+     "text": "They tell you for years.",
+     "from": 18017,
+     "to": 18058,
+     "vi": "Chúng báo cho bạn biết suốt nhiều năm."
+    },
+    {
+     "text": "Poe's house told its story in a crack you could barely see.",
+     "from": 18058,
+     "to": 18158,
+     "vi": "Ngôi nhà của Poe kể câu chuyện của nó bằng một vết nứt khó nhận ra."
+    },
+    {
+     "text": "And then, one stormy night,",
+     "from": 18158,
+     "to": 18204,
+     "vi": "Rồi, vào một đêm bão,"
+    },
+    {
+     "text": "the deep and dank tarn closed sullenly and silently over the House of Usher.",
+     "from": 18204,
+     "to": 18332,
+     "vi": "hồ nước sâu, ẩm lạnh lặng lẽ khép lại trên Nhà Usher."
     }
    ]
   }

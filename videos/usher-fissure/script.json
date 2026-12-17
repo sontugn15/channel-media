@@ -1,0 +1,187 @@
+{
+ "slug": "usher-fissure",
+ "title": "The Crack That Brought Down the House of Usher | Poe Explained",
+ "voice": "bm_fable",
+ "speed": 0.9,
+ "lang": "en-gb",
+ "scenes": [
+  {
+   "id": "flight",
+   "chapter": "The last night",
+   "comp": "Flight",
+   "text": "A man runs across a stone causeway in a storm. Behind him stands a great grey house, and in its front wall there is a crack. As he turns, a red moon shines straight through it. The crack widens. The walls rush apart. And the black lake at his feet closes over everything, as if the house had never been."
+  },
+  {
+   "id": "thesis",
+   "comp": "Thesis",
+   "text": "That is how Edgar Allan Poe ends The Fall of the House of Usher, and most readers leave it as a curse, or a ghost story, or a dream. But Poe left the answer in plain sight, on the second page. The house did not fall because of anything supernatural. It fell the way real houses fall. And the woman who came back from the tomb had never died at all."
+  },
+  {
+   "id": "poe",
+   "chapter": "The writer",
+   "comp": "Desk1839",
+   "text": "Poe published the story in September 1839, in Burton's Gentleman's Magazine in Philadelphia, where he was working as an editor. He was thirty. He was poor, and he was fascinated by two things that fill this story: the way a mind can break, and the way the body can fool the people standing over it."
+  },
+  {
+   "id": "ride",
+   "chapter": "The house",
+   "comp": "Ride",
+   "text": "The story is told by a man we never learn the name of. He rides alone through a strangely dreary country on a dull autumn day, the clouds hanging low. He has had a letter from a boyhood friend, Roderick Usher, begging him to come. The letter speaks of illness, and of a mind that is coming apart."
+  },
+  {
+   "id": "first",
+   "comp": "FirstSight",
+   "text": "At dusk he sees the house. Bleak walls. Windows like empty eyes. A few rank reeds, and the white trunks of dead trees. He feels a gloom he cannot explain. So he tries an experiment. He rides to the edge of the lake beside the house and looks down at its reflection, hoping a different view will feel less sad. It feels worse."
+  },
+  {
+   "id": "family",
+   "comp": "Family",
+   "text": "The narrator tells us that the local peasants call the place the House of Usher, a name that seemed to include, in their minds, quote, both the family and the family mansion. Remember that. The whole story is built on that double meaning. One house, one family, both very old, and both down to their last members."
+  },
+  {
+   "id": "inspect",
+   "chapter": "The clue",
+   "comp": "Inspect",
+   "text": "Now comes the part most readers skim. Before he goes inside, the narrator looks at the building closely, almost like a surveyor. The stone is badly stained with age. Tiny fungi hang from the eaves in a fine tangled web. And then he writes this."
+  },
+  {
+   "id": "masonry",
+   "comp": "Masonry",
+   "text": "No portion of the masonry had fallen; and there appeared to be a wild inconsistency between its still perfect adaptation of parts, and the crumbling condition of the individual stones. In other words, the shape of the house is still perfect. But every stone in it is rotting."
+  },
+  {
+   "id": "fissure",
+   "comp": "Fissure",
+   "text": "And one sentence later: a barely perceptible fissure, which, extending from the roof of the building in front, made its way down the wall in a zigzag direction, until it became lost in the sullen waters of the tarn. A crack, from the roof to the water. On page two."
+  },
+  {
+   "id": "roderick",
+   "chapter": "The twins",
+   "comp": "Roderick1",
+   "text": "Inside, the narrator barely recognises his friend. Roderick is pale as paper, with huge bright eyes. He says his senses have become unbearably sharp. He can only eat the blandest food. Most light hurts him. Most sounds torment him. He says he has no horror of danger itself, only of its effect: terror."
+  },
+  {
+   "id": "madeline",
+   "comp": "Madeline1",
+   "text": "Then a woman passes slowly through a far part of the room, without seeing them. It is Roderick's sister, the lady Madeline. Her doctors are baffled. Poe gives her illness in exact words: a settled apathy, a gradual wasting away, and frequent although transient affections of a partially cataleptical character."
+  },
+  {
+   "id": "catalepsy",
+   "comp": "Catalepsy",
+   "text": "Catalepsy was a real diagnosis in Poe's time. The body goes rigid and still. The breathing can become so faint that a person seems to be dead. Nineteenth century readers knew exactly what that word meant, and what it could lead to. That evening, Madeline takes to her bed. The narrator does not see her alive again. Or so he thinks."
+  },
+  {
+   "id": "weeks",
+   "chapter": "The weeks",
+   "comp": "Study",
+   "text": "For days the two men paint, read and play music together. Roderick improvises wild songs on the guitar. One of them is a poem called The Haunted Palace, about a bright palace in a green valley, where evil things come and the light goes out. The narrator understands it at once. The palace is Roderick's own mind, and he knows it is falling."
+  },
+  {
+   "id": "stones",
+   "comp": "Stones",
+   "text": "Roderick also has a theory. He believes that the grey stones of the house are alive. Not by magic, but because of how they are arranged, the fungi growing over them, the dead trees around them, and their reflection in the still water of the lake. He believes the house has made an atmosphere of its own, and that it has shaped his family for centuries."
+  },
+  {
+   "id": "death",
+   "chapter": "The vault",
+   "comp": "Death",
+   "text": "Then one evening Roderick says, abruptly, that Madeline is dead. He will not bury her yet. He wants to keep her body for two weeks in a vault inside the walls of the house. His reason: her doctors were too curious about her strange illness, and the family graveyard is far away and exposed."
+  },
+  {
+   "id": "vault",
+   "comp": "Vault",
+   "text": "The two men carry the coffin down. The vault is small, damp and lightless, deep underground, right beneath the narrator's own bedroom. Long ago it was a dungeon. Later it stored gunpowder, so its floor and the long archway leading to it are sheathed with copper, and the door is massive iron. When it moves, the hinges scream."
+  },
+  {
+   "id": "face",
+   "comp": "CoffinScene",
+   "text": "Before they close the lid, they look at her face. Only now does the narrator learn that Madeline and Roderick were twins. And he notices something he does not understand. On her cheeks there is a faint blush. On her lips, a lingering smile. They screw the lid down and lock the iron door."
+  },
+  {
+   "id": "listen",
+   "chapter": "Seven days",
+   "comp": "Listen",
+   "text": "Over the next days Roderick changes. He wanders from room to room. His voice shakes. He stares into empty space for hours, as if he is listening for some sound. The narrator feels the fear creeping into himself. And on the seventh or eighth night after the burial, he cannot sleep at all."
+  },
+  {
+   "id": "storm",
+   "comp": "Storm",
+   "text": "A storm rises. Roderick comes to his door with a lamp, strangely excited, and throws open the window. The clouds race and collide close above the house, but there is no moon and no lightning. Instead the clouds and the ground glow, lit by a faint light that hangs around the mansion like a shroud."
+  },
+  {
+   "id": "miasma",
+   "comp": "Window",
+   "text": "And here the narrator does something important. He explains it. He tells Roderick these appearances are merely electrical phenomena not uncommon, or it may be that they have their ghastly origin in the rank miasma of the tarn. A glow over stagnant water. People reported such lights over marshes for centuries, and gave them names like will o' the wisp."
+  },
+  {
+   "id": "trist",
+   "chapter": "The sounds",
+   "comp": "Reading",
+   "text": "To calm his friend, the narrator reads aloud from an old romance, the Mad Trist. In the story a knight breaks down a door. At that moment, from somewhere deep in the house, comes a cracking and ripping sound. The knight kills a dragon that shrieks. Far away, something screams. The knight's shield falls ringing to the floor. And from below comes a heavy, metallic clang."
+  },
+  {
+   "id": "confession",
+   "comp": "Confession",
+   "text": "Roderick is sitting very still, swaying gently, murmuring to himself. And then he says it. We have put her living in the tomb! He has heard her for days. I heard them, many, many days ago, yet I dared not, I dared not speak! The sounds were not the knight's story. They were the coffin breaking, the iron hinges of the vault, and his sister fighting her way up through the copper archway."
+  },
+  {
+   "id": "door",
+   "comp": "Door",
+   "text": "The great door of the room swings open in the wind. Madeline is standing there, in her white robes, with blood on them, swaying on the threshold. She falls onto her brother, and he dies of the terror he had predicted. The narrator runs."
+  },
+  {
+   "id": "theories",
+   "chapter": "The theories",
+   "comp": "Theories",
+   "text": "So what happened? Readers have tried several answers. A curse on an old family. Madeline as a vampire, or a ghost. The narrator going mad and imagining it all. Or the whole story as pure allegory: the house is a mind, and when the mind breaks, the house falls. Each of these explains something. None explains the details Poe was careful to put in."
+  },
+  {
+   "id": "test",
+   "comp": "Test",
+   "text": "A ghost does not need to tear open a coffin, or bleed, or push through a door. Madeline does all three. A madman's dream does not need a crack described on page two and paid off on the last page. And an allegory does not need the copper floor, the iron door, or the seventh night. Those are the details of a real place, where real things happen."
+  },
+  {
+   "id": "answer1",
+   "chapter": "The answer",
+   "comp": "Buried",
+   "text": "Start with Madeline. She has a disease that makes the living look dead. She is put in the coffin with colour still in her cheeks. Her brother hears her moving, and says nothing. This is premature burial, the great fear of Poe's century. In 1843, in Baltimore, a man named Christian Eisenbrandt patented a life preserving coffin, so that a person buried by mistake could open it from inside."
+  },
+  {
+   "id": "answer2",
+   "comp": "Settle",
+   "text": "Now the house. It stands beside a lake, on wet ground. Its stones are crumbling one by one, but they still fit together, so the building still holds its shape. That is exactly how old masonry fails. Water is the great enemy of stone. The individual blocks decay, and the walls hold, until they suddenly do not."
+  },
+  {
+   "id": "answer3",
+   "comp": "Zigzag",
+   "text": "And the crack. Modern guides to historic buildings say a crack in masonry is evidence that the material has moved, or is still moving. A zigzag crack, stepping down through the joints, is one of the classic signs of a wall whose foundation is moving. Poe's crack runs from the roof straight down into the lake. The house is sinking toward the water."
+  },
+  {
+   "id": "answer4",
+   "comp": "Collapse",
+   "text": "Then add the last night. A violent storm, wind tearing at a wall that has been cracked for years. The heavy iron door of the vault, forced open from inside. The narrator sees the fissure rapidly widen, a fierce breath of the whirlwind, and the walls rushing apart. Every piece of that collapse was set up before he ever went inside."
+  },
+  {
+   "id": "double",
+   "comp": "Double",
+   "text": "So here is the answer. The House of Usher fell for the same reason as the family. Both looked whole from a distance, and both were rotting stone by stone. Both had a flaw that someone could have seen, if they had looked closely. Roderick heard his sister and dared not speak. The house showed its crack for years, and nobody repaired it."
+  },
+  {
+   "id": "doubts",
+   "chapter": "What doesn't fit",
+   "comp": "Doubts",
+   "text": "Some things still don't fit. Could anyone survive a week in a sealed coffin, without water, and then climb out of a vault? Almost certainly not. And a real house does not fall in the very minute its last owner dies. That timing is Poe's, not nature's. He wanted both readings at once: the rational one, and the shiver."
+  },
+  {
+   "id": "ending",
+   "chapter": "The tarn",
+   "comp": "Ending",
+   "text": "But go back to that first evening, the narrator on his horse, looking at the house reflected upside down in the black water. Everything that would happen was already there in the picture: the stained stone, the stillness, and a thin line running down the wall into the lake. He saw it, and rode on."
+  },
+  {
+   "id": "last",
+   "comp": "Last",
+   "text": "Houses rarely fall in a single night. They tell you for years. Poe's house told its story in a crack you could barely see. And then, one stormy night, the deep and dank tarn closed sullenly and silently over the House of Usher."
+  }
+ ]
+}

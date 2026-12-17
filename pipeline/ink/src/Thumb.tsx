@@ -1,28 +1,26 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {InkDefs} from './ink';
-import {Defs, Fog, Snow} from './kit';
-import {Coat, Isle, Tower, Swell} from './scenes';
+import {Defs, Fog} from './kit';
+import {House, Tarn} from './scenes';
 
-// Flannan Isles thumbnail: the lighthouse on its rock at left, one red-edged coat on a peg at right.
+// House of Usher thumbnail: the mansion over its black tarn at right, a red zigzag crack from roof into the water.
 export const Thumb: React.FC = () => (
 	<AbsoluteFill style={{background: '#000'}}>
 		<svg width={1920} height={1080} viewBox="0 0 1920 1080">
 			<InkDefs />
 			<Defs />
 			<rect width={1920} height={1080} fill="url(#storm)" />
-			<Fog f={30} y={420} o={0.5} seed={4} />
-			<Isle x={1500} y={860} s={0.9} f={20} />
-			<Tower x={1480} y={610} s={0.85} dark />
-			<Swell f={30} y={860} />
-			<Snow f={50} n={70} wind={-4} speed={8} seed={3} size={2} />
-			<rect x={70} y={120} width={14} height={420} fill="#4a3f35" />
-			<rect x={70} y={150} width={420} height={26} fill="#4a3f35" stroke="#141414" strokeWidth={4} />
-			<Coat x={380} y={170} s={1.6} red />
-			<text x={560} y={300} fontFamily="Cardo, serif" fontSize={150} fill="#f2ede2">He left</text>
-			<text x={560} y={460} fontFamily="Cardo, serif" fontSize={150} fill="#f2ede2">his <tspan fill="#d23a24">coat.</tspan></text>
-			<rect x={560} y={520} width={640} height={66} fill="#f2ede2" />
-			<text x={585} y={566} fontFamily="DM Sans, sans-serif" fontSize={34} fontWeight={700} letterSpacing={6} fill="#141414">FLANNAN ISLES · 1900</text>
+			<circle cx={1430} cy={330} r={260} fill="url(#redGlow)" opacity={0.25} />
+			<House x={1380} y={760} s={1.05} crack={1} red id="th1" />
+			<Tarn y={760} f={10} o={0.4}><House x={1380} y={760} s={1.05} crack={1} red id="th2" /></Tarn>
+			<Fog f={40} y={700} o={0.45} seed={4} />
+			<rect width={760} height={1080} fill="#000" opacity={0.35} />
+			<text x={70} y={300} fontFamily="Cardo, serif" fontSize={170} fill="#f2ede2">The</text>
+			<text x={70} y={480} fontFamily="Cardo, serif" fontSize={190} fill="#d23a24">crack</text>
+			<text x={70} y={640} fontFamily="Cardo, serif" fontSize={120} fill="#f2ede2">on page 2</text>
+			<rect x={70} y={720} width={600} height={66} fill="#f2ede2" />
+			<text x={95} y={766} fontFamily="DM Sans, sans-serif" fontSize={34} fontWeight={700} letterSpacing={6} fill="#141414">POE · HOUSE OF USHER</text>
 		</svg>
 	</AbsoluteFill>
 );

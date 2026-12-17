@@ -42,8 +42,13 @@ const Overlay: React.FC = () => {
 				</div>
 			)}
 			{c && (
-				<div style={{position: 'absolute', left: 180, right: 180, bottom: 66, textAlign: 'center', opacity: ip(f - c.from, [0, 5], [0, 1])}}>
-					<span style={{fontFamily: SERIF, fontSize: 48, lineHeight: 1.25, color: '#f6f2e8', textShadow: '0 2px 10px #000, 0 0 28px rgba(0,0,0,0.95), 0 0 4px #000'}}>{c.text}</span>
+				<div style={{position: 'absolute', left: 160, right: 160, bottom: 112, textAlign: 'center', opacity: ip(f - c.from, [0, 5], [0, 1])}}>
+					<span style={{fontFamily: SERIF, fontSize: 46, lineHeight: 1.2, color: '#f6f2e8', textShadow: '0 2px 10px #000, 0 0 28px rgba(0,0,0,0.95), 0 0 4px #000'}}>{c.text}</span>
+				</div>
+			)}
+			{c && (c as {vi?: string}).vi && (
+				<div style={{position: 'absolute', left: 160, right: 160, bottom: 40, textAlign: 'center', opacity: ip(f - c.from, [0, 5], [0, 1])}}>
+					<span style={{fontFamily: '"DejaVu Sans", sans-serif', fontWeight: 700, fontSize: 32, lineHeight: 1.2, color: '#f6f2e8', WebkitTextStroke: '1px #000', textShadow: '0 2px 6px #000, 0 0 14px rgba(0,0,0,0.95)'}}>{(c as {vi?: string}).vi}</span>
 				</div>
 			)}
 		</AbsoluteFill>
